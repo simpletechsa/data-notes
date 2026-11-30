@@ -714,7 +714,7 @@ def build_daily_signals():
 # ---------------------------------------------------------------- main
 PLAN = {
     # 08:40 Taipei - Japan & Korea just opened, before Taiwan opens
-    "asia_open": ["prices", "futures", "news", "ptt", "fear", "forecast", "events", "bottom", "alerts_pre"],
+    "asia_open": ["prices", "futures", "news", "ptt", "fear", "forecast", "events", "bottom", "like", "alerts_pre"],
     # 09:20 / 10:00 / 12:00 / 13:15 Taipei - live alert scans of all stocks (with the news at that moment)
     "alerts": ["news", "fear", "alerts_live"],
     "fear_backfill": ["fear_backfill"],

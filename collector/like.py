@@ -64,7 +64,15 @@ def main():
         bs = json.loads(vault.read(os.path.join(DATA, "report", "bottom.json")))
     except Exception:
         pass
-    out = {"date": str(last_day.date()), "made": datetime.now(TPE).strftime("%Y-%m-%d %H:%M"),
+    # ACTIVE only when the tested stop-falling signal is on: bottom score >= 2 after a real drop
+    active = bool(bs and bs["score"] is not None and bs["score"] >= 2 and bs.get("in_drop"))
+    was = None
+    try:
+        was = json.loads(vault.read(os.path.join(DATA, "report", "like.json"))).get("active")
+    except Exception:
+        pass
+    out = {"active": active, "newly_active": bool(active and was is False),
+           "date": str(last_day.date()), "made": datetime.now(TPE).strftime("%Y-%m-%d %H:%M"),
            "bottom_score": bs["score"] if bs else None, "bottom_in_drop": bs["in_drop"] if bs else None,
            "rules": {"drop60": -0.40, "rev_yoy": 0.30, "rev_bn": 10, "liq_rank": 100, "drop_high": -0.50, "high_window": "2 years", "debt_ratio": 0.60, "current_ratio": 1.2},
            "tested": {"price_part": {"episodes": 10, "wins": 8, "avg_ret": 0.132, "other_big": 0.108, "avg_dip": -0.055}, "revenue_part": None, "health_part": None},
