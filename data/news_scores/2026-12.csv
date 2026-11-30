@@ -1,0 +1,18 @@
+﻿published_tpe,collected_tpe,mode,category,all_tags,lang,source,score,id
+2026-12-01 00:00,2026-12-01 00:50,alerts,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,06504fd34015
+2026-12-01 00:36,2026-12-01 00:50,alerts,war_geo,war_geo,zh,遠見雜誌,0.0,0d8d25c79104
+2026-12-01 00:08,2026-12-01 00:50,alerts,ai_nvidia,ai_nvidia,en,Crypto Briefing,0.0,3aeae95afdba
+2026-12-01 00:08,2026-12-01 00:50,alerts,war_geo,war_geo,zh,中國評論新聞,0.0,417e140feb51
+2026-12-01 00:07,2026-12-01 00:50,alerts,war_geo,war_geo,zh,LINE TODAY,1.0,4da575c6fd1b
+2026-12-01 00:41,2026-12-01 00:50,alerts,trump,trump|war_geo,en,The Diplomat – Asia-Pacific Current Affairs Magazine,-1.0,600e83f96dcf
+2026-12-01 00:12,2026-12-01 00:50,alerts,tw_market,tw_market,zh,經濟日報,0.0,7bc552585380
+2026-12-01 00:14,2026-12-01 00:50,alerts,war_geo,war_geo,zh,TVBS新聞,0.0,82f11f0d8071
+2026-12-01 00:17,2026-12-01 00:50,alerts,trump,trump,en,The Washington Post,-1.0,8b2051261bbb
+2026-12-01 00:40,2026-12-01 00:50,alerts,war_geo,war_geo,en,www.lvivherald.com,0.0,a4d282920c82
+2026-12-01 00:03,2026-12-01 00:50,alerts,ai_nvidia,ai_nvidia,en,24/7 Wall St.,0.0,b498ec17a58b
+2026-12-01 00:19,2026-12-01 00:50,alerts,us_market,us_market,en,24/7 Wall St.,0.0,b738f514eee0
+2026-12-01 00:30,2026-12-01 00:50,alerts,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,ce83fc4f86e3
+2026-12-01 00:00,2026-12-01 00:50,alerts,ai_nvidia,ai_nvidia|trump,en,The New York Times,0.0,e6aaea56b1fd
+2026-12-01 00:08,2026-12-01 00:50,alerts,ai_nvidia,ai_nvidia,en,ABC7 New York,0.0,e9682745e3e3
+2026-12-01 00:05,2026-12-01 00:50,alerts,us_market,ai_nvidia|us_market,en,Yahoo Finance,0.0,fbdac873f20f
+2026-12-01 00:04,2026-12-01 00:50,alerts,fed_rates,fed_rates,en,The Telegraph,0.0,fe7cf99a5859
