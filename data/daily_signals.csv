@@ -161,7 +161,7 @@
 2026-11-27,news,asia_market,日韓股市,Japan / Korea market,1,144,61,8,0.373,0.373
 2026-11-27,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,185,24,68,-0.227,-0.454
 2026-11-27,news,memory,記憶體,Memory chips,2,205,43,26,0.079,0.158
-2026-11-27,news,oil_gold,油價 / 金價,Oil / Gold,1,199,51,44,0.039,0.039
+2026-11-27,news,oil_gold,油價 / 金價,Oil / Gold,1,197,50,43,0.039,0.039
 2026-11-27,news,trump,川普發言,Trump statements,3,302,17,120,-0.329,-0.988
 2026-11-27,news,tsmc,台積電,TSMC,2,165,45,11,0.206,0.412
 2026-11-27,news,tw_market,台股盤勢,Taiwan market,1,131,54,17,0.282,0.282
@@ -190,14 +190,14 @@
 2026-11-29,news,us_market,美股收盤原因,Why US market moved,1,37,2,15,-0.333,-0.333
 2026-11-29,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,53,7,20,-0.245,-0.491
 2026-11-29,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,13,2,0,0.154,0.154
-2026-11-30,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,233,35,27,0.034,0.069
-2026-11-30,news,asia_market,日韓股市,Japan / Korea market,1,127,65,8,0.444,0.444
-2026-11-30,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,141,14,61,-0.338,-0.676
-2026-11-30,news,memory,記憶體,Memory chips,2,137,36,11,0.182,0.365
-2026-11-30,news,oil_gold,油價 / 金價,Oil / Gold,1,152,43,44,0.017,0.017
-2026-11-30,news,trump,川普發言,Trump statements,3,228,24,63,-0.165,-0.496
-2026-11-30,news,tsmc,台積電,TSMC,2,92,33,2,0.317,0.634
-2026-11-30,news,tw_market,台股盤勢,Taiwan market,1,116,67,9,0.468,0.468
-2026-11-30,news,us_market,美股收盤原因,Why US market moved,1,111,50,7,0.365,0.365
-2026-11-30,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,144,10,73,-0.429,-0.859
+2026-11-30,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,270,38,30,0.03,0.059
+2026-11-30,news,asia_market,日韓股市,Japan / Korea market,1,146,78,9,0.468,0.468
+2026-11-30,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,170,16,73,-0.339,-0.678
+2026-11-30,news,memory,記憶體,Memory chips,2,158,43,13,0.19,0.38
+2026-11-30,news,oil_gold,油價 / 金價,Oil / Gold,1,184,51,56,-0.015,-0.015
+2026-11-30,news,trump,川普發言,Trump statements,3,267,26,76,-0.18,-0.539
+2026-11-30,news,tsmc,台積電,TSMC,2,107,36,3,0.291,0.583
+2026-11-30,news,tw_market,台股盤勢,Taiwan market,1,131,73,12,0.438,0.438
+2026-11-30,news,us_market,美股收盤原因,Why US market moved,1,130,55,8,0.342,0.342
+2026-11-30,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,179,17,92,-0.416,-0.832
 2026-11-30,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,24,4,6,0.042,0.042
