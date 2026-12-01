@@ -1,236 +1,292 @@
 ﻿published_tpe,collected_tpe,mode,category,all_tags,lang,source,score,id
-2026-12-01 04:41,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,鉅亨網,0.0,0047182bf7e7
+2026-12-01 04:41,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,鉅亨網,0.0,0047182bf7e7
 2026-12-01 03:32,2026-12-01 05:27,tw_close,fed_rates,fed_rates,zh,CMoney,-1.0,005782d94580
-2026-12-01 02:34,2026-12-01 13:36,us_open,us_market,us_market,en,Yahoo Finance,0.0,00828e6573f5
-2026-12-01 01:30,2026-12-01 14:52,tw_close,memory,memory,zh,鏡週刊Mirror Media,1.0,009dd3601c6c
-2026-12-01 04:03,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,MarketWatch,-1.0,00c232a702bb
-2026-12-01 14:01,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,Morning Brew,0.0,01e824132a88
+2026-12-01 02:34,2026-12-01 17:13,tw_close,us_market,us_market,en,Yahoo Finance,0.0,00828e6573f5
+2026-12-01 01:30,2026-12-01 17:13,tw_close,memory,memory,zh,鏡週刊Mirror Media,1.0,009dd3601c6c
+2026-12-01 04:03,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,MarketWatch,-1.0,00c232a702bb
+2026-12-01 15:59,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Fortune,0.0,01d7627a445d
+2026-12-01 14:01,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Morning Brew,0.0,01e824132a88
 2026-12-01 08:05,2026-12-01 14:52,tw_close,asia_market,asia_market,en,Chosunbiz,1.0,01e99b033fa1
 2026-12-01 14:33,2026-12-01 14:52,tw_close,tsmc,tsmc|tw_market,zh,太報 TaiSounds,1.0,03190b4d5040
+2026-12-01 12:54,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,信吉衛視+,0.0,032aa33cc15b
 2026-12-01 07:41,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,033741754de1
 2026-12-01 08:27,2026-12-01 08:42,asia_open,tsmc,tsmc,zh,CMoney,0.0,03743c1745cd
-2026-12-01 11:06,2026-12-01 14:52,tw_close,asia_market,asia_market,en,BigGo Finance,0.333,0396c9490eab
-2026-12-01 09:20,2026-12-01 14:52,tw_close,trump,trump,zh,CMoney,-1.0,049910c6bb5c
+2026-12-01 11:06,2026-12-01 17:13,tw_close,asia_market,asia_market,en,BigGo Finance,0.333,0396c9490eab
+2026-12-01 07:36,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,世界新聞網,0.0,045e312b2a66
+2026-12-01 09:20,2026-12-01 17:13,tw_close,trump,trump,zh,CMoney,-1.0,049910c6bb5c
 2026-12-01 04:53,2026-12-01 14:52,tw_close,tsmc,tsmc,en,Thomasnet,0.0,04a6d1aa236f
 2026-12-01 07:16,2026-12-01 10:13,asia_open,tsmc,tsmc|us_market,zh,經濟日報,0.333,04d471f64e78
-2026-12-01 08:12,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,On Tap Sports Net,0.0,04effc1d4c55
-2026-12-01 10:41,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,Yahoo Finance,-1.0,04f6b616dc18
+2026-12-01 08:12,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,On Tap Sports Net,0.0,04effc1d4c55
+2026-12-01 10:41,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Yahoo Finance,-1.0,04f6b616dc18
 2026-12-01 09:41,2026-12-01 10:19,tw_close,trump,trump,zh,鉅亨號,0.0,05043824789c
+2026-12-01 15:55,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,Taiwan News,1.0,05d5cb9bdf6b
 2026-12-01 04:59,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,TechCrunch,0.0,05e3eedfefc7
 2026-12-01 00:00,2026-12-01 00:50,alerts,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,06504fd34015
-2026-12-01 12:55,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,CNBC,0.0,0655dae4116c
+2026-12-01 12:55,2026-12-01 17:13,tw_close,fed_rates,fed_rates|oil_gold,en,CNBC,0.0,0655dae4116c
 2026-12-01 11:32,2026-12-01 13:15,us_open,oil_gold,oil_gold,zh,富聯網,-1.0,06662bdc50f7
-2026-12-01 11:08,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,自由財經,-1.0,06d1af14f0ce
-2026-12-01 04:47,2026-12-01 13:36,us_open,memory,memory,zh,XFastest News,1.0,06e9dde45ae1
+2026-12-01 11:08,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,自由財經,-1.0,06d1af14f0ce
+2026-12-01 04:47,2026-12-01 17:13,tw_close,memory,memory,zh,XFastest News,1.0,06e9dde45ae1
 2026-12-01 01:33,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,07214a445b5e
+2026-12-01 17:00,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,en,Taiwan News,0.0,07e674e6a59a
 2026-12-01 01:00,2026-12-01 08:42,asia_open,oil_gold,oil_gold|war_geo,en,Crude Oil Prices Today | OilPrice.com,0.0,0804196dff44
-2026-12-01 10:40,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,動區動趨,0.0,088e59ca3ddc
+2026-12-01 15:39,2026-12-01 17:13,tw_close,trump,trump|war_geo,zh,中天新聞網,-1.0,08697a8acef5
+2026-12-01 15:13,2026-12-01 17:13,tw_close,tsmc,oil_gold|tsmc|tw_market,zh,鉅亨網,0.0,088d859257a1
+2026-12-01 10:40,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,動區動趨,0.0,088e59ca3ddc
 2026-12-01 06:30,2026-12-01 14:52,tw_close,war_geo,war_geo,en,Beinsure,0.0,08ac6d56f8dd
+2026-12-01 15:09,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,三立新聞,0.0,08b30f26df68
 2026-12-01 05:07,2026-12-01 13:15,us_open,trump,trump|war_geo,en,PBS,-1.0,08d9cd13dce9
 2026-12-01 04:21,2026-12-01 10:19,tw_close,oil_gold,oil_gold,en,EnergyNow.com,0.0,08fcc53779d6
-2026-12-01 07:15,2026-12-01 10:19,tw_close,us_market,us_market,en,Bloomberg.com,1.0,0963862e0f1d
-2026-12-01 10:14,2026-12-01 14:52,tw_close,trump,trump,zh,鏡週刊Mirror Media,0.0,09cdc8191050
-2026-12-01 12:37,2026-12-01 14:52,tw_close,memory,memory,en,digitimes,1.0,09eff0acf2df
+2026-12-01 16:36,2026-12-01 17:13,tw_close,us_market,us_market,en,Bloomberg.com,1.0,0963862e0f1d
+2026-12-01 10:14,2026-12-01 17:13,tw_close,trump,trump,zh,鏡週刊Mirror Media,0.0,09cdc8191050
+2026-12-01 12:37,2026-12-01 17:13,tw_close,memory,memory,en,digitimes,1.0,09eff0acf2df
 2026-12-01 09:18,2026-12-01 10:13,asia_open,fed_rates,fed_rates|us_market,zh,MoneyDJ,0.0,0a34acee5d7b
 2026-12-01 03:30,2026-12-01 05:43,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,0a3ae1a49553
 2026-12-01 13:35,2026-12-01 14:52,tw_close,tsmc,tsmc|tw_market,zh,ETtoday財經雲,1.0,0a8933dc0b60
 2026-12-01 01:35,2026-12-01 13:36,us_open,trump,trump,zh,UDN,-1.0,0aa9a224bf56
 2026-12-01 07:45,2026-12-01 13:36,us_open,fed_rates,fed_rates,zh,FXStreet,-1.0,0ab3e067fcf2
+2026-12-01 15:51,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,Facebook,0.0,0ac66864c48f
 2026-12-01 07:00,2026-12-01 14:52,tw_close,war_geo,oil_gold|war_geo,zh,力報,0.0,0bb392d48e29
+2026-12-01 15:22,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,經濟日報,1.0,0bcef0abb40d
 2026-12-01 13:55,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,Newtalk新聞,0.0,0c53ecbce3a7
+2026-12-01 15:27,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,BBC,0.0,0c80bf5133fb
 2026-12-01 05:30,2026-12-01 08:42,asia_open,trump,trump,zh,自由財經,-1.0,0c94cb238a23
-2026-12-01 07:49,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,FXStreet,0.0,0caf9db9a91d
-2026-12-01 08:16,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,BBC,-1.0,0cda77e5ddb0
+2026-12-01 07:49,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,FXStreet,0.0,0caf9db9a91d
+2026-12-01 08:16,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,BBC,-1.0,0cda77e5ddb0
 2026-12-01 07:49,2026-12-01 10:13,asia_open,trump,trump,zh,富聯網,0.0,0d4c823c303a
-2026-12-01 03:45,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,遠見雜誌,0.0,0d8d25c79104
-2026-12-01 11:25,2026-12-01 14:52,tw_close,asia_market,asia_market,en,BigGo Finance,-1.0,0d8e17cd0bfa
-2026-12-01 08:42,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,FXStreet,0.0,0e6368410bfc
+2026-12-01 03:45,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,遠見雜誌,0.0,0d8d25c79104
+2026-12-01 11:25,2026-12-01 17:13,tw_close,asia_market,asia_market,en,BigGo Finance,-1.0,0d8e17cd0bfa
+2026-12-01 08:42,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,FXStreet,0.0,0e6368410bfc
 2026-12-01 11:01,2026-12-01 13:36,us_open,tsmc,tsmc,zh,CMoney,0.0,0e75abecf6d2
-2026-12-01 11:17,2026-12-01 14:52,tw_close,memory,memory,en,marketscreener.com,0.0,0eb5a70d5f38
+2026-12-01 11:17,2026-12-01 17:13,tw_close,memory,memory,en,marketscreener.com,0.0,0eb5a70d5f38
 2026-12-01 09:45,2026-12-01 14:52,tw_close,asia_market,asia_market,en,BigGo Finance,1.0,0ee647dd245e
-2026-12-01 11:22,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,工商時報,0.0,0feb0202a24f
-2026-12-01 10:11,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Mitrade,0.0,1099e1d1b9ac
+2026-12-01 15:31,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,UDN,0.0,0f77bcbd4a85
+2026-12-01 11:22,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,工商時報,0.0,0feb0202a24f
+2026-12-01 15:11,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Investing.com,0.0,10143aeef195
+2026-12-01 12:41,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Mitrade,0.0,1099e1d1b9ac
 2026-12-01 11:33,2026-12-01 13:15,us_open,tw_market,tw_market,zh,CMoney投資網誌,1.0,1102fd029433
-2026-12-01 14:24,2026-12-01 14:52,tw_close,trump,trump,zh,理財周刊,0.0,1112d16f6778
-2026-12-01 10:54,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,www.lakepowellwaterlevel.com,0.0,11525efe59e3
-2026-12-01 13:25,2026-12-01 14:52,tw_close,memory,memory,en,BigGo Finance,0.0,11aad8530eee
-2026-12-01 11:27,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,en,WSJ,0.0,11bb22291d0f
+2026-12-01 14:24,2026-12-01 17:13,tw_close,trump,trump,zh,理財周刊,0.0,1112d16f6778
+2026-12-01 13:27,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,www.lakepowellwaterlevel.com,0.0,11525efe59e3
+2026-12-01 16:55,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,Newtalk新聞,-1.0,11aa0d417550
+2026-12-01 13:25,2026-12-01 17:13,tw_close,memory,memory,en,BigGo Finance,0.0,11aad8530eee
+2026-12-01 15:57,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,WSJ,0.0,11bb22291d0f
 2026-12-01 04:56,2026-12-01 13:36,us_open,memory,ai_nvidia|memory,en,조선일보,0.0,11e03ed25a25
-2026-12-01 12:53,2026-12-01 14:52,tw_close,memory,memory,zh,AAstocks,0.0,11e338a8baea
-2026-12-01 09:46,2026-12-01 14:52,tw_close,memory,memory,zh,DIGITIMES,0.0,11f49622c023
+2026-12-01 12:53,2026-12-01 17:13,tw_close,memory,memory,zh,AAstocks,0.0,11e338a8baea
+2026-12-01 09:46,2026-12-01 17:13,tw_close,memory,memory,zh,DIGITIMES,0.0,11f49622c023
 2026-12-01 11:26,2026-12-01 13:15,us_open,ai_nvidia,ai_nvidia,zh,MoneyDJ,0.0,12236217c2ac
-2026-12-01 07:59,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,央视网,-1.0,1239c49f9c55
+2026-12-01 13:55,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,BigGo 財經,0.0,1224219357b9
+2026-12-01 07:59,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,央视网,-1.0,1239c49f9c55
 2026-12-01 12:21,2026-12-01 14:52,tw_close,trump,trump,en,The Independent,0.0,12f7168cf9d8
 2026-12-01 03:00,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,工商時報,-1.0,135eb6900b6a
-2026-12-01 12:19,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,DIGITIMES,0.0,136c3e900c35
-2026-12-01 13:06,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,FXStreet,1.0,139891fc8295
+2026-12-01 12:19,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,DIGITIMES,0.0,136c3e900c35
+2026-12-01 11:40,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,三立新聞,1.0,137cf45b901c
+2026-12-01 13:06,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,FXStreet,1.0,139891fc8295
+2026-12-01 17:00,2026-12-01 17:13,tw_close,us_market,us_market,zh,鉅亨網,1.0,139d87da79d2
+2026-12-01 14:28,2026-12-01 17:13,tw_close,tsmc,tsmc|tw_market,zh,UDN,0.0,151787d194f2
 2026-12-01 05:59,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,鉅亨網,1.0,153d5247ba4b
+2026-12-01 15:31,2026-12-01 17:13,tw_close,oil_gold,fed_rates|oil_gold,zh,鉅亨網,-1.0,15b9cd4ffdca
 2026-12-01 00:11,2026-12-01 14:52,tw_close,asia_market,asia_market,en,Yahoo! Finance Canada,0.0,16192ce9950b
 2026-12-01 13:26,2026-12-01 13:36,us_open,war_geo,war_geo,zh,Yahoo新聞,-1.0,1681c2b1ce68
-2026-12-01 06:55,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,EnergyNow.com,0.0,1685e5f3eba8
+2026-12-01 06:55,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,EnergyNow.com,0.0,1685e5f3eba8
 2026-12-01 09:11,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,16d79528f1d2
 2026-12-01 10:36,2026-12-01 14:52,tw_close,asia_market,asia_market,en,BigGo Finance,0.0,1713d26d03ed
 2026-12-01 01:39,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Yahoo! Finance Canada,0.0,174c43906332
-2026-12-01 07:35,2026-12-01 14:52,tw_close,trump,trump,zh,BigGo 財經,1.0,1851e4af3fb8
-2026-12-01 10:22,2026-12-01 14:52,tw_close,memory,memory,en,36Kr,0.0,187ba889bea9
-2026-12-01 05:33,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,FXStreet,0.0,18ded9e7f7e8
+2026-12-01 15:24,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,ETtoday財經雲,0.0,1803ef337c07
+2026-12-01 07:35,2026-12-01 17:13,tw_close,trump,trump,zh,BigGo 財經,1.0,1851e4af3fb8
+2026-12-01 10:22,2026-12-01 17:13,tw_close,memory,memory,en,eu.36kr.com,0.0,187ba889bea9
+2026-12-01 05:33,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,FXStreet,0.0,18ded9e7f7e8
 2026-12-01 07:45,2026-12-01 10:19,tw_close,memory,memory,en,파이낸셜뉴스,0.0,18eb9bec2502
+2026-12-01 15:24,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,TVBS新聞,0.0,190e8edd590f
 2026-12-01 05:35,2026-12-01 10:19,tw_close,tw_market,tw_market,zh,三立新聞,0.0,191b350e1b73
 2026-12-01 02:07,2026-12-01 05:43,tw_close,fed_rates,fed_rates,zh,www.tmgm.com,-1.0,19525740b224
 2026-12-01 06:01,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,工商時報,-1.0,195eaf79a1f2
-2026-12-01 09:30,2026-12-01 14:52,tw_close,memory,memory,zh,T客邦,1.0,1965ff6f4add
+2026-12-01 09:30,2026-12-01 17:13,tw_close,memory,memory,zh,T客邦,1.0,1965ff6f4add
 2026-12-01 12:49,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,Rti 中央廣播電臺,0.0,196676291cb0
+2026-12-01 17:07,2026-12-01 17:13,tw_close,fed_rates,fed_rates|oil_gold,en,Anadolu Ajansı,0.0,19e09ff04763
 2026-12-01 03:00,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,工商時報,0.0,19e65c20635e
 2026-12-01 02:06,2026-12-01 14:52,tw_close,asia_market,asia_market,en,TradingView,1.0,1a5068be6183
 2026-12-01 10:30,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia|us_market,zh,鉅亨網,0.0,1a7aef84950d
-2026-12-01 14:27,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,FXStreet,-1.0,1aac861563db
+2026-12-01 14:27,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,FXStreet,-1.0,1aac861563db
 2026-12-01 10:28,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,The New Indian Express,-1.0,1abc0ea5e933
 2026-12-01 06:50,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,NBC News,-1.0,1bcd8b01b4cf
 2026-12-01 11:28,2026-12-01 13:36,us_open,tsmc,tsmc|war_geo,en,TIKR.com,-1.0,1c875692d330
-2026-12-01 01:09,2026-12-01 14:52,tw_close,us_market,us_market,en,Fortune,0.0,1cc395ef2988
+2026-12-01 01:09,2026-12-01 17:13,tw_close,us_market,us_market,en,Fortune,0.0,1cc395ef2988
 2026-12-01 08:29,2026-12-01 13:15,us_open,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,1ce736afe40b
-2026-12-01 12:47,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,Storm.mg,-1.0,1d2f78debaac
-2026-12-01 10:37,2026-12-01 14:52,tw_close,memory,memory,zh,鏈新聞 ABMedia,0.0,1d91f9f86484
-2026-12-01 08:47,2026-12-01 14:52,tw_close,tsmc,trump|tsmc,en,FOX 10 Phoenix,0.0,1ddb34158127
-2026-12-01 14:27,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,風火輪傳媒有限公司,-1.0,1e1d2a149508
+2026-12-01 12:47,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,Storm.mg,-1.0,1d2f78debaac
+2026-12-01 10:37,2026-12-01 17:13,tw_close,memory,memory,zh,鏈新聞 ABMedia,0.0,1d91f9f86484
+2026-12-01 08:47,2026-12-01 17:13,tw_close,tsmc,trump|tsmc,en,FOX 10 Phoenix,0.0,1ddb34158127
+2026-12-01 14:27,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,風火輪傳媒有限公司,-1.0,1e1d2a149508
+2026-12-01 16:38,2026-12-01 17:13,tw_close,asia_market,asia_market|us_market,zh,TVBS新聞,0.0,1e1fb06b8ad1
 2026-12-01 09:25,2026-12-01 13:15,us_open,trump,trump|war_geo,en,Bloomberg.com,-1.0,1e52ca86ebd0
 2026-12-01 11:26,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,Newtalk新聞,1.0,1e5813e5f916
-2026-12-01 06:31,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,WSYX,0.0,1e863aa059ce
+2026-12-01 06:31,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,WSYX,0.0,1e863aa059ce
 2026-12-01 04:03,2026-12-01 05:27,tw_close,tw_market,tw_market,zh,三立新聞,1.0,1e8979e3c005
-2026-12-01 06:29,2026-12-01 13:36,us_open,war_geo,war_geo,zh,民視新聞網,0.0,1e8abf4d06a0
-2026-12-01 03:09,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,CMoney,0.0,1e9aa2f22eb1
-2026-12-01 10:43,2026-12-01 14:52,tw_close,trump,trump,en,NH Journal,-1.0,1ef326183f51
-2026-12-01 03:00,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,工商時報,0.0,1f2970fb28da
+2026-12-01 06:29,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,民視新聞網,0.0,1e8abf4d06a0
+2026-12-01 03:09,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,CMoney,0.0,1e9aa2f22eb1
+2026-12-01 10:43,2026-12-01 17:13,tw_close,trump,trump,en,NH Journal,-1.0,1ef326183f51
+2026-12-01 03:00,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,工商時報,0.0,1f2970fb28da
 2026-12-01 06:03,2026-12-01 13:15,us_open,ai_nvidia,ai_nvidia,zh,旺得富理財網,0.0,1f440b309ab0
 2026-12-01 07:47,2026-12-01 10:19,tw_close,fed_rates,fed_rates,en,FXStreet,0.0,1fa8f025deec
 2026-12-01 09:24,2026-12-01 14:52,tw_close,trump,trump,zh,好房網News,-1.0,1fb02c917590
 2026-12-01 00:30,2026-12-01 10:13,asia_open,fed_rates,fed_rates,en,www.lakepowellwaterlevel.com,0.0,1fd757db4493
-2026-12-01 06:01,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,UDN,0.0,2020f1d646bd
+2026-12-01 12:32,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Bankrate,0.0,1ffae81c00df
+2026-12-01 06:01,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,UDN,0.0,2020f1d646bd
 2026-12-01 06:49,2026-12-01 10:19,tw_close,oil_gold,oil_gold,zh,Investing.com 香港 - 股市報價& 財經新聞,0.0,203876d03b87
 2026-12-01 06:35,2026-12-01 08:42,asia_open,us_market,us_market,zh,經濟日報,1.0,204c76dd756d
-2026-12-01 06:11,2026-12-01 14:52,tw_close,trump,trump,en,MedTech Dive,-1.0,2072b53618ec
-2026-12-01 01:35,2026-12-01 14:52,tw_close,memory,memory,zh,Yahoo新聞,1.0,20a3039d8af4
-2026-12-01 05:52,2026-12-01 14:52,tw_close,trump,trump,zh,三立新聞,-1.0,20b37220711e
-2026-12-01 14:07,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,The Washington Post,0.0,21162380361b
+2026-12-01 06:11,2026-12-01 17:13,tw_close,trump,trump,en,MedTech Dive,-1.0,2072b53618ec
+2026-12-01 16:31,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump|tsmc,zh,TechNews 科技新報,0.0,207469cd55d3
+2026-12-01 01:35,2026-12-01 17:13,tw_close,memory,memory,zh,Yahoo新聞,1.0,20a3039d8af4
+2026-12-01 05:52,2026-12-01 17:13,tw_close,trump,trump,zh,三立新聞,-1.0,20b37220711e
+2026-12-01 15:07,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,The Washington Post,0.0,21162380361b
 2026-12-01 08:44,2026-12-01 10:19,tw_close,asia_market,asia_market,en,WSJ,0.0,21de20bf27af
 2026-12-01 08:23,2026-12-01 10:19,tw_close,trump,trump|tw_market,zh,翻爆,1.0,222872c7e335
 2026-12-01 09:25,2026-12-01 13:36,us_open,oil_gold,oil_gold,zh,BigGo 財經,0.0,22c36b683c6c
-2026-12-01 06:00,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,工商時報,0.0,233f0a48eb75
-2026-12-01 06:05,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,工商時報,0.0,2341f67c1b7e
-2026-12-01 08:45,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,鉅亨號,0.0,238adcecac9d
+2026-12-01 06:00,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,工商時報,0.0,233f0a48eb75
+2026-12-01 06:05,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,工商時報,0.0,2341f67c1b7e
+2026-12-01 08:45,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,鉅亨號,0.0,238adcecac9d
 2026-12-01 01:30,2026-12-01 05:27,tw_close,memory,memory,zh,三立新聞,1.0,23b17a271363
-2026-12-01 14:32,2026-12-01 14:52,tw_close,fed_rates,ai_nvidia|fed_rates,zh,BigGo 財經,-1.0,243acb7ee1d8
+2026-12-01 14:32,2026-12-01 17:13,tw_close,fed_rates,ai_nvidia|fed_rates,zh,BigGo 財經,-1.0,243acb7ee1d8
 2026-12-01 04:00,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,CNN,0.0,246a0ba645d7
 2026-12-01 10:12,2026-12-01 10:19,tw_close,oil_gold,oil_gold,zh,香港文匯報,1.0,2482015e0f14
 2026-12-01 00:00,2026-12-01 08:42,asia_open,trump,trump,zh,理財週刊,1.0,24a1100e2685
-2026-12-01 06:04,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,中央社 CNA,1.0,24d834944344
+2026-12-01 06:04,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,中央社 CNA,1.0,24d834944344
+2026-12-01 14:49,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,TVBS新聞,-1.0,24da2d342b30
 2026-12-01 06:17,2026-12-01 13:36,us_open,trump,ai_nvidia|trump,en,Orange County Register,-1.0,25a954796618
+2026-12-01 01:47,2026-12-01 17:13,tw_close,war_geo,war_geo,en,LIGA.net,-0.333,25df5793181d
 2026-12-01 06:18,2026-12-01 13:36,us_open,oil_gold,oil_gold,zh,經濟日報,1.0,25feb583185e
 2026-12-01 00:53,2026-12-01 14:52,tw_close,us_market,oil_gold|us_market,zh,LINE TODAY,0.0,2622b474c0a2
 2026-12-01 12:20,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,CMoney投資網誌,1.0,2623d90e0f99
 2026-12-01 05:30,2026-12-01 08:42,asia_open,trump,ai_nvidia|trump,zh,自由財經,0.0,268f8d55cde7
+2026-12-01 15:36,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,BigGo Finance,0.333,26b60b69aad3
+2026-12-01 15:34,2026-12-01 17:13,tw_close,memory,memory,zh,富聯網,0.0,2770b3103b64
 2026-12-01 02:20,2026-12-01 13:15,us_open,trump,trump,zh,大紀元,0.0,2771c7216e53
 2026-12-01 02:59,2026-12-01 05:43,tw_close,fed_rates,fed_rates,en,www.tmgm.com,-1.0,27acbba2638d
-2026-12-01 13:52,2026-12-01 14:52,tw_close,tsmc,tsmc|tw_market,zh,Yahoo股市,0.0,27ed7c38e749
-2026-12-01 07:20,2026-12-01 14:52,tw_close,memory,memory,zh,on.cc東網,0.0,28217362f350
+2026-12-01 16:58,2026-12-01 17:13,tw_close,tsmc,tsmc|tw_market,zh,Yahoo股市,0.0,27ed7c38e749
+2026-12-01 07:20,2026-12-01 17:13,tw_close,memory,memory,zh,on.cc東網,0.0,28217362f350
 2026-12-01 07:28,2026-12-01 10:19,tw_close,memory,memory,zh,富聯網,0.0,282220a465e6
 2026-12-01 07:27,2026-12-01 10:19,tw_close,tsmc,tsmc|tw_market,zh,太報 TaiSounds,0.0,289ae2473a47
 2026-12-01 06:33,2026-12-01 14:52,tw_close,us_market,us_market,zh,鉅亨網,0.5,29a8bdda9f61
 2026-12-01 10:26,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,永豐金證券,0.0,29ddb42a92f5
-2026-12-01 13:15,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,FTNN新聞,1.0,2a1af40d0f65
-2026-12-01 10:37,2026-12-01 14:52,tw_close,trump,trump,zh,鉅亨號,0.0,2a3df5e1b5c7
+2026-12-01 13:15,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,FTNN新聞,1.0,2a1af40d0f65
+2026-12-01 10:37,2026-12-01 17:13,tw_close,trump,trump,zh,鉅亨號,0.0,2a3df5e1b5c7
+2026-12-01 15:18,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Investing.com India,0.0,2a5c62115d4d
 2026-12-01 03:00,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,2a8f761e50d9
-2026-12-01 05:30,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,自由時報,0.0,2b38a8c43a19
+2026-12-01 05:30,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,自由時報,0.0,2b38a8c43a19
 2026-12-01 08:30,2026-12-01 13:15,us_open,oil_gold,oil_gold,zh,Moomoo,-1.0,2b3b82ce59ef
-2026-12-01 10:03,2026-12-01 13:15,us_open,us_market,tw_market|us_market,zh,三立新聞,0.0,2c0b7ab1986a
+2026-12-01 10:10,2026-12-01 17:13,tw_close,us_market,tw_market|us_market,zh,三立新聞,0.0,2c0b7ab1986a
 2026-12-01 09:16,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,自由軍武頻道,0.0,2ccbc4d88469
-2026-12-01 07:45,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,PBS,0.0,2cf349567941
-2026-12-01 07:51,2026-12-01 14:52,tw_close,us_market,us_market,en,Reuters,1.0,2d76d0b80e61
-2026-12-01 08:42,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,自由財經,-1.0,2d88947b36aa
-2026-12-01 08:19,2026-12-01 14:52,tw_close,us_market,us_market,zh,富聯網,1.0,2da45f0fae32
-2026-12-01 07:30,2026-12-01 14:52,tw_close,memory,memory|tw_market,zh,CMoney投資網誌,1.0,2ddcc33a3e5e
-2026-12-01 09:39,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,商傳媒,-1.0,2eaa1d518331
-2026-12-01 13:24,2026-12-01 14:52,tw_close,oil_gold,fed_rates|oil_gold,zh,富聯網,-1.0,2f0689686652
-2026-12-01 11:43,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,The Free Press,0.0,2f5460ecaa94
-2026-12-01 11:05,2026-12-01 13:36,us_open,fed_rates,fed_rates|oil_gold|war_geo,en,BigGo Finance,-1.0,2f5c7c9e1bf4
-2026-12-01 06:30,2026-12-01 14:52,tw_close,memory,memory,en,IndexBox,0.0,308c73bd6695
-2026-12-01 12:29,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Mining.com,-1.0,31529cb50e26
+2026-12-01 07:45,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,PBS,0.0,2cf349567941
+2026-12-01 07:51,2026-12-01 17:13,tw_close,us_market,us_market,en,Reuters,1.0,2d76d0b80e61
+2026-12-01 08:42,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,自由財經,-1.0,2d88947b36aa
+2026-12-01 08:19,2026-12-01 17:13,tw_close,us_market,us_market,zh,富聯網,1.0,2da45f0fae32
+2026-12-01 07:30,2026-12-01 17:13,tw_close,memory,memory|tw_market,zh,CMoney投資網誌,1.0,2ddcc33a3e5e
+2026-12-01 06:11,2026-12-01 17:13,tw_close,us_market,us_market,zh,LINE TODAY,0.5,2e898994d7ae
+2026-12-01 09:39,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,商傳媒,-1.0,2eaa1d518331
+2026-12-01 13:24,2026-12-01 17:13,tw_close,oil_gold,fed_rates|oil_gold,zh,富聯網,-1.0,2f0689686652
+2026-12-01 11:43,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,The Free Press,0.0,2f5460ecaa94
+2026-12-01 11:05,2026-12-01 17:13,tw_close,fed_rates,fed_rates|oil_gold|war_geo,en,BigGo Finance,-1.0,2f5c7c9e1bf4
+2026-12-01 16:51,2026-12-01 17:13,tw_close,trump,trump,zh,經濟日報,0.0,3069f4fd81a4
+2026-12-01 15:52,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,308996dd4d30
+2026-12-01 06:30,2026-12-01 17:13,tw_close,memory,memory,en,IndexBox,0.0,308c73bd6695
+2026-12-01 17:08,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Mining.com,-1.0,31529cb50e26
 2026-12-01 01:51,2026-12-01 13:15,us_open,fed_rates,fed_rates,zh,www.tmgm.com,-1.0,31539dceae75
-2026-12-01 10:40,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,CMoney投資網誌,0.0,31d0c14cdb05
+2026-12-01 10:40,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,CMoney投資網誌,0.0,31d0c14cdb05
 2026-12-01 12:39,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,大紀元,0.0,31d23e931807
-2026-12-01 02:29,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,Barron's,0.0,31e1b0024c2f
-2026-12-01 11:00,2026-12-01 14:52,tw_close,memory,memory,zh,CMoney投資網誌,1.0,31ea383f53bc
-2026-12-01 09:21,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,CMoney投資網誌,-1.0,3296066579a3
+2026-12-01 02:29,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Barron's,0.0,31e1b0024c2f
+2026-12-01 11:00,2026-12-01 17:13,tw_close,memory,memory,zh,CMoney投資網誌,1.0,31ea383f53bc
+2026-12-01 15:17,2026-12-01 17:13,tw_close,fed_rates,fed_rates|us_market,en,WSJ,-1.0,32253e8273d3
+2026-12-01 09:21,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,CMoney投資網誌,-1.0,3296066579a3
 2026-12-01 06:24,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,en,Independent Institute,0.0,32aeab68a1d0
+2026-12-01 16:05,2026-12-01 17:13,tw_close,asia_market,asia_market|tw_market,zh,Yahoo新聞,0.0,338fc94054b4
 2026-12-01 13:01,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,en,Bozeman Daily Chronicle,0.0,341bc81200ec
 2026-12-01 08:00,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,富聯網,0.0,344489f353da
-2026-12-01 03:35,2026-12-01 14:52,tw_close,trump,trump,en,Crain's Cleveland,-1.0,34606d7dfafd
+2026-12-01 13:28,2026-12-01 17:13,tw_close,asia_market,asia_market|us_market,en,Times Union,1.0,345c449fd896
+2026-12-01 03:35,2026-12-01 17:13,tw_close,trump,trump,en,Crain's Cleveland,-1.0,34606d7dfafd
 2026-12-01 06:52,2026-12-01 10:19,tw_close,oil_gold,oil_gold,zh,LINE TODAY,1.0,347719fd36f2
 2026-12-01 09:50,2026-12-01 14:52,tw_close,trump,trump,zh,理財周刊,0.0,34c36efa45c3
-2026-12-01 11:53,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,Rti 中央廣播電臺,-1.0,34eeaf79e966
-2026-12-01 01:54,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Axios,-1.0,361408ea41a1
-2026-12-01 11:50,2026-12-01 14:52,tw_close,war_geo,war_geo,en,ABC News & Headlines – Australian Broadcasting Corporation,-1.0,36145a76c4d1
-2026-12-01 04:17,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,大公文匯網,0.0,36df8584c043
+2026-12-01 11:53,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,Rti 中央廣播電臺,-1.0,34eeaf79e966
+2026-12-01 15:05,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,WSJ,0.0,353a9e2434f9
+2026-12-01 16:44,2026-12-01 17:13,tw_close,war_geo,trump|war_geo,zh,鉅亨網,-1.0,35523ac17e7e
+2026-12-01 14:07,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,中央社 CNA,0.0,357c38668fca
+2026-12-01 08:04,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,BBC,0.0,359251fdfc37
+2026-12-01 06:54,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Axios,-1.0,361408ea41a1
+2026-12-01 11:50,2026-12-01 17:13,tw_close,war_geo,war_geo,en,ABC News & Headlines – Australian Broadcasting Corporation,-1.0,36145a76c4d1
+2026-12-01 15:32,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,Yahoo新聞,0.0,36ba42acb032
+2026-12-01 04:17,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,大公文匯網,0.0,36df8584c043
 2026-12-01 09:20,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,www.tmgm.com,0.0,37256f39ba94
 2026-12-01 06:37,2026-12-01 14:52,tw_close,oil_gold,fed_rates|oil_gold,zh,TradingView,-1.0,37bcf64b4535
-2026-12-01 11:19,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,橙新聞,-1.0,37ebdf9443fc
+2026-12-01 11:19,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,橙新聞,-1.0,37ebdf9443fc
+2026-12-01 16:08,2026-12-01 17:13,tw_close,tsmc,tsmc,zh,自由財經,0.0,3804e060c90b
 2026-12-01 04:41,2026-12-01 14:52,tw_close,war_geo,oil_gold|war_geo,zh,鉅亨網,0.0,3820ee4d73cb
 2026-12-01 00:36,2026-12-01 10:19,tw_close,war_geo,war_geo,zh,中華新聞雲／中華日報,1.0,3854dbd488f6
-2026-12-01 08:51,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,巴士的報,0.0,387f60bd1274
+2026-12-01 08:51,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,巴士的報,0.0,387f60bd1274
 2026-12-01 09:00,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Yahoo Finance,-1.0,388b3e7ff8ff
 2026-12-01 08:33,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,優分析 UAnalyze,0.0,38af45fe9547
-2026-12-01 02:05,2026-12-01 14:52,tw_close,memory,asia_market|memory,zh,BigGo 財經,1.0,39be6bb596dc
-2026-12-01 11:26,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,TradingView,-1.0,3ab00a13976a
+2026-12-01 15:39,2026-12-01 17:13,tw_close,trump,trump|war_geo,zh,Yahoo新聞,-1.0,394b3b6c4845
+2026-12-01 16:06,2026-12-01 17:13,tw_close,memory,memory,zh,FTNN新聞,1.0,3950a9d28f1f
+2026-12-01 02:05,2026-12-01 17:13,tw_close,memory,asia_market|memory,zh,BigGo 財經,1.0,39be6bb596dc
+2026-12-01 11:26,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,TradingView,-1.0,3ab00a13976a
 2026-12-01 00:08,2026-12-01 00:50,alerts,ai_nvidia,ai_nvidia,en,Crypto Briefing,0.0,3aeae95afdba
-2026-12-01 13:00,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,民視新聞網,-1.0,3b067be2c7b2
-2026-12-01 07:04,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Realtor.com,0.0,3b46fd9813ef
+2026-12-01 13:00,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,民視新聞網,-1.0,3b067be2c7b2
+2026-12-01 07:04,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Realtor.com,0.0,3b46fd9813ef
 2026-12-01 04:03,2026-12-01 05:43,tw_close,war_geo,war_geo,zh,天下雜誌,0.0,3b4ef7680586
 2026-12-01 02:25,2026-12-01 14:52,tw_close,war_geo,oil_gold|war_geo,zh,DIGITIMES,-1.0,3b6f1eaba8d8
-2026-12-01 10:22,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,ETtoday新聞雲,0.0,3e80eba2bd27
+2026-12-01 16:53,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,Newtalk新聞,0.0,3c160b713738
+2026-12-01 15:22,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,TNL The News Lens 關鍵評論網,0.0,3df7cbfe8fdd
+2026-12-01 10:22,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,ETtoday新聞雲,0.0,3e80eba2bd27
 2026-12-01 08:56,2026-12-01 10:19,tw_close,asia_market,asia_market,en,BigGo Finance,0.0,3ea4ff648411
 2026-12-01 05:15,2026-12-01 10:13,asia_open,oil_gold,oil_gold,en,GoldSilver,-1.0,3edaa55df57c
-2026-12-01 09:18,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia|tw_market,zh,中央社 CNA,1.0,3fda45245478
+2026-12-01 09:18,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia|tw_market,zh,中央社 CNA,1.0,3fda45245478
 2026-12-01 06:38,2026-12-01 10:19,tw_close,oil_gold,oil_gold,zh,CMoney,0.0,40318bc649bf
-2026-12-01 10:03,2026-12-01 14:52,tw_close,asia_market,asia_market|fed_rates,en,Reuters,0.0,40631cd0dcfa
+2026-12-01 10:03,2026-12-01 17:13,tw_close,asia_market,asia_market|fed_rates,en,Reuters,0.0,40631cd0dcfa
 2026-12-01 12:47,2026-12-01 13:15,us_open,oil_gold,oil_gold,en,www.tmgm.com,0.0,407f5b536305
-2026-12-01 05:17,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Baseball Hall of Fame,0.0,40826c46ae25
-2026-12-01 13:57,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,商傳媒,0.0,4083428917ee
-2026-12-01 10:55,2026-12-01 14:52,tw_close,trump,memory|trump,zh,Storm.mg,1.0,40b16579e2f3
-2026-12-01 00:08,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,中國評論新聞,0.0,417e140feb51
+2026-12-01 05:17,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Baseball Hall of Fame,0.0,40826c46ae25
+2026-12-01 13:57,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,商傳媒,0.0,4083428917ee
+2026-12-01 16:01,2026-12-01 17:13,tw_close,asia_market,asia_market|tw_market,zh,自由財經,-1.0,40a3edc8becb
+2026-12-01 10:55,2026-12-01 17:13,tw_close,trump,memory|trump,zh,Storm.mg,1.0,40b16579e2f3
+2026-12-01 00:08,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,中國評論新聞,0.0,417e140feb51
+2026-12-01 16:29,2026-12-01 17:13,tw_close,war_geo,war_geo,en,Ammon News,0.0,4184c1a18265
+2026-12-01 15:40,2026-12-01 17:13,tw_close,trump,trump,zh,Storm.mg,1.0,418f97f77b94
+2026-12-01 15:58,2026-12-01 17:13,tw_close,tsmc,tsmc,zh,CMoney,0.0,419dcd6648c8
 2026-12-01 13:56,2026-12-01 14:52,tw_close,memory,memory,zh,鉅亨網,0.0,422a1ec07c6b
 2026-12-01 11:12,2026-12-01 13:36,us_open,oil_gold,oil_gold,en,Moneycontrol.com,0.0,4273b25cb00b
 2026-12-01 01:30,2026-12-01 05:43,tw_close,us_market,us_market,zh,自由財經,-1.0,42eda2041c74
-2026-12-01 11:49,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Livemint,0.0,42fe4c2957bd
-2026-12-01 13:22,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,三嘻行動哇 Yipee!,0.0,4303e5340af1
+2026-12-01 11:49,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Livemint,0.0,42fe4c2957bd
+2026-12-01 13:22,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,三嘻行動哇 Yipee!,0.0,4303e5340af1
 2026-12-01 09:03,2026-12-01 13:36,us_open,tsmc,tsmc|tw_market,zh,ETtoday財經雲,0.0,430e00aab576
-2026-12-01 02:31,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Forbes,-1.0,433f888c4225
-2026-12-01 08:05,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia|war_geo,en,The Motley Fool,-1.0,436608fb6d23
-2026-12-01 13:01,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,Bloomberg.com,0.0,43e674ab83fd
+2026-12-01 02:31,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Forbes,-1.0,433f888c4225
+2026-12-01 08:05,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia|war_geo,en,The Motley Fool,-1.0,436608fb6d23
+2026-12-01 13:01,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Bloomberg.com,0.0,43e674ab83fd
 2026-12-01 05:30,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,自由財經,1.0,43f5fcb6eb66
-2026-12-01 05:39,2026-12-01 14:52,tw_close,war_geo,war_geo,en,France 24,-0.333,440222eb17f8
+2026-12-01 05:39,2026-12-01 17:13,tw_close,war_geo,war_geo,en,France 24,-0.333,440222eb17f8
 2026-12-01 04:37,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,中央社 CNA,0.0,4474f1e51133
-2026-12-01 09:53,2026-12-01 14:52,tw_close,asia_market,asia_market,en,Korea JoongAng Daily,1.0,44c56e4d095a
+2026-12-01 16:08,2026-12-01 17:13,tw_close,asia_market,asia_market,en,TradingView,0.0,447e3746fc9a
+2026-12-01 09:53,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Korea JoongAng Daily,1.0,44c56e4d095a
+2026-12-01 16:42,2026-12-01 17:13,tw_close,asia_market,asia_market|tw_market,zh,自由財經,1.0,44d076dac3f3
 2026-12-01 03:07,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,en,Benzinga,1.0,4535221b6013
 2026-12-01 02:08,2026-12-01 05:43,tw_close,fed_rates,fed_rates,en,BBC,0.0,45b1acfb3b65
+2026-12-01 15:39,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,太報 TaiSounds,0.0,45b5544b98c3
+2026-12-01 16:22,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,永豐金證券,1.0,45fed10bd70b
 2026-12-01 00:49,2026-12-01 05:27,tw_close,war_geo,war_geo,zh,富途牛牛,1.0,4651426c572d
 2026-12-01 07:42,2026-12-01 10:19,tw_close,tsmc,tsmc,zh,CMoney,0.0,46b949da5eb9
-2026-12-01 01:44,2026-12-01 14:52,tw_close,tsmc,trump|tsmc,en,TradingView,0.0,46dbcd94969a
+2026-12-01 01:44,2026-12-01 17:13,tw_close,trump,trump|tsmc,en,TradingView,0.0,46dbcd94969a
 2026-12-01 03:37,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,en,Mother Jones,0.0,4739f73afc16
 2026-12-01 01:11,2026-12-01 14:52,tw_close,asia_market,asia_market|memory,zh,FinanceFeeds,1.0,4769594bc2a9
 2026-12-01 04:10,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,47996ba3d560
-2026-12-01 11:07,2026-12-01 14:52,tw_close,us_market,us_market,en,WSJ,0.0,47b74193f95e
+2026-12-01 11:07,2026-12-01 17:13,tw_close,us_market,us_market,en,WSJ,0.0,47b74193f95e
 2026-12-01 00:08,2026-12-01 05:27,tw_close,war_geo,war_geo,zh,台灣中評網,0.0,47bd34ac81df
 2026-12-01 08:50,2026-12-01 10:13,asia_open,trump,memory|trump,zh,鉅亨網,0.0,47c362cab8ec
 2026-12-01 07:56,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,zh,www.tmgm.com,-1.0,48547b75918b
 2026-12-01 06:00,2026-12-01 14:52,tw_close,memory,memory,en,TradingView,1.0,486dd87a7d41
 2026-12-01 05:39,2026-12-01 10:19,tw_close,us_market,ai_nvidia|us_market,zh,世界新聞網,1.0,488b539a45be
-2026-12-01 04:42,2026-12-01 14:52,tw_close,us_market,us_market,en,Yahoo Finance,0.0,48e07261d75c
+2026-12-01 04:42,2026-12-01 17:13,tw_close,us_market,us_market,en,Yahoo Finance,0.0,48e07261d75c
 2026-12-01 05:01,2026-12-01 10:19,tw_close,us_market,us_market,zh,TradingView,0.0,49030eeff656
-2026-12-01 13:41,2026-12-01 14:52,tw_close,tsmc,tsmc|tw_market,zh,中央社 CNA,0.0,4981c1571e25
-2026-12-01 07:41,2026-12-01 14:52,tw_close,tsmc,tsmc,en,digitimes,0.0,4a16e3f9878a
+2026-12-01 11:30,2026-12-01 17:13,tw_close,trump,fed_rates|trump|us_market,zh,鉅亨網,0.0,4967792049da
+2026-12-01 13:41,2026-12-01 17:13,tw_close,tsmc,tsmc|tw_market,zh,中央社 CNA,0.0,4981c1571e25
+2026-12-01 07:41,2026-12-01 17:13,tw_close,tsmc,tsmc,en,digitimes,0.0,4a16e3f9878a
 2026-12-01 09:55,2026-12-01 10:19,tw_close,memory,memory,en,BigGo Finance,-1.0,4a441ef00a75
-2026-12-01 06:49,2026-12-01 14:52,tw_close,us_market,tsmc|us_market,zh,自由財經,1.0,4a7a1449bcd3
-2026-12-01 01:35,2026-12-01 14:52,tw_close,trump,trump,zh,UDN,-1.0,4afcdd0e9ff9
+2026-12-01 06:49,2026-12-01 17:13,tw_close,us_market,tsmc|us_market,zh,自由財經,1.0,4a7a1449bcd3
+2026-12-01 15:49,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,www.tmgm.com,-1.0,4aa8afd93f41
+2026-12-01 01:35,2026-12-01 17:13,tw_close,trump,trump,zh,UDN,-1.0,4afcdd0e9ff9
 2026-12-01 10:39,2026-12-01 13:36,us_open,trump,trump,zh,Yahoo新聞,0.0,4b4b748841bb
 2026-12-01 09:15,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,TradingView,0.0,4bcf10d7d31c
 2026-12-01 04:50,2026-12-01 10:19,tw_close,tsmc,ai_nvidia|tsmc,en,The Globe and Mail,0.0,4bd1dbd4cc57
@@ -239,223 +295,271 @@
 2026-12-01 02:48,2026-12-01 05:43,tw_close,war_geo,war_geo,zh,Moomoo,-1.0,4c40999e78e6
 2026-12-01 09:21,2026-12-01 10:19,tw_close,memory,memory,en,Korea IT Times,1.0,4c5363f03e15
 2026-12-01 11:24,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump|us_market,zh,Newtalk新聞,1.0,4c66597e16f5
-2026-12-01 07:03,2026-12-01 14:52,tw_close,trump,trump|war_geo,en,Oninvest,-1.0,4c9dffbc36ce
+2026-12-01 07:03,2026-12-01 17:13,tw_close,trump,trump|war_geo,en,Oninvest,-1.0,4c9dffbc36ce
 2026-12-01 05:47,2026-12-01 13:36,us_open,war_geo,war_geo,zh,pathofdemocracy.hk,1.0,4cd2e6b2bf94
 2026-12-01 09:56,2026-12-01 13:36,us_open,trump,ai_nvidia|trump,zh,非凡新聞台,0.0,4cdeaf35ac68
-2026-12-01 05:30,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,自由時報,1.0,4d1a127ee27c
+2026-12-01 15:20,2026-12-01 17:13,tw_close,memory,memory,zh,經濟日報,1.0,4d187d2c3c71
+2026-12-01 05:30,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,自由時報,1.0,4d1a127ee27c
 2026-12-01 05:44,2026-12-01 13:15,us_open,fed_rates,fed_rates,en,The Columbus Dispatch,0.0,4d626a31c4f5
 2026-12-01 01:20,2026-12-01 08:42,asia_open,war_geo,war_geo,zh,LINE TODAY,1.0,4da575c6fd1b
 2026-12-01 00:02,2026-12-01 13:15,us_open,war_geo,war_geo,en,ОВД-Инфо,-1.0,4db5e9303322
 2026-12-01 12:22,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,FlipItMoney,-1.0,4e07f72bfefe
-2026-12-01 14:12,2026-12-01 14:52,tw_close,us_market,us_market,zh,永豐金證券,1.0,4e3b3662a95b
+2026-12-01 14:12,2026-12-01 17:13,tw_close,us_market,us_market,zh,永豐金證券,1.0,4e3b3662a95b
 2026-12-01 06:00,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,4e6de96bd779
-2026-12-01 06:35,2026-12-01 14:52,tw_close,memory,memory,zh,BigGo 財經,0.0,4eb3a70b34dc
-2026-12-01 11:05,2026-12-01 14:52,tw_close,oil_gold,fed_rates|oil_gold,zh,BigGo 財經,-1.0,4f5fe0c29e2e
-2026-12-01 08:13,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,永豐金證券,1.0,4f81768cc86a
+2026-12-01 06:35,2026-12-01 17:13,tw_close,memory,memory,zh,BigGo 財經,0.0,4eb3a70b34dc
+2026-12-01 11:05,2026-12-01 17:13,tw_close,oil_gold,fed_rates|oil_gold,zh,BigGo 財經,-1.0,4f5fe0c29e2e
+2026-12-01 08:13,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,永豐金證券,1.0,4f81768cc86a
 2026-12-01 11:13,2026-12-01 14:52,tw_close,us_market,us_market,en,investingLive,0.0,4fad7b2bf373
-2026-12-01 10:49,2026-12-01 14:52,tw_close,tsmc,tsmc|tw_market,zh,財訊,-1.0,4ff8fb1e4225
+2026-12-01 14:55,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,AAstocks,-1.0,4fbe25733d75
+2026-12-01 10:49,2026-12-01 17:13,tw_close,tsmc,tsmc|tw_market,zh,財訊,-1.0,4ff8fb1e4225
+2026-12-01 14:07,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,www.tmgm.com,1.0,505786dd3495
 2026-12-01 10:41,2026-12-01 13:36,us_open,memory,memory,zh,TradingView,1.0,5065d6dc5029
 2026-12-01 01:49,2026-12-01 10:19,tw_close,trump,trump,en,Modern Ghana,1.0,5091ee796f48
-2026-12-01 13:01,2026-12-01 14:52,tw_close,trump,trump,en,The Detroit News,-1.0,5100373ba16e
-2026-12-01 14:30,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,世界新聞網,0.0,513e524a2438
+2026-12-01 13:01,2026-12-01 17:13,tw_close,trump,trump,en,The Detroit News,-1.0,5100373ba16e
+2026-12-01 14:30,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,世界新聞網,0.0,513e524a2438
 2026-12-01 06:20,2026-12-01 10:19,tw_close,oil_gold,oil_gold,zh,經濟日報,1.0,515b74af2a9b
-2026-12-01 07:37,2026-12-01 14:52,tw_close,trump,trump,en,digitimes,0.0,519377b48715
+2026-12-01 07:37,2026-12-01 17:13,tw_close,trump,trump,en,digitimes,0.0,519377b48715
 2026-12-01 04:45,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,51cc7fec307b
+2026-12-01 09:32,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,鉅亨號,0.0,520429030256
+2026-12-01 13:56,2026-12-01 17:13,tw_close,memory,memory,zh,鉅亨網,0.0,52100bd081b6
 2026-12-01 04:22,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,MS NOW,0.0,52464fbc458f
 2026-12-01 01:36,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump|tw_market,zh,UDN,1.0,5327a7db99c1
 2026-12-01 13:22,2026-12-01 14:52,tw_close,asia_market,asia_market,en,Chosunbiz,0.0,5383fc329bf5
 2026-12-01 09:33,2026-12-01 10:13,asia_open,oil_gold,oil_gold,zh,富聯網,-0.333,53a772fb27f2
-2026-12-01 01:35,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,經濟日報,0.0,53ae95bec84c
+2026-12-01 01:35,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,經濟日報,0.0,53ae95bec84c
 2026-12-01 11:52,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,UDN,0.0,53b16944aa4a
-2026-12-01 06:20,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,Yahoo Finance UK,0.0,541f36ee1512
-2026-12-01 05:12,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,WSJ,0.0,544e22b4607e
+2026-12-01 08:38,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Yahoo Finance UK,0.0,541f36ee1512
+2026-12-01 13:20,2026-12-01 17:13,tw_close,us_market,us_market,en,Yahoo Finance,0.0,542cf9ab4f03
+2026-12-01 05:37,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,WSJ,0.0,544e22b4607e
 2026-12-01 07:46,2026-12-01 08:42,asia_open,trump,ai_nvidia|trump,zh,UDN,0.0,54dc9e7c8064
-2026-12-01 13:54,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,54eef6cb8280
+2026-12-01 13:54,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,54eef6cb8280
 2026-12-01 10:40,2026-12-01 14:52,tw_close,us_market,us_market,zh,世界新聞網,0.0,553ed75b545c
 2026-12-01 04:03,2026-12-01 14:52,tw_close,trump,trump|war_geo,en,Yahoo! Finance Canada,-1.0,5567467ab694
 2026-12-01 04:00,2026-12-01 10:19,tw_close,oil_gold,oil_gold|trump,en,Crude Oil Prices Today | OilPrice.com,0.0,5577ad791495
+2026-12-01 01:56,2026-12-01 17:13,tw_close,war_geo,war_geo,en,CSIS | Center for Strategic and International Studies,0.0,55c333b484d6
 2026-12-01 11:30,2026-12-01 14:52,tw_close,trump,trump,zh,Storm.mg,-1.0,56429f6a9e40
 2026-12-01 10:06,2026-12-01 10:19,tw_close,tsmc,tsmc,en,finance.biggo.com,1.0,56747679f83b
-2026-12-01 01:22,2026-12-01 14:52,tw_close,memory,memory,en,Benzinga,1.0,567b801d507a
+2026-12-01 01:22,2026-12-01 17:13,tw_close,memory,memory,en,Benzinga,1.0,567b801d507a
 2026-12-01 01:50,2026-12-01 13:36,us_open,tsmc,tsmc,en,Yahoo Finance UK,0.0,573fee1628b1
 2026-12-01 02:20,2026-12-01 14:52,tw_close,trump,trump,zh,Facebook,-1.0,574814306e51
-2026-12-01 13:41,2026-12-01 14:52,tw_close,trump,trump,zh,Yahoo新聞,-1.0,583801e67be4
+2026-12-01 13:41,2026-12-01 17:13,tw_close,trump,trump,zh,Yahoo新聞,-1.0,583801e67be4
 2026-12-01 03:56,2026-12-01 08:42,asia_open,oil_gold,oil_gold,zh,TradingView,-0.333,58abcfd7477d
 2026-12-01 09:18,2026-12-01 10:13,asia_open,us_market,asia_market|us_market,zh,PChome Online 新聞,0.0,58be6375a449
-2026-12-01 08:00,2026-12-01 14:52,tw_close,tsmc,tsmc,en,Community Impact,0.0,591533638415
-2026-12-01 01:40,2026-12-01 13:36,us_open,tw_market,tw_market,zh,UDN,0.0,592279f1ce80
-2026-12-01 04:10,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,中時新聞網,0.0,5999b6253096
+2026-12-01 08:00,2026-12-01 17:13,tw_close,tsmc,tsmc,en,Community Impact,0.0,591533638415
+2026-12-01 01:40,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,UDN,0.0,592279f1ce80
+2026-12-01 04:10,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,中時新聞網,0.0,5999b6253096
 2026-12-01 07:28,2026-12-01 08:42,asia_open,memory,memory,zh,富聯網,0.0,59c863132b9f
-2026-12-01 10:06,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,TradingView,1.0,5b8d109621a5
-2026-12-01 13:53,2026-12-01 14:52,tw_close,tsmc,tsmc,en,Wccftech,0.0,5bdc30dd3d36
+2026-12-01 14:52,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,自由財經,0.0,5a3ad86c298b
+2026-12-01 13:35,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,CEOWORLD magazine,-1.0,5a67ebf245e7
+2026-12-01 12:21,2026-12-01 17:13,tw_close,trump,trump,zh,Storm.mg,0.0,5ab1cccbc8df
+2026-12-01 10:06,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,TradingView,1.0,5b8d109621a5
+2026-12-01 13:53,2026-12-01 17:13,tw_close,tsmc,tsmc,en,Wccftech,0.0,5bdc30dd3d36
 2026-12-01 11:46,2026-12-01 14:52,tw_close,memory,memory,zh,聚財網,0.0,5be06d5deb66
 2026-12-01 05:30,2026-12-01 10:19,tw_close,tw_market,tw_market,zh,自由財經,1.0,5bf39cf657cd
 2026-12-01 14:00,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,-1.0,5c10a0277be9
 2026-12-01 09:58,2026-12-01 10:19,tw_close,war_geo,war_geo,zh,Yahoo新聞,0.0,5c30f49896d2
 2026-12-01 03:08,2026-12-01 10:19,tw_close,tsmc,tsmc|war_geo,en,Traders Union,-1.0,5cd12e8b2cc6
 2026-12-01 00:49,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,en,KOKI FOX 23,0.0,5d0d18024189
-2026-12-01 14:17,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia|trump,zh,群益期貨,0.0,5d32ce329569
-2026-12-01 08:52,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,5d54b9e47192
-2026-12-01 02:48,2026-12-01 14:52,tw_close,memory,ai_nvidia|memory,en,24/7 Wall St.,1.0,5da3be5e9584
+2026-12-01 16:07,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Korea JoongAng Daily,1.0,5d23e63da0d1
+2026-12-01 14:17,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia|trump,zh,群益期貨,0.0,5d32ce329569
+2026-12-01 08:42,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,5d54b9e47192
+2026-12-01 02:48,2026-12-01 17:13,tw_close,memory,ai_nvidia|memory,en,24/7 Wall St.,1.0,5da3be5e9584
 2026-12-01 09:33,2026-12-01 10:13,asia_open,war_geo,war_geo,zh,自由軍武頻道,-1.0,5e2ad0371a37
-2026-12-01 06:18,2026-12-01 14:52,tw_close,us_market,us_market,zh,CMoney,1.0,5e84330e8d3a
+2026-12-01 06:18,2026-12-01 17:13,tw_close,us_market,us_market,zh,CMoney,1.0,5e84330e8d3a
+2026-12-01 15:36,2026-12-01 17:13,tw_close,war_geo,fed_rates|war_geo,zh,中時新聞網,-1.0,5e8e58061498
 2026-12-01 04:18,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,NPR,0.0,5eaf2c5a5631
-2026-12-01 06:45,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,EnergyNow.com,0.0,5ebf08811d0a
+2026-12-01 06:45,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,EnergyNow.com,0.0,5ebf08811d0a
 2026-12-01 02:14,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,en,Yahoo Finance,0.0,5f1bb23ebc02
-2026-12-01 10:41,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,MoneyDJ,-1.0,5f2ab5773bbd
+2026-12-01 10:41,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,MoneyDJ,-1.0,5f2ab5773bbd
 2026-12-01 01:01,2026-12-01 05:27,tw_close,ai_nvidia,ai_nvidia,en,Reuters,0.0,6005954f24b4
-2026-12-01 00:41,2026-12-01 14:52,tw_close,trump,trump|war_geo,en,The Diplomat – Asia-Pacific Current Affairs Magazine,-1.0,600e83f96dcf
-2026-12-01 01:41,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,The New York Times,0.0,605ef5b8d52d
+2026-12-01 00:41,2026-12-01 17:13,tw_close,trump,trump|war_geo,en,The Diplomat – Asia-Pacific Current Affairs Magazine,-1.0,600e83f96dcf
+2026-12-01 01:41,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,The New York Times,0.0,605ef5b8d52d
 2026-12-01 13:28,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,非凡新聞台,0.0,60723d828804
 2026-12-01 08:59,2026-12-01 10:13,asia_open,ai_nvidia,ai_nvidia,zh,經濟日報,-1.0,60a225fac142
 2026-12-01 07:23,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,FXStreet,-1.0,60d1f97d31ac
 2026-12-01 02:32,2026-12-01 05:43,tw_close,oil_gold,oil_gold,zh,FXStreet,0.0,60eddd3f7d41
 2026-12-01 11:06,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,CMoney投資網誌,1.0,6101ab7231d6
 2026-12-01 10:32,2026-12-01 14:52,tw_close,war_geo,trump|war_geo,zh,中時新聞網,0.0,611c71ec6d60
-2026-12-01 13:38,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,New Age BD,0.0,626d2297e4e1
-2026-12-01 10:04,2026-12-01 14:52,tw_close,trump,trump|tsmc|tw_market,zh,鉅亨網,1.0,62869381b384
-2026-12-01 11:34,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,Investor's Business Daily,1.0,6301f63697fc
-2026-12-01 11:15,2026-12-01 14:52,tw_close,us_market,us_market,zh,經濟日報,0.0,6351ee728c5a
+2026-12-01 13:40,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,www.tmgm.com,1.0,61c786eb0844
+2026-12-01 12:44,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Yahoo! Finance Canada,0.0,62214eb6738d
+2026-12-01 13:38,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,New Age BD,0.0,626d2297e4e1
+2026-12-01 10:04,2026-12-01 17:13,tw_close,trump,trump|tsmc|tw_market,zh,鉅亨網,1.0,62869381b384
+2026-12-01 11:34,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Investor's Business Daily,1.0,6301f63697fc
+2026-12-01 11:15,2026-12-01 17:13,tw_close,us_market,us_market,zh,經濟日報,0.0,6351ee728c5a
 2026-12-01 08:25,2026-12-01 10:13,asia_open,us_market,us_market,zh,非凡新聞台,-1.0,63789e05b5eb
 2026-12-01 05:27,2026-12-01 13:36,us_open,us_market,us_market,en,Odessa American,1.0,639baac63b1a
 2026-12-01 08:44,2026-12-01 13:36,us_open,trump,trump,zh,非凡新聞台,1.0,63f290eadb1c
-2026-12-01 05:13,2026-12-01 13:36,us_open,trump,trump|war_geo,en,KFOX,-1.0,6433378c7e80
-2026-12-01 11:08,2026-12-01 14:52,tw_close,tsmc,tsmc|war_geo,en,Yahoo Finance,-1.0,64e6dbde3eba
-2026-12-01 11:01,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,口袋證券,0.0,6521bc5ea27d
-2026-12-01 14:43,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,公視新聞,0.0,663d1c382361
-2026-12-01 08:59,2026-12-01 13:36,us_open,war_geo,war_geo,zh,UDN,0.0,6642d74b0b64
+2026-12-01 05:13,2026-12-01 17:13,tw_close,trump,trump|war_geo,en,KFOX,-1.0,6433378c7e80
+2026-12-01 16:26,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,LINE TODAY,0.0,648ba750f970
+2026-12-01 14:54,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,UDN,0.0,64c280b0485c
+2026-12-01 11:08,2026-12-01 17:13,tw_close,tsmc,tsmc|war_geo,en,Yahoo Finance,-1.0,64e6dbde3eba
+2026-12-01 16:02,2026-12-01 17:13,tw_close,memory,memory,zh,SOGI手機王,0.0,64ebab8ec41f
+2026-12-01 11:01,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,口袋證券,0.0,6521bc5ea27d
+2026-12-01 15:47,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,中央社 CNA,0.0,6559bfb0a491
+2026-12-01 12:35,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,公視新聞,0.0,663d1c382361
+2026-12-01 08:59,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,UDN,0.0,6642d74b0b64
 2026-12-01 09:21,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,66770fd273af
-2026-12-01 13:44,2026-12-01 14:52,tw_close,trump,trump,en,bloomingbit,-1.0,66c6bc48c451
+2026-12-01 13:44,2026-12-01 17:13,tw_close,trump,trump,en,bloomingbit,-1.0,66c6bc48c451
 2026-12-01 12:00,2026-12-01 13:36,us_open,memory,memory|tw_market,zh,今周刊,1.0,66d39feab088
 2026-12-01 12:15,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,Bloomberg.com,-1.0,672934bea91f
 2026-12-01 10:19,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,Yahoo股市,1.0,67851939390c
-2026-12-01 04:49,2026-12-01 14:52,tw_close,memory,memory,zh,BigGo 財經,0.0,68232645e6ef
+2026-12-01 15:08,2026-12-01 17:13,tw_close,memory,memory,zh,天下雜誌,0.0,67a65f55a1e9
+2026-12-01 04:49,2026-12-01 17:13,tw_close,memory,memory,zh,BigGo 財經,0.0,68232645e6ef
 2026-12-01 09:00,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Crude Oil Prices Today | OilPrice.com,-1.0,6912de5d4832
-2026-12-01 14:06,2026-12-01 14:52,tw_close,memory,memory|oil_gold,en,BigGo Finance,-1.0,693451aab50f
-2026-12-01 11:23,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,自由財經,1.0,699668faface
+2026-12-01 12:24,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,NOWnews今日新聞,0.0,69305451501a
+2026-12-01 14:06,2026-12-01 17:13,tw_close,memory,memory|oil_gold,en,BigGo Finance,-1.0,693451aab50f
+2026-12-01 11:23,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,自由財經,1.0,699668faface
 2026-12-01 07:58,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,Moomoo,-1.0,69c4924bc728
 2026-12-01 03:53,2026-12-01 10:19,tw_close,war_geo,war_geo,zh,香港電台新聞網,0.0,6a0d7077822d
+2026-12-01 14:56,2026-12-01 17:13,tw_close,oil_gold,fed_rates|oil_gold,zh,TradingView,0.0,6b13a4ff0f40
+2026-12-01 15:23,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Legacy obituary,0.0,6b1bfc0095dc
 2026-12-01 12:29,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,6bbf66db615c
 2026-12-01 07:49,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,旺得富理財網,0.0,6bcc8d3ec854
-2026-12-01 12:42,2026-12-01 14:52,tw_close,memory,asia_market|memory,en,BigGo Finance,1.0,6c15a0824a39
-2026-12-01 00:00,2026-12-01 14:52,tw_close,trump,trump,en,Taipei Times,0.0,6cbd7e554e79
-2026-12-01 09:32,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,自由財經,0.0,6d93e194465b
+2026-12-01 12:42,2026-12-01 17:13,tw_close,memory,asia_market|memory,en,BigGo Finance,1.0,6c15a0824a39
+2026-12-01 00:00,2026-12-01 17:13,tw_close,trump,trump,en,Taipei Times,0.0,6cbd7e554e79
+2026-12-01 09:32,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,自由財經,0.0,6d93e194465b
 2026-12-01 02:31,2026-12-01 08:42,asia_open,fed_rates,fed_rates,en,Yahoo Finance Singapore,-1.0,6e03b7956709
-2026-12-01 02:15,2026-12-01 14:52,tw_close,war_geo,us_market|war_geo,zh,AAstocks,-1.0,6e56fde4e53b
-2026-12-01 14:18,2026-12-01 14:52,tw_close,memory,memory,zh,TechNews 科技新報,1.0,6e5f81409931
+2026-12-01 02:15,2026-12-01 17:13,tw_close,war_geo,us_market|war_geo,zh,AAstocks,-1.0,6e56fde4e53b
+2026-12-01 14:18,2026-12-01 17:13,tw_close,memory,memory,zh,TechNews 科技新報,1.0,6e5f81409931
 2026-12-01 07:46,2026-12-01 10:19,tw_close,trump,ai_nvidia|trump,zh,UDN,0.0,6e8e8548f2f1
-2026-12-01 14:43,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia|tsmc,zh,優分析 UAnalyze,0.0,6ede6ac8184a
+2026-12-01 14:43,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia|tsmc,zh,優分析 UAnalyze,0.0,6ede6ac8184a
+2026-12-01 10:40,2026-12-01 17:13,tw_close,us_market,us_market,zh,世界新聞網,0.0,6f5eebe6d4c4
 2026-12-01 08:30,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,6f7277b7c6d2
 2026-12-01 04:24,2026-12-01 13:36,us_open,trump,ai_nvidia|trump,zh,鉅亨網,1.0,6f73f320de8d
-2026-12-01 02:19,2026-12-01 14:52,tw_close,asia_market,asia_market,en,TradingView,1.0,6fa7c411b274
-2026-12-01 09:00,2026-12-01 14:52,tw_close,trump,trump,zh,梅花新聞網,0.0,700de7dd98b6
-2026-12-01 12:32,2026-12-01 14:52,tw_close,tsmc,tsmc,en,KBTX News 3,0.0,70fdaf95e40f
-2026-12-01 09:51,2026-12-01 14:52,tw_close,trump,trump|tsmc,en,Congressman Abe Hamadeh (.gov),0.0,714113ccb04a
-2026-12-01 02:28,2026-12-01 14:52,tw_close,memory,ai_nvidia|memory,en,Yahoo Finance,1.0,714810af24d5
+2026-12-01 02:19,2026-12-01 17:13,tw_close,asia_market,asia_market,en,TradingView,1.0,6fa7c411b274
+2026-12-01 09:00,2026-12-01 17:13,tw_close,trump,trump,zh,梅花新聞網,0.0,700de7dd98b6
+2026-12-01 15:39,2026-12-01 17:13,tw_close,memory,memory,en,TradingView,0.0,707893355aba
+2026-12-01 13:20,2026-12-01 17:13,tw_close,trump,trump,en,The Japan Times,-1.0,70f216490da9
+2026-12-01 12:32,2026-12-01 17:13,tw_close,tsmc,tsmc,en,KBTX News 3,0.0,70fdaf95e40f
+2026-12-01 09:51,2026-12-01 17:13,tw_close,trump,trump|tsmc,en,Congressman Abe Hamadeh (.gov),0.0,714113ccb04a
+2026-12-01 02:28,2026-12-01 17:13,tw_close,memory,ai_nvidia|memory,en,Yahoo Finance,1.0,714810af24d5
 2026-12-01 03:18,2026-12-01 08:42,asia_open,fed_rates,fed_rates,en,Haute Living,0.0,71498e42b111
 2026-12-01 02:21,2026-12-01 10:13,asia_open,fed_rates,fed_rates,zh,UDN,-1.0,71c248669125
 2026-12-01 04:12,2026-12-01 05:43,tw_close,fed_rates,fed_rates,en,The Independent,0.0,7214704a5372
+2026-12-01 15:09,2026-12-01 17:13,tw_close,tsmc,tsmc,zh,Yahoo股市,0.0,727111f3a361
 2026-12-01 08:05,2026-12-01 13:15,us_open,us_market,us_market,zh,富聯網,1.0,72759f24825f
+2026-12-01 01:36,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump|tw_market,zh,UDN,1.0,72cedd305e6e
 2026-12-01 02:48,2026-12-01 08:42,asia_open,memory,ai_nvidia|memory,en,Yahoo Finance,1.0,72da4c887606
 2026-12-01 00:05,2026-12-01 10:19,tw_close,trump,ai_nvidia|trump,en,Spectrum News,0.0,737df16391a9
-2026-12-01 07:49,2026-12-01 13:36,us_open,trump,trump,zh,上報Up Media,-1.0,738e70204d9a
-2026-12-01 08:50,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,Yahoo股市,0.0,73a799811f81
+2026-12-01 07:49,2026-12-01 17:13,tw_close,trump,trump,zh,上報Up Media,-1.0,738e70204d9a
+2026-12-01 08:50,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,Yahoo股市,0.0,73a799811f81
 2026-12-01 07:25,2026-12-01 08:42,asia_open,oil_gold,oil_gold,zh,Now 新聞,0.0,73beaf9780c9
 2026-12-01 06:45,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,The Motley Fool,0.0,73d72a8a08be
-2026-12-01 12:18,2026-12-01 14:52,tw_close,trump,trump,en,Liberty Justice Center,-1.0,73e8604209bf
+2026-12-01 12:18,2026-12-01 17:13,tw_close,trump,trump,en,Liberty Justice Center,-1.0,73e8604209bf
 2026-12-01 13:11,2026-12-01 13:36,us_open,asia_market,asia_market|us_market,en,Daily Sitka Sentinel,1.0,7408df8a9732
 2026-12-01 13:49,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,Business Standard,-1.0,7434bce8a387
 2026-12-01 10:30,2026-12-01 13:36,us_open,tsmc,tsmc,zh,CMoney,0.0,744672c85f91
 2026-12-01 03:48,2026-12-01 10:19,tw_close,memory,memory,zh,尋夢園聊天室,1.0,747a873200fe
 2026-12-01 03:00,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,工商時報,1.0,747f0d7f3f3b
-2026-12-01 01:56,2026-12-01 13:15,us_open,trump,trump,en,The Jamestown Foundation,0.0,74ae63f4c443
+2026-12-01 01:56,2026-12-01 17:13,tw_close,trump,trump,en,The Jamestown Foundation,0.0,74ae63f4c443
 2026-12-01 07:04,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,en,Reuters,0.0,74ef9e216cb5
-2026-12-01 05:30,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,自由財經,0.0,7507029a1af0
+2026-12-01 05:30,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,自由財經,0.0,7507029a1af0
 2026-12-01 04:25,2026-12-01 05:43,tw_close,memory,memory,en,BigGo Finance,0.0,7518f0495e46
-2026-12-01 04:57,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,Forbes,0.0,75923594faa7
+2026-12-01 04:57,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Forbes,0.0,75923594faa7
 2026-12-01 06:12,2026-12-01 10:19,tw_close,oil_gold,oil_gold,en,EnergyNow.com,1.0,75d73777985c
+2026-12-01 15:53,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,旺得富理財網,-1.0,75dec1a4da0f
+2026-12-01 15:49,2026-12-01 17:13,tw_close,us_market,us_market,en,Kotak Neo,0.0,76203abf642f
 2026-12-01 03:02,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,CNBC,0.0,766222329aae
 2026-12-01 06:50,2026-12-01 08:42,asia_open,oil_gold,oil_gold,zh,聚財網,1.0,773cd2e4680a
-2026-12-01 06:01,2026-12-01 14:52,tw_close,us_market,us_market,zh,鉅亨網,1.0,77596445141c
+2026-12-01 15:00,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia|us_market,zh,永豐金證券,0.0,774986ad3316
+2026-12-01 16:14,2026-12-01 17:13,tw_close,us_market,us_market,zh,鉅亨網,1.0,77596445141c
 2026-12-01 03:00,2026-12-01 14:52,tw_close,memory,memory,zh,工商時報,0.0,7760ceede120
+2026-12-01 15:32,2026-12-01 17:13,tw_close,fed_rates,fed_rates|oil_gold,en,FXStreet,-1.0,77b571763b16
 2026-12-01 10:22,2026-12-01 13:15,us_open,tsmc,tsmc,zh,CMoney,0.0,77d79410e887
-2026-12-01 09:30,2026-12-01 10:19,tw_close,asia_market,asia_market,zh,富途牛牛,-0.333,795c584742f8
-2026-12-01 06:41,2026-12-01 14:52,tw_close,memory,memory,en,Semiconductor Engineering,0.0,7a295557c305
+2026-12-01 09:30,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,富途牛牛,-0.333,795c584742f8
+2026-12-01 06:41,2026-12-01 17:13,tw_close,memory,memory,en,Semiconductor Engineering,0.0,7a295557c305
 2026-12-01 07:37,2026-12-01 10:19,tw_close,tsmc,tsmc|tw_market,zh,CMoney,0.0,7a66cbc53d13
-2026-12-01 09:04,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,7aa7f4a8b7f5
+2026-12-01 09:04,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,7aa7f4a8b7f5
+2026-12-01 14:23,2026-12-01 17:13,tw_close,tw_market,tsmc|tw_market,zh,旺得富理財網,1.0,7afcefbbd961
+2026-12-01 14:32,2026-12-01 17:13,tw_close,asia_market,asia_market,en,TradingView,0.0,7b0fdb5b3769
 2026-12-01 07:31,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Kitco,0.0,7b2e5aca73f2
 2026-12-01 07:21,2026-12-01 10:19,tw_close,fed_rates,fed_rates,zh,MoneyDJ,0.0,7b36af6154c5
+2026-12-01 04:40,2026-12-01 17:13,tw_close,war_geo,oil_gold|war_geo,zh,Yahoo 財經,0.0,7b7ce2b15e1c
 2026-12-01 05:38,2026-12-01 14:52,tw_close,us_market,us_market,en,The Motley Fool,1.0,7b93b9809e3e
-2026-12-01 14:42,2026-12-01 14:52,tw_close,trump,trump,zh,Yahoo新聞,0.0,7b96d83a9096
+2026-12-01 16:40,2026-12-01 17:13,tw_close,trump,trump,zh,Yahoo新聞,0.0,7b96d83a9096
 2026-12-01 00:12,2026-12-01 00:50,alerts,tw_market,tw_market,zh,經濟日報,0.0,7bc552585380
-2026-12-01 02:59,2026-12-01 14:52,tw_close,war_geo,war_geo,en,Ukrinform,-0.333,7bdd5d32ff71
+2026-12-01 02:59,2026-12-01 17:13,tw_close,war_geo,war_geo,en,Ukrinform,-0.333,7bdd5d32ff71
 2026-12-01 03:25,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,zh,BigGo 財經,0.0,7be95e695c46
-2026-12-01 01:30,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,UDN,0.0,7c176e21c845
-2026-12-01 02:22,2026-12-01 10:19,tw_close,tsmc,tsmc,zh,數位時代,0.0,7c1a32a515ed
+2026-12-01 01:30,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,UDN,0.0,7c176e21c845
+2026-12-01 02:27,2026-12-01 17:13,tw_close,tsmc,tsmc,zh,數位時代,0.0,7c1a32a515ed
 2026-12-01 01:39,2026-12-01 05:43,tw_close,memory,memory,en,TradingView,1.0,7cc71e0c2874
+2026-12-01 14:50,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,永豐金證券,1.0,7cd8ddfffb8c
 2026-12-01 06:23,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,The Guardian,0.0,7d2d62be72c2
 2026-12-01 01:25,2026-12-01 05:43,tw_close,us_market,us_market,zh,CMoney投資網誌,1.0,7d858ebc8584
-2026-12-01 08:30,2026-12-01 14:52,tw_close,us_market,tsmc|us_market,zh,CMoney,1.0,7d956f3d4cef
-2026-12-01 08:26,2026-12-01 14:52,tw_close,us_market,ai_nvidia|us_market,en,Yahoo Finance,0.0,7da16086d311
+2026-12-01 08:30,2026-12-01 17:13,tw_close,us_market,tsmc|us_market,zh,CMoney,1.0,7d956f3d4cef
+2026-12-01 08:26,2026-12-01 17:13,tw_close,us_market,ai_nvidia|us_market,en,Yahoo Finance,0.0,7da16086d311
 2026-12-01 03:53,2026-12-01 05:43,tw_close,war_geo,war_geo,zh,metrohk.com.hk,0.0,7dd743b4f449
-2026-12-01 11:01,2026-12-01 14:52,tw_close,asia_market,ai_nvidia|asia_market,en,Finimize,0.0,7e0ee0209f7c
-2026-12-01 13:33,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,www.tmgm.com,0.0,7e24af6b1ab4
+2026-12-01 11:01,2026-12-01 17:13,tw_close,asia_market,ai_nvidia|asia_market,en,Finimize,0.0,7e0ee0209f7c
+2026-12-01 13:33,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,www.tmgm.com,0.0,7e24af6b1ab4
 2026-12-01 02:50,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,7e4ff8c25ff0
 2026-12-01 03:35,2026-12-01 05:27,tw_close,ai_nvidia,ai_nvidia,en,The Motley Fool,0.0,7e702e2457a5
 2026-12-01 00:29,2026-12-01 10:19,tw_close,memory,memory,zh,TradingKey,0.0,7eb56ae4c826
+2026-12-01 10:10,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,非凡新聞台,0.0,7f1d2e92aed2
 2026-12-01 08:53,2026-12-01 13:36,us_open,trump,ai_nvidia|trump,en,헤럴드경제,0.0,7f3908373fb7
-2026-12-01 10:41,2026-12-01 14:52,tw_close,us_market,us_market,zh,口袋證券,1.0,7f5eb5328d35
-2026-12-01 08:43,2026-12-01 14:52,tw_close,trump,trump,en,조선일보,-1.0,80ab474ef03e
-2026-12-01 14:22,2026-12-01 14:52,tw_close,tsmc,tsmc,zh,自由時報,0.0,80abf392c98d
+2026-12-01 10:41,2026-12-01 17:13,tw_close,us_market,us_market,zh,口袋證券,1.0,7f5eb5328d35
+2026-12-01 08:43,2026-12-01 17:13,tw_close,trump,trump,en,조선일보,-1.0,80ab474ef03e
+2026-12-01 14:21,2026-12-01 17:13,tw_close,tsmc,tsmc,zh,自由時報,0.0,80abf392c98d
 2026-12-01 04:15,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,80bfc82404bc
 2026-12-01 08:58,2026-12-01 10:19,tw_close,tsmc,tsmc,zh,數位時代,0.0,80f87469fb81
 2026-12-01 07:44,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,自由財經,0.0,81086eecbc1d
-2026-12-01 05:44,2026-12-01 13:15,us_open,fed_rates,fed_rates,en,The Guardian,0.0,8208351d952c
+2026-12-01 16:10,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Businesskorea,0.0,8194daf6eaeb
+2026-12-01 15:46,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,自由財經,1.0,81e30bae6210
+2026-12-01 16:23,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Trefis,0.0,81f81d697634
+2026-12-01 02:40,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,The Guardian,0.0,8208351d952c
+2026-12-01 11:34,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,自由財經,1.0,820d68cb7267
 2026-12-01 06:51,2026-12-01 14:52,tw_close,trump,trump,en,EnergyNow.com,-1.0,8263f6577760
-2026-12-01 04:34,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,NHL.com,0.0,82755e9c3dde
-2026-12-01 02:02,2026-12-01 13:36,us_open,us_market,us_market,en,Yahoo Finance,0.0,82aaeed27679
-2026-12-01 04:39,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,CBS Sports,0.0,82af3a676216
+2026-12-01 04:34,2026-12-01 17:13,tw_close,fed_rates,fed_rates|oil_gold,en,NHL.com,0.0,82755e9c3dde
+2026-12-01 16:53,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,永豐金證券,0.5,82a75af4fc44
+2026-12-01 02:02,2026-12-01 17:13,tw_close,us_market,us_market,en,Yahoo Finance,0.0,82aaeed27679
+2026-12-01 04:39,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,CBS Sports,0.0,82af3a676216
 2026-12-01 00:14,2026-12-01 08:42,asia_open,war_geo,war_geo,zh,TVBS新聞,0.0,82f11f0d8071
 2026-12-01 10:05,2026-12-01 14:52,tw_close,us_market,us_market,zh,鉅亨網,1.0,82f5d43330fe
+2026-12-01 16:47,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,桃園電子報,1.0,83b34d7d3bf9
 2026-12-01 06:15,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,PBS,0.0,83e4e185bc01
-2026-12-01 08:06,2026-12-01 14:52,tw_close,trump,trump,zh,富聯網,0.0,844098f21e51
+2026-12-01 09:45,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Reuters,1.0,84397ac58f59
+2026-12-01 08:06,2026-12-01 17:13,tw_close,trump,trump,zh,富聯網,0.0,844098f21e51
 2026-12-01 11:26,2026-12-01 14:52,tw_close,tsmc,tsmc|tw_market,zh,自由財經,-1.0,845c3928204b
 2026-12-01 09:00,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,849990e2f8b6
+2026-12-01 16:17,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,理財周刊,-1.0,8515e8380d31
+2026-12-01 13:44,2026-12-01 17:13,tw_close,asia_market,asia_market|tw_market|us_market,zh,自由時報,0.0,85765130bca8
 2026-12-01 08:22,2026-12-01 14:52,tw_close,tsmc,tsmc,zh,經濟日報,0.0,85872de55d77
-2026-12-01 01:35,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,非凡新聞台,0.0,8587c12618e5
-2026-12-01 14:26,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,FXStreet,-1.0,85990231db77
+2026-12-01 01:35,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,非凡新聞台,0.0,8587c12618e5
+2026-12-01 14:26,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,FXStreet,-1.0,85990231db77
 2026-12-01 11:20,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,自由軍武頻道,0.0,85d20dd03ec6
 2026-12-01 09:38,2026-12-01 14:52,tw_close,asia_market,asia_market,en,매일경제,0.0,85e52fa1c169
 2026-12-01 05:37,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump|war_geo,en,The Guardian,-1.0,85e7b23950bf
-2026-12-01 05:30,2026-12-01 10:19,tw_close,trump,trump,zh,自由時報,-1.0,85fb553f4111
-2026-12-01 10:18,2026-12-01 14:52,tw_close,memory,memory,zh,ePrice.TW,-1.0,8667687e0892
-2026-12-01 10:39,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,CNBC,0.0,86701ea6f241
-2026-12-01 13:01,2026-12-01 14:52,tw_close,trump,trump,en,Bloomberg.com,-1.0,867b4a4ae1e1
+2026-12-01 05:30,2026-12-01 17:13,tw_close,trump,trump,zh,自由時報,-1.0,85fb553f4111
+2026-12-01 10:18,2026-12-01 17:13,tw_close,memory,memory,zh,ePrice.TW,-1.0,8667687e0892
+2026-12-01 10:39,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,CNBC,0.0,86701ea6f241
+2026-12-01 13:01,2026-12-01 17:13,tw_close,trump,trump,en,Bloomberg.com,-1.0,867b4a4ae1e1
 2026-12-01 05:02,2026-12-01 13:15,us_open,us_market,us_market,en,The Herald Journal,1.0,86a4f3ca5005
-2026-12-01 02:32,2026-12-01 14:52,tw_close,asia_market,asia_market,en,TradingView,1.0,874829450b05
+2026-12-01 02:32,2026-12-01 17:13,tw_close,asia_market,asia_market,en,TradingView,1.0,874829450b05
+2026-12-01 14:35,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,大紀元,0.0,8757d24cb2d8
 2026-12-01 13:53,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,dotdotnews,0.0,8788350fec6b
 2026-12-01 02:05,2026-12-01 14:52,tw_close,tsmc,ai_nvidia|tsmc,en,Crypto Briefing,0.0,886d6331cdb6
 2026-12-01 02:12,2026-12-01 13:36,us_open,war_geo,war_geo,en,DD News,-1.0,889b14b48c88
-2026-12-01 12:12,2026-12-01 13:36,us_open,tw_market,tw_market,zh,CMoney投資網誌,1.0,897d6fef2a51
-2026-12-01 08:00,2026-12-01 14:52,tw_close,oil_gold,fed_rates|oil_gold,zh,www.tmgm.com,-1.0,898a833bb24f
-2026-12-01 03:51,2026-12-01 14:52,tw_close,trump,trump,en,CNBC,0.333,89b3bd9621cc
+2026-12-01 15:36,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,BigGo 財經,0.333,8900041e839d
+2026-12-01 12:12,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,CMoney投資網誌,1.0,897d6fef2a51
+2026-12-01 08:00,2026-12-01 17:13,tw_close,fed_rates,fed_rates|oil_gold,zh,www.tmgm.com,-1.0,898a833bb24f
+2026-12-01 03:51,2026-12-01 17:13,tw_close,trump,trump,en,CNBC,0.333,89b3bd9621cc
 2026-12-01 03:55,2026-12-01 05:43,tw_close,oil_gold,oil_gold,en,Kitco,0.0,89d76e6844a7
 2026-12-01 11:14,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,TVBS新聞,-0.333,8a4137ce6f9a
 2026-12-01 02:53,2026-12-01 13:36,us_open,fed_rates,fed_rates,en,Yahoo Sports,0.0,8a74e93adf35
 2026-12-01 05:30,2026-12-01 08:42,asia_open,trump,trump,zh,自由時報,-1.0,8aa48a63e9e9
 2026-12-01 03:43,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,Axios,0.0,8b1afa5b13ed
-2026-12-01 03:45,2026-12-01 14:52,tw_close,trump,trump,en,The Washington Post,-1.0,8b2051261bbb
+2026-12-01 03:45,2026-12-01 17:13,tw_close,trump,trump,en,The Washington Post,-1.0,8b2051261bbb
+2026-12-01 17:00,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,非凡新聞台,0.0,8b28bb9fd15d
 2026-12-01 07:22,2026-12-01 10:19,tw_close,us_market,us_market,zh,世界新聞網,1.0,8b796b07972b
 2026-12-01 02:42,2026-12-01 13:36,us_open,fed_rates,fed_rates|oil_gold,en,CoinGape,-1.0,8c3db67b95ab
 2026-12-01 06:15,2026-12-01 10:19,tw_close,oil_gold,oil_gold,zh,CMoney,1.0,8cbb8e12ad04
-2026-12-01 10:44,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,FXEmpire,0.0,8d0f78986e1a
+2026-12-01 14:43,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,FXEmpire,0.0,8d0f78986e1a
 2026-12-01 09:32,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,自由財經,0.0,8d0fdd4ce785
 2026-12-01 12:21,2026-12-01 13:36,us_open,trump,trump,zh,蕃新聞,0.0,8d2bdc53b4f0
 2026-12-01 06:49,2026-12-01 08:42,asia_open,us_market,tsmc|us_market,zh,自由時報,1.0,8d3e80f4316b
 2026-12-01 12:55,2026-12-01 13:15,us_open,ai_nvidia,ai_nvidia,zh,中央社 CNA,-1.0,8d4fa7430d4f
 2026-12-01 08:10,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,WSJ,0.0,8d85a9c66ea2
-2026-12-01 08:33,2026-12-01 14:52,tw_close,us_market,us_market,en,investingLive,1.0,8d8772f7308a
-2026-12-01 11:33,2026-12-01 14:52,tw_close,us_market,us_market,zh,永豐金證券,0.0,8e732c0925b2
+2026-12-01 08:33,2026-12-01 17:13,tw_close,us_market,us_market,en,investingLive,1.0,8d8772f7308a
+2026-12-01 11:33,2026-12-01 17:13,tw_close,us_market,us_market,zh,永豐金證券,0.0,8e732c0925b2
 2026-12-01 09:35,2026-12-01 13:15,us_open,memory,memory,en,BigGo Finance,0.0,8e759f6e4f21
 2026-12-01 10:04,2026-12-01 14:52,tw_close,asia_market,asia_market|tw_market,zh,鉅亨網,1.0,8ecb6f578ede
 2026-12-01 02:46,2026-12-01 13:36,us_open,tw_market,tw_market,zh,經濟日報,0.0,8ef1db6dbf1b
@@ -465,311 +569,378 @@
 2026-12-01 01:35,2026-12-01 05:43,tw_close,oil_gold,oil_gold,zh,UDN,0.0,8f73550101f7
 2026-12-01 11:39,2026-12-01 14:52,tw_close,us_market,us_market,zh,永豐金證券,0.0,8fa1caa10094
 2026-12-01 02:08,2026-12-01 08:42,asia_open,memory,memory,en,TradingView,1.0,903481e37543
+2026-12-01 14:52,2026-12-01 17:13,tw_close,trump,trump,zh,TVBS新聞,0.0,9048dc87f033
+2026-12-01 14:15,2026-12-01 17:13,tw_close,us_market,tsmc|tw_market|us_market,zh,鉅亨網,1.0,90d272681b31
 2026-12-01 03:00,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,工商時報,1.0,911cabeb1600
 2026-12-01 10:20,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,商傳媒,0.0,913569ddb339
-2026-12-01 12:06,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Kotak Neo,0.0,91b3dee4abe4
-2026-12-01 06:50,2026-12-01 14:52,tw_close,memory,memory,en,조선일보,1.0,91d33b227967
-2026-12-01 12:03,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,翻爆,0.0,92152e930050
+2026-12-01 16:33,2026-12-01 17:13,tw_close,tsmc,tsmc|tw_market,zh,Yahoo股市,0.0,91a5a15a0c0b
+2026-12-01 15:11,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Kotak Neo,0.0,91b3dee4abe4
+2026-12-01 06:50,2026-12-01 17:13,tw_close,memory,memory,en,조선일보,1.0,91d33b227967
+2026-12-01 12:03,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,翻爆,0.0,92152e930050
 2026-12-01 02:27,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,zh,三立新聞,1.0,9222667c7f8d
 2026-12-01 06:15,2026-12-01 08:42,asia_open,oil_gold,oil_gold,zh,MoneyDJ,-1.0,922babf50845
+2026-12-01 16:15,2026-12-01 17:13,tw_close,trump,trump,zh,華視新聞網,-1.0,923d518f78a4
 2026-12-01 08:59,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,UDN,0.0,925944a31a4b
 2026-12-01 06:34,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,Yahoo 財經,-1.0,926276632492
 2026-12-01 00:54,2026-12-01 10:19,tw_close,trump,ai_nvidia|trump,en,KBAK,0.0,935678da09a1
-2026-12-01 03:39,2026-12-01 14:52,tw_close,us_market,fed_rates|us_market,en,Yahoo Finance,-1.0,936c329cdf12
+2026-12-01 03:39,2026-12-01 17:13,tw_close,us_market,fed_rates|us_market,en,Yahoo Finance,-1.0,936c329cdf12
 2026-12-01 11:00,2026-12-01 13:36,us_open,fed_rates,fed_rates,en,Multibagg AI,-1.0,9417305efb21
 2026-12-01 01:30,2026-12-01 05:43,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,94630ae83d40
-2026-12-01 08:56,2026-12-01 14:52,tw_close,trump,trump,zh,自由財經,-1.0,94b829b80f80
+2026-12-01 08:56,2026-12-01 17:13,tw_close,trump,trump,zh,自由財經,-1.0,94b829b80f80
 2026-12-01 09:27,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,自由財經,0.0,94d001bea6b8
 2026-12-01 13:25,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,LINE TODAY,0.0,95b442466215
-2026-12-01 09:21,2026-12-01 14:52,tw_close,memory,memory,en,Korea IT Times,1.0,95cd53400a3a
+2026-12-01 09:21,2026-12-01 17:13,tw_close,memory,memory,en,Korea IT Times,1.0,95cd53400a3a
 2026-12-01 01:21,2026-12-01 13:15,us_open,war_geo,trump|war_geo,en,Daily Sabah,0.0,960e78bebb13
+2026-12-01 10:55,2026-12-01 17:13,tw_close,memory,memory,en,BigGo Finance,0.0,9615d0ba0269
 2026-12-01 04:49,2026-12-01 13:36,us_open,war_geo,war_geo,zh,民視新聞網,-1.0,96c5fbbf59bd
-2026-12-01 12:57,2026-12-01 14:52,tw_close,trump,trump,en,https://dominotheory.com/,0.0,96cbd155df69
-2026-12-01 11:07,2026-12-01 14:52,tw_close,memory,memory,en,Crypto Briefing,0.0,96ec3dd27a91
-2026-12-01 07:44,2026-12-01 14:52,tw_close,fed_rates,fed_rates|us_market,zh,FXStreet,1.0,96fe4e0da649
+2026-12-01 12:57,2026-12-01 17:13,tw_close,trump,trump,en,https://dominotheory.com/,0.0,96cbd155df69
+2026-12-01 11:07,2026-12-01 17:13,tw_close,memory,memory,en,Crypto Briefing,0.0,96ec3dd27a91
+2026-12-01 07:44,2026-12-01 17:13,tw_close,fed_rates,fed_rates|us_market,zh,FXStreet,1.0,96fe4e0da649
 2026-12-01 09:38,2026-12-01 10:19,tw_close,asia_market,asia_market,en,매일경제,0.0,97a0f388e5dd
 2026-12-01 11:06,2026-12-01 14:52,tw_close,tsmc,tsmc,zh,Yahoo股市,0.0,97bb33fe99bd
 2026-12-01 00:19,2026-12-01 10:19,tw_close,us_market,us_market,en,Yahoo Finance,0.0,97cd1e2283d6
 2026-12-01 06:58,2026-12-01 13:36,us_open,fed_rates,fed_rates|oil_gold,en,Cryptonews.net,-1.0,9831eca2aecd
+2026-12-01 12:51,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Reuters,0.0,98364f4aec02
 2026-12-01 13:05,2026-12-01 14:52,tw_close,trump,trump,en,The Sun Malaysia,0.0,98a8db1b4fee
 2026-12-01 06:17,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,Reuters,0.0,98ee387ad9c7
 2026-12-01 09:48,2026-12-01 10:19,tw_close,us_market,us_market,zh,UDN,0.0,9945135657d4
-2026-12-01 10:51,2026-12-01 14:52,tw_close,memory,memory,en,digitimes,0.0,99943dce9d61
+2026-12-01 10:51,2026-12-01 17:13,tw_close,memory,memory,en,digitimes,0.0,99943dce9d61
 2026-12-01 09:14,2026-12-01 13:36,us_open,tsmc,tsmc|tw_market,zh,Yahoo股市,0.6,99dda121b44c
 2026-12-01 08:35,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,自由時報,1.0,9a15b59b63af
 2026-12-01 06:36,2026-12-01 08:42,asia_open,asia_market,asia_market,en,BigGo Finance,0.0,9a2e76e5174e
-2026-12-01 09:19,2026-12-01 14:52,tw_close,trump,trump,zh,ENN台灣電報,-1.0,9b089fde33b2
+2026-12-01 09:19,2026-12-01 17:13,tw_close,trump,trump,zh,ENN台灣電報,-1.0,9b089fde33b2
 2026-12-01 03:05,2026-12-01 05:43,tw_close,tsmc,tsmc|tw_market,zh,CMoney,0.0,9b64e80d3ab2
-2026-12-01 04:56,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,The Guardian,0.0,9b6f289b0ab2
-2026-12-01 12:06,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,LiteFinance,0.0,9c159554ebf6
+2026-12-01 04:56,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,The Guardian,0.0,9b6f289b0ab2
+2026-12-01 15:00,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,LiteFinance,0.0,9c159554ebf6
 2026-12-01 06:56,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,群益期貨,0.0,9c2c9cbfdf98
-2026-12-01 12:56,2026-12-01 14:52,tw_close,memory,memory|war_geo,en,Startup Fortune,0.0,9cc235d73c50
+2026-12-01 16:45,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,1.0,9c83dcd510aa
+2026-12-01 12:56,2026-12-01 17:13,tw_close,memory,memory|war_geo,en,Startup Fortune,0.0,9cc235d73c50
+2026-12-01 16:09,2026-12-01 17:13,tw_close,asia_market,asia_market|us_market,en,Saxo,1.0,9ce8a41a5606
 2026-12-01 09:32,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,鉅亨號,0.0,9e1637046c67
 2026-12-01 08:26,2026-12-01 14:52,tw_close,asia_market,asia_market,en,조선일보,1.0,9e41e5f49144
-2026-12-01 09:00,2026-12-01 13:36,us_open,trump,trump,zh,鉅亨網,-1.0,9ec11bd5e582
+2026-12-01 09:00,2026-12-01 17:13,tw_close,trump,trump,zh,鉅亨網,-1.0,9ec11bd5e582
 2026-12-01 10:20,2026-12-01 14:52,tw_close,trump,trump,zh,鉅亨網,0.0,9fc639a0eeae
 2026-12-01 07:18,2026-12-01 10:19,tw_close,fed_rates,fed_rates,en,조선일보,-1.0,9fd7446eee00
-2026-12-01 02:20,2026-12-01 14:52,tw_close,trump,trump,zh,Facebook,-1.0,a097de3ba51a
+2026-12-01 02:20,2026-12-01 17:13,tw_close,trump,trump,zh,Facebook,-1.0,a097de3ba51a
 2026-12-01 07:04,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,zh,端傳媒Initium Media,0.0,a113c13809a3
-2026-12-01 12:11,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,纽约时报中文网,0.0,a18dca72bd01
-2026-12-01 01:04,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Mezha.net,-1.0,a1f02f307d49
-2026-12-01 11:30,2026-12-01 14:52,tw_close,memory,memory,zh,TradingView,0.0,a21007045b33
+2026-12-01 12:15,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,纽约时报中文网,0.0,a18dca72bd01
+2026-12-01 01:04,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Mezha.net,-1.0,a1f02f307d49
+2026-12-01 11:30,2026-12-01 17:13,tw_close,memory,memory,zh,TradingView,0.0,a21007045b33
 2026-12-01 13:10,2026-12-01 14:52,tw_close,tsmc,tsmc,zh,經濟日報,0.0,a263020aceb3
 2026-12-01 11:57,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,財訊,0.0,a2c0e289a030
-2026-12-01 09:11,2026-12-01 13:15,us_open,memory,memory,en,Yahoo Finance,0.0,a3089586c1c9
+2026-12-01 09:11,2026-12-01 17:13,tw_close,memory,memory,en,Yahoo Finance,0.0,a3089586c1c9
 2026-12-01 07:36,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,世界新聞網,0.0,a33ba7dba323
-2026-12-01 06:35,2026-12-01 14:52,tw_close,us_market,us_market,zh,UDN,1.0,a34477ee3ffa
-2026-12-01 10:52,2026-12-01 14:52,tw_close,asia_market,asia_market,en,The Daily News | Texas' Oldest Newspaper,0.0,a3e931332411
-2026-12-01 09:52,2026-12-01 13:36,us_open,oil_gold,oil_gold,zh,TVBS新聞,-1.0,a455534c60eb
-2026-12-01 12:38,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,群益期貨,0.0,a46a978c88af
-2026-12-01 00:40,2026-12-01 14:52,tw_close,war_geo,war_geo,en,www.lvivherald.com,0.0,a4d282920c82
+2026-12-01 06:35,2026-12-01 17:13,tw_close,us_market,us_market,zh,UDN,1.0,a34477ee3ffa
+2026-12-01 10:52,2026-12-01 17:13,tw_close,asia_market,asia_market,en,The Daily News | Texas' Oldest Newspaper,0.0,a3e931332411
+2026-12-01 14:20,2026-12-01 17:13,tw_close,oil_gold,oil_gold|trump,zh,世界新聞網,0.0,a3ecbd0bfc0b
+2026-12-01 15:07,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,The Washington Post,0.0,a3fe446ff398
+2026-12-01 15:30,2026-12-01 17:13,tw_close,us_market,us_market,en,The Motley Fool,-1.0,a450ea08d904
+2026-12-01 09:52,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,TVBS新聞,-1.0,a455534c60eb
+2026-12-01 12:38,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,群益期貨,0.0,a46a978c88af
+2026-12-01 00:40,2026-12-01 17:13,tw_close,war_geo,war_geo,en,www.lvivherald.com,0.0,a4d282920c82
 2026-12-01 08:58,2026-12-01 10:19,tw_close,fed_rates,fed_rates,zh,MoneyDJ,0.0,a4e974b6c06a
 2026-12-01 09:34,2026-12-01 13:15,us_open,trump,ai_nvidia|trump,zh,鉅亨號,0.0,a509d9b41e89
-2026-12-01 04:30,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,明報新聞網,0.0,a51b7b43ae81
-2026-12-01 10:49,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,自由財經,1.0,a55cff32007b
-2026-12-01 10:01,2026-12-01 14:52,tw_close,trump,memory|trump|tw_market,zh,理財周刊,1.0,a5e47b8f6c5f
+2026-12-01 04:30,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,明報新聞網,0.0,a51b7b43ae81
+2026-12-01 13:49,2026-12-01 17:13,tw_close,asia_market,asia_market|tsmc|tw_market,zh,自由財經,1.0,a55cff32007b
+2026-12-01 10:01,2026-12-01 17:13,tw_close,trump,memory|trump|tw_market,zh,理財周刊,1.0,a5e47b8f6c5f
 2026-12-01 10:11,2026-12-01 13:15,us_open,war_geo,war_geo,zh,東森新聞,0.0,a611e12671c8
-2026-12-01 02:43,2026-12-01 13:36,us_open,trump,ai_nvidia|trump|tw_market,zh,CMoney,1.0,a616483cd776
-2026-12-01 10:55,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Legacy,0.0,a63441c11db0
-2026-12-01 02:20,2026-12-01 14:52,tw_close,trump,trump,zh,大紀元,0.0,a6966c7a269d
+2026-12-01 02:43,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump|tw_market,zh,CMoney,1.0,a616483cd776
+2026-12-01 10:55,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Legacy,0.0,a63441c11db0
+2026-12-01 02:20,2026-12-01 17:13,tw_close,trump,trump,zh,大紀元,0.0,a6966c7a269d
 2026-12-01 06:29,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo新聞,0.0,a6b6cbe00a83
 2026-12-01 03:18,2026-12-01 13:36,us_open,fed_rates,fed_rates,zh,CME Group,0.0,a6e925d420cb
+2026-12-01 15:34,2026-12-01 17:13,tw_close,trump,trump|tsmc,en,AZ FREE NEWS,0.0,a728cbc9cc3d
 2026-12-01 09:21,2026-12-01 13:36,us_open,oil_gold,oil_gold,zh,CMoney投資網誌,-1.0,a74be7142c15
+2026-12-01 16:57,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,東森電視,1.0,a771954a1bca
+2026-12-01 15:35,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,換日線 Crossing,-1.0,a7a5d408b440
+2026-12-01 05:30,2026-12-01 17:13,tw_close,trump,trump,zh,自由時報,-1.0,a7ca47f08200
 2026-12-01 10:40,2026-12-01 13:36,us_open,trump,ai_nvidia|memory|trump,zh,鉅亨網,0.0,a7dcc9f407bf
 2026-12-01 06:48,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,CMoney,-1.0,a7ec7671b88a
 2026-12-01 06:38,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,CMoney,0.0,a8277f24091e
-2026-12-01 00:18,2026-12-01 14:52,tw_close,war_geo,war_geo,en,Castanet,-1.0,a871fbada731
+2026-12-01 00:18,2026-12-01 17:13,tw_close,war_geo,war_geo,en,Castanet,-1.0,a871fbada731
 2026-12-01 08:13,2026-12-01 10:19,tw_close,us_market,us_market,zh,旺得富理財網,1.0,a876c6188afd
-2026-12-01 08:12,2026-12-01 14:52,tw_close,memory,ai_nvidia|memory,en,Crypto Briefing,0.0,a8cb77306f23
+2026-12-01 08:12,2026-12-01 17:13,tw_close,memory,ai_nvidia|memory,en,Crypto Briefing,0.0,a8cb77306f23
 2026-12-01 06:00,2026-12-01 10:19,tw_close,tw_market,tw_market,zh,三立新聞,0.0,a8ce19963504
-2026-12-01 11:26,2026-12-01 14:52,tw_close,us_market,us_market,zh,口袋證券,-1.0,a8d6c933bef5
+2026-12-01 11:26,2026-12-01 17:13,tw_close,us_market,us_market,zh,口袋證券,-1.0,a8d6c933bef5
 2026-12-01 06:05,2026-12-01 13:36,us_open,oil_gold,oil_gold|trump,en,EnergyNow.com,1.0,a8d994a60172
+2026-12-01 15:53,2026-12-01 17:13,tw_close,fed_rates,ai_nvidia|fed_rates,zh,CMoney投資網誌,0.0,a92f92eb6c9d
 2026-12-01 04:10,2026-12-01 10:13,asia_open,oil_gold,oil_gold,zh,中時新聞網,0.0,a96b853a30a8
 2026-12-01 10:13,2026-12-01 13:15,us_open,oil_gold,oil_gold|us_market,zh,鉅亨號,0.2,a98740e67bc4
-2026-12-01 05:07,2026-12-01 13:36,us_open,trump,trump|war_geo,en,PBS,-1.0,a9a52f030f22
+2026-12-01 05:07,2026-12-01 17:13,tw_close,trump,trump|war_geo,en,PBS,-1.0,a9a52f030f22
+2026-12-01 15:37,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,今周刊,-1.0,aa2004bfdb91
 2026-12-01 11:37,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,Newtalk新聞,0.0,aa2cd77e1eb6
+2026-12-01 15:00,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Investing.com UK,0.0,aab08f27ad3f
+2026-12-01 16:53,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,鉅亨網,0.0,aacb85a8cba5
+2026-12-01 16:35,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,UDN,0.0,aae7c183902a
+2026-12-01 09:28,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,Newtalk新聞,0.0,ab2790a7ea57
 2026-12-01 06:01,2026-12-01 13:15,us_open,war_geo,war_geo,en,The Media Line,-1.0,ab2d5cc6ca11
-2026-12-01 06:58,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,工商時報,0.0,abaf123dc14d
-2026-12-01 06:21,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Hoops Rumors,0.0,abdb550605a4
-2026-12-01 07:00,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,ac08c9f2ec59
-2026-12-01 07:46,2026-12-01 14:52,tw_close,us_market,us_market,zh,LINE TODAY,1.0,ac61ac5de939
+2026-12-01 06:58,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,工商時報,0.0,abaf123dc14d
+2026-12-01 06:21,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Hoops Rumors,0.0,abdb550605a4
+2026-12-01 07:00,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,ac08c9f2ec59
+2026-12-01 05:59,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,鉅亨網,1.0,ac1312488b9a
+2026-12-01 07:46,2026-12-01 17:13,tw_close,us_market,us_market,zh,LINE TODAY,1.0,ac61ac5de939
 2026-12-01 11:10,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,FTNN新聞,0.0,acd9e323e58a
-2026-12-01 12:52,2026-12-01 14:52,tw_close,trump,trump,en,조선일보,0.0,ad5966663fe8
-2026-12-01 05:29,2026-12-01 14:52,tw_close,fed_rates,fed_rates|us_market,zh,民視財經網,1.0,ad914add2f64
+2026-12-01 12:52,2026-12-01 17:13,tw_close,trump,trump,en,조선일보,0.0,ad5966663fe8
+2026-12-01 05:29,2026-12-01 17:13,tw_close,fed_rates,fed_rates|us_market,zh,民視財經網,1.0,ad914add2f64
 2026-12-01 01:30,2026-12-01 05:43,tw_close,oil_gold,oil_gold,en,GoldSilver,0.0,aedfb1632ba5
-2026-12-01 09:39,2026-12-01 14:52,tw_close,tsmc,tsmc,en,NextBigFuture.com,0.0,aefcc51c5140
+2026-12-01 09:39,2026-12-01 17:13,tw_close,tsmc,tsmc,en,NextBigFuture.com,0.0,aefcc51c5140
 2026-12-01 02:29,2026-12-01 08:42,asia_open,asia_market,asia_market,en,TradingView,0.0,af11c8a19f13
 2026-12-01 07:25,2026-12-01 13:36,us_open,oil_gold,oil_gold,zh,BigGo 財經,0.0,af3657d2e5f5
 2026-12-01 02:28,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia|trump,en,Ars Technica,0.0,af499d13557f
-2026-12-01 09:23,2026-12-01 13:15,us_open,oil_gold,oil_gold,zh,自由時報,-1.0,afaff9f3de88
+2026-12-01 09:23,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,自由時報,-1.0,afaff9f3de88
 2026-12-01 13:15,2026-12-01 14:52,tw_close,memory,memory,zh,XFastest,1.0,afb022283214
+2026-12-01 13:30,2026-12-01 17:13,tw_close,trump,trump,zh,鉅亨網,1.0,afeb7e6695e2
+2026-12-01 15:46,2026-12-01 17:13,tw_close,memory,memory,zh,富聯網,0.0,aff1dce95301
 2026-12-01 09:07,2026-12-01 10:13,asia_open,tsmc,tsmc|tw_market,zh,Yahoo新聞,0.333,b04e5e3f5ae0
 2026-12-01 09:21,2026-12-01 10:19,tw_close,war_geo,war_geo,zh,Investing.com 香港 - 股市報價& 財經新聞,0.0,b077319c757d
-2026-12-01 05:35,2026-12-01 14:52,tw_close,us_market,us_market,zh,Moomoo,0.0,b118f439f28e
-2026-12-01 14:00,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,-1.0,b13ee7b5a4b9
+2026-12-01 05:35,2026-12-01 17:13,tw_close,us_market,us_market,zh,Moomoo,0.0,b118f439f28e
+2026-12-01 14:00,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,-1.0,b13ee7b5a4b9
 2026-12-01 02:20,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,en,Semafor,0.0,b1497e3c335c
 2026-12-01 09:45,2026-12-01 13:36,us_open,trump,trump,en,BigGo Finance,-1.0,b1aa565f5ba1
 2026-12-01 04:11,2026-12-01 10:19,tw_close,war_geo,war_geo,zh,香港文匯報,-1.0,b1e0f9e4a118
-2026-12-01 11:02,2026-12-01 14:52,tw_close,asia_market,asia_market,en,Finimize,1.0,b1ead03dded3
-2026-12-01 10:24,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,富聯網,0.0,b245dc6db51d
+2026-12-01 11:09,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Finimize,1.0,b1ead03dded3
+2026-12-01 16:25,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,自由財經,1.0,b2425e57e056
+2026-12-01 10:24,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,富聯網,0.0,b245dc6db51d
 2026-12-01 05:04,2026-12-01 10:13,asia_open,oil_gold,oil_gold,en,Bloomberg.com,0.0,b24afeecb3a1
 2026-12-01 07:54,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia|tw_market,zh,中央社 CNA,-1.0,b24c228aa728
+2026-12-01 15:10,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Facebook,1.0,b25cbc7b49e0
+2026-12-01 15:42,2026-12-01 17:13,tw_close,tsmc,tsmc|tw_market,zh,CMoney,1.0,b26045d8f286
 2026-12-01 10:20,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,b26aa9e75563
 2026-12-01 10:19,2026-12-01 13:36,us_open,asia_market,asia_market,en,Chosunbiz,1.0,b2b32da13daf
-2026-12-01 07:51,2026-12-01 14:52,tw_close,us_market,us_market,zh,非凡新聞台,1.0,b359feeffbac
+2026-12-01 07:51,2026-12-01 17:13,tw_close,us_market,us_market,zh,非凡新聞台,1.0,b359feeffbac
 2026-12-01 10:21,2026-12-01 13:15,us_open,ai_nvidia,ai_nvidia,zh,獨家報導,0.0,b36b631866e2
 2026-12-01 06:32,2026-12-01 10:13,asia_open,war_geo,war_geo,zh,民視新聞網,-1.0,b36cd3e538e7
-2026-12-01 06:46,2026-12-01 13:15,us_open,us_market,us_market,zh,Yahoo 財經,0.0,b3725c097f63
+2026-12-01 13:43,2026-12-01 17:13,tw_close,us_market,us_market,zh,Yahoo 財經,0.0,b3725c097f63
 2026-12-01 09:06,2026-12-01 10:19,tw_close,asia_market,asia_market|memory|tw_market,zh,自由財經,1.0,b37cc10362e9
 2026-12-01 02:00,2026-12-01 13:36,us_open,tsmc,ai_nvidia|tsmc,en,The Motley Fool,0.0,b3aabb6dc9f1
 2026-12-01 08:35,2026-12-01 13:15,us_open,asia_market,asia_market,en,BigGo Finance,1.0,b40e8b52de44
+2026-12-01 16:13,2026-12-01 17:13,tw_close,trump,trump,zh,自由軍武頻道,0.0,b452b6d2e9fa
+2026-12-01 12:53,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,CMoney,0.0,b471649546db
 2026-12-01 00:03,2026-12-01 00:50,alerts,ai_nvidia,ai_nvidia,en,24/7 Wall St.,0.0,b498ec17a58b
 2026-12-01 03:30,2026-12-01 13:15,us_open,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,b4b07c6e39d7
-2026-12-01 13:51,2026-12-01 14:52,tw_close,memory,memory,zh,TradingView,0.0,b4b4ca011c17
+2026-12-01 13:51,2026-12-01 17:13,tw_close,memory,memory,zh,TradingView,0.0,b4b4ca011c17
 2026-12-01 10:05,2026-12-01 14:52,tw_close,memory,asia_market|memory,zh,鉅亨網,0.0,b54ac7e2ea73
 2026-12-01 08:14,2026-12-01 14:52,tw_close,asia_market,asia_market,en,Chosunbiz,1.0,b59ea046353b
 2026-12-01 03:32,2026-12-01 10:13,asia_open,memory,memory,en,Moomoo,0.0,b5a565fdd0e0
-2026-12-01 10:40,2026-12-01 14:52,tw_close,trump,ai_nvidia|memory|trump,zh,鉅亨網,0.0,b6f1df1d8d0f
-2026-12-01 10:44,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,自由財經,1.0,b6fe9280cbb2
+2026-12-01 15:30,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,b5b7c26861dc
+2026-12-01 17:00,2026-12-01 17:13,tw_close,tsmc,tsmc,zh,自由時報,0.0,b5f5b361811d
+2026-12-01 11:35,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,世界新聞網,0.0,b6edf23020a2
+2026-12-01 10:40,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia|memory,zh,鉅亨網,0.0,b6f1df1d8d0f
+2026-12-01 10:44,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,自由財經,1.0,b6fe9280cbb2
 2026-12-01 00:19,2026-12-01 05:43,tw_close,us_market,us_market,en,24/7 Wall St.,0.0,b738f514eee0
+2026-12-01 16:06,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Kitco,0.0,b7746c35d7a7
 2026-12-01 09:57,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,富聯網,0.0,b797aa791e58
+2026-12-01 15:01,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,NerdWallet,0.0,b7d0ce3ee5fa
 2026-12-01 06:52,2026-12-01 13:36,us_open,oil_gold,oil_gold,en,EnergyNow.com,-1.0,b80012ef2f61
 2026-12-01 04:28,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,en,The Motley Fool,0.0,b81f7e87131b
 2026-12-01 04:10,2026-12-01 05:43,tw_close,trump,trump,zh,中時新聞網,0.0,b84f3d190a4c
 2026-12-01 01:10,2026-12-01 05:43,tw_close,trump,trump,zh,MoneyDJ,0.0,b8a3bbcccc55
 2026-12-01 13:04,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,The Indian Express,0.0,b8f6ce98c4cd
 2026-12-01 05:02,2026-12-01 05:27,tw_close,us_market,us_market,en,Idaho State Journal,1.0,b92e80e6601c
+2026-12-01 15:17,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,TradingView,1.0,b9ad725d2bf6
 2026-12-01 00:00,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,UDN,0.0,ba61b514a40c
 2026-12-01 08:14,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,NBC News,0.0,ba6b4b3f350e
-2026-12-01 14:01,2026-12-01 14:52,tw_close,memory,memory,zh,TradingView,-1.0,baa86ff3af7b
+2026-12-01 14:01,2026-12-01 17:13,tw_close,memory,memory,zh,TradingView,-1.0,baa86ff3af7b
 2026-12-01 07:46,2026-12-01 13:36,us_open,trump,ai_nvidia|trump,zh,UDN,0.0,bace3a7fcc36
-2026-12-01 11:56,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,Investing.com 香港 - 股市報價& 財經新聞,1.0,bb0d84b3ec09
-2026-12-01 07:17,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,NewsNation,0.0,bb727a23867e
+2026-12-01 11:56,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,Investing.com 香港 - 股市報價& 財經新聞,1.0,bb0d84b3ec09
+2026-12-01 15:26,2026-12-01 17:13,tw_close,tsmc,tsmc,en,BigGo Finance,0.0,bb29c757b66e
+2026-12-01 07:17,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,NewsNation,0.0,bb727a23867e
 2026-12-01 02:31,2026-12-01 05:43,tw_close,oil_gold,oil_gold,en,FXStreet,0.0,bb7dc6d5b5f7
 2026-12-01 06:40,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,zh,鉅亨網,-1.0,bc04d12e8720
 2026-12-01 00:52,2026-12-01 10:19,tw_close,fed_rates,fed_rates,en,StoneX,0.0,bc0b35feeecf
 2026-12-01 04:55,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,AP News,0.0,bc3111097919
 2026-12-01 01:37,2026-12-01 05:27,tw_close,war_geo,trump|war_geo,en,Anadolu Ajansı,0.0,bc5a0df41e9d
 2026-12-01 07:16,2026-12-01 13:36,us_open,tsmc,tsmc,zh,UDN,0.333,bc8835a57185
-2026-12-01 11:07,2026-12-01 14:52,tw_close,asia_market,asia_market,zh,BigGo 財經,1.0,bca110805ba5
+2026-12-01 11:07,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,BigGo 財經,1.0,bca110805ba5
 2026-12-01 01:00,2026-12-01 08:42,asia_open,fed_rates,fed_rates,zh,FXStreet,-1.0,bcf23cd1e679
 2026-12-01 02:37,2026-12-01 08:42,asia_open,oil_gold,oil_gold,zh,www.tmgm.com,0.0,bd19b52ccf83
 2026-12-01 09:24,2026-12-01 14:52,tw_close,asia_market,asia_market|us_market,zh,Yahoo股市,0.0,bdae9e165c96
 2026-12-01 03:30,2026-12-01 10:19,tw_close,fed_rates,fed_rates,en,Legacy,0.0,bdef658bd48e
 2026-12-01 01:26,2026-12-01 13:15,us_open,war_geo,war_geo,en,NewsCord,-0.333,be17b4485e7a
 2026-12-01 11:09,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,自由時報,-1.0,be42c5baabe4
+2026-12-01 16:27,2026-12-01 17:13,tw_close,memory,memory,en,"THE ELEC, Korea Electronics Industry Media",0.0,be7d6e09ad8f
+2026-12-01 14:43,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,CTWANT,-1.0,be8e7ef8c386
+2026-12-01 10:47,2026-12-01 17:13,tw_close,asia_market,asia_market,zh,自由時報,1.0,bec05253fd4c
 2026-12-01 11:35,2026-12-01 14:52,tw_close,trump,trump,en,NST Online,0.0,bee559abb84b
 2026-12-01 05:05,2026-12-01 14:52,tw_close,us_market,us_market,en,The New York Times,0.0,beeb18c41655
-2026-12-01 13:11,2026-12-01 14:52,tw_close,us_market,us_market,en,Yahoo Finance,1.0,bf1c637a929d
-2026-12-01 12:50,2026-12-01 14:52,tw_close,memory,memory,zh,AAstocks,0.0,bf3a4a3c6b77
+2026-12-01 13:11,2026-12-01 17:13,tw_close,us_market,us_market,en,Yahoo Finance,1.0,bf1c637a929d
+2026-12-01 12:50,2026-12-01 17:13,tw_close,memory,memory,zh,AAstocks,0.0,bf3a4a3c6b77
 2026-12-01 12:49,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,www.tmgm.com,1.0,bf57ec348169
-2026-12-01 06:52,2026-12-01 14:52,tw_close,war_geo,war_geo,en,Arabian Business,-1.0,bfb8a2b34afe
-2026-12-01 11:00,2026-12-01 14:52,tw_close,memory,memory,zh,Investing.com 香港 - 股市報價& 財經新聞,1.0,c04101935eaa
+2026-12-01 06:52,2026-12-01 17:13,tw_close,war_geo,war_geo,en,Arabian Business,-1.0,bfb8a2b34afe
+2026-12-01 16:10,2026-12-01 17:13,tw_close,memory,memory,zh,Investing.com 香港 - 股市報價& 財經新聞,1.0,c04101935eaa
 2026-12-01 09:56,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,BigGo Finance,-1.0,c05ed3acff02
 2026-12-01 01:40,2026-12-01 10:19,tw_close,asia_market,asia_market,en,TradingView,1.0,c05fe0b3833a
 2026-12-01 09:18,2026-12-01 10:19,tw_close,tsmc,tsmc|tw_market,zh,UDN,1.0,c0a3d1f05a4e
 2026-12-01 05:36,2026-12-01 13:15,us_open,ai_nvidia,ai_nvidia,en,Business Insider,0.0,c13e007e5b2e
+2026-12-01 06:02,2026-12-01 17:13,tw_close,trump,trump|war_geo,en,CNBC,-1.0,c13f2acd084b
 2026-12-01 04:39,2026-12-01 05:43,tw_close,fed_rates,fed_rates,en,RotoWire,0.0,c1d3a3b10da6
-2026-12-01 14:06,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,商傳媒,0.0,c257ce8272d0
+2026-12-01 14:06,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,商傳媒,0.0,c257ce8272d0
 2026-12-01 13:02,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,公視新聞,0.0,c28be1c9d6f1
-2026-12-01 06:40,2026-12-01 13:36,us_open,fed_rates,fed_rates|oil_gold,zh,鉅亨網,-1.0,c2b7688a357d
+2026-12-01 16:41,2026-12-01 17:13,tw_close,fed_rates,fed_rates|oil_gold,zh,鉅亨網,-1.0,c2b7688a357d
 2026-12-01 05:44,2026-12-01 10:19,tw_close,memory,memory,en,Bloomberg.com,1.0,c2bb4c5f65a5
 2026-12-01 03:57,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,en,Yahoo Finance,0.0,c32f97dc4c4f
-2026-12-01 05:18,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,zh,中央社 CNA,0.0,c33a3afaa269
+2026-12-01 05:18,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,中央社 CNA,0.0,c33a3afaa269
 2026-12-01 03:30,2026-12-01 10:19,tw_close,memory,memory,en,Proactive financial news,0.0,c426b6f21cb6
 2026-12-01 03:15,2026-12-01 05:27,tw_close,us_market,us_market,en,Idaho State Journal,0.0,c4519ae99e7b
 2026-12-01 08:00,2026-12-01 14:52,tw_close,asia_market,asia_market,en,TradingView,0.0,c464ffdb5b75
 2026-12-01 09:25,2026-12-01 10:19,tw_close,memory,memory,en,bloomingbit,1.0,c478457767cb
-2026-12-01 10:41,2026-12-01 14:52,tw_close,trump,memory|trump,zh,鉅亨網,1.0,c4cb719fbc65
+2026-12-01 17:02,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,USA Today,0.0,c48f01bda770
+2026-12-01 10:41,2026-12-01 17:13,tw_close,trump,memory|trump,zh,鉅亨網,1.0,c4cb719fbc65
 2026-12-01 00:53,2026-12-01 05:27,tw_close,trump,ai_nvidia|trump,en,WCIV,0.0,c58f4d3339ee
-2026-12-01 11:53,2026-12-01 14:52,tw_close,memory,memory,en,TrendForce,0.0,c61ce0159f17
+2026-12-01 11:53,2026-12-01 17:13,tw_close,memory,memory,en,TrendForce,0.0,c61ce0159f17
 2026-12-01 04:55,2026-12-01 10:13,asia_open,tsmc,ai_nvidia|tsmc|war_geo,en,BigGo Finance,-1.0,c62c0f75252d
 2026-12-01 02:05,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,en,MarketWatch,0.0,c63f16761001
 2026-12-01 01:17,2026-12-01 05:43,tw_close,tsmc,tsmc|tw_market,zh,CMoney,1.0,c657532ed41b
 2026-12-01 11:57,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia|tw_market,zh,理財周刊,1.0,c6c3542d8047
-2026-12-01 06:48,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,商傳媒,1.0,c71df930683b
-2026-12-01 10:17,2026-12-01 14:52,tw_close,tsmc,tsmc,en,Seeking Alpha,0.0,c7372c161159
+2026-12-01 06:48,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,商傳媒,1.0,c71df930683b
+2026-12-01 10:17,2026-12-01 17:13,tw_close,tsmc,tsmc,en,Seeking Alpha,0.0,c7372c161159
 2026-12-01 05:42,2026-12-01 10:19,tw_close,us_market,us_market,en,Idaho State Journal,1.0,c7882e83a3d1
 2026-12-01 10:36,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,FXStreet,0.0,c7e28927aa1c
-2026-12-01 10:26,2026-12-01 14:52,tw_close,tsmc,trump|tsmc,en,State Affairs Pro,0.0,c84b2de6e257
+2026-12-01 10:26,2026-12-01 17:13,tw_close,tsmc,trump|tsmc,en,State Affairs Pro,0.0,c84b2de6e257
 2026-12-01 04:30,2026-12-01 08:42,asia_open,tsmc,ai_nvidia|tsmc,en,The Motley Fool,0.0,c8edd09c26e8
 2026-12-01 06:10,2026-12-01 10:19,tw_close,oil_gold,oil_gold,en,Bloomberg.com,0.0,c9089e254f38
 2026-12-01 09:45,2026-12-01 10:19,tw_close,fed_rates,fed_rates,en,KELO-AM,0.0,c9487a0ebd08
-2026-12-01 05:36,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,Business Insider Taiwan,0.0,caa553fbd4a0
-2026-12-01 07:55,2026-12-01 14:52,tw_close,asia_market,asia_market,en,BigGo Finance,-1.0,cb09f6e87398
+2026-12-01 05:36,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,Business Insider Taiwan,0.0,caa553fbd4a0
+2026-12-01 07:55,2026-12-01 17:13,tw_close,asia_market,asia_market,en,BigGo Finance,-1.0,cb09f6e87398
 2026-12-01 07:37,2026-12-01 14:52,tw_close,memory,memory,en,매일경제,0.0,cb26bcc1cfc2
 2026-12-01 05:40,2026-12-01 08:42,asia_open,tw_market,tw_market,zh,聚財網,1.0,cb2a42114202
-2026-12-01 14:08,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,JPT Homepage,0.0,cb4850fe60d0
+2026-12-01 14:08,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,JPT Homepage,0.0,cb4850fe60d0
 2026-12-01 02:48,2026-12-01 05:43,tw_close,fed_rates,fed_rates,en,CBS Sports,0.0,cb648ad8dd03
 2026-12-01 07:14,2026-12-01 10:19,tw_close,oil_gold,oil_gold,en,ETF Database,0.0,cb6839057051
-2026-12-01 14:40,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,ETtoday財經雲,0.0,cb9f5c587422
+2026-12-01 14:40,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,ETtoday財經雲,0.0,cb9f5c587422
 2026-12-01 10:01,2026-12-01 14:52,tw_close,asia_market,asia_market,en,Businesskorea,0.0,cc65cb5ca5f5
 2026-12-01 14:16,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,UDN,0.0,cc776eefd113
-2026-12-01 10:33,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,鉅亨號,-1.0,cc77a78301f7
-2026-12-01 01:21,2026-12-01 14:52,tw_close,war_geo,trump|war_geo,en,Daily Sabah,0.0,cc98d039e679
-2026-12-01 11:31,2026-12-01 14:52,tw_close,memory,memory,zh,Yahoo 財經,1.0,cca98efdf4fd
+2026-12-01 10:33,2026-12-01 17:13,tw_close,fed_rates,fed_rates|us_market,zh,鉅亨號,-1.0,cc77a78301f7
+2026-12-01 01:21,2026-12-01 17:13,tw_close,war_geo,trump|war_geo,en,Daily Sabah,0.0,cc98d039e679
+2026-12-01 11:31,2026-12-01 17:13,tw_close,memory,memory,zh,Yahoo 財經,1.0,cca98efdf4fd
 2026-12-01 11:46,2026-12-01 13:36,us_open,oil_gold,oil_gold,zh,富聯網,1.0,ccce84421535
 2026-12-01 07:45,2026-12-01 13:36,us_open,trump,trump,zh,世界新聞網,0.0,ccdd76075e13
 2026-12-01 00:58,2026-12-01 13:36,us_open,fed_rates,fed_rates,en,FXStreet,0.0,cd408b34032c
+2026-12-01 14:20,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump|war_geo,en,TradingView,-1.0,cd53a7cf313e
 2026-12-01 02:22,2026-12-01 05:43,tw_close,us_market,us_market,en,Benzinga,1.0,cd6738dffbb9
 2026-12-01 09:30,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,CMoney投資網誌,-1.0,cdcc3eea0f90
 2026-12-01 07:55,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,동아일보,-1.0,cdd1f3921cfd
+2026-12-01 15:26,2026-12-01 17:13,tw_close,asia_market,asia_market|us_market,en,Durango Herald,1.0,cddc44bed07f
+2026-12-01 15:25,2026-12-01 17:13,tw_close,memory,memory,zh,聚財網,1.0,ce1a9862db7c
+2026-12-01 02:20,2026-12-01 17:13,tw_close,memory,memory,zh,UDN,1.0,ce467a0fec33
 2026-12-01 00:30,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,Crude Oil Prices Today | OilPrice.com,0.0,ce83fc4f86e3
+2026-12-01 01:31,2026-12-01 17:13,tw_close,war_geo,war_geo,en,Washington Examiner,0.0,ce88817bad00
 2026-12-01 10:17,2026-12-01 10:19,tw_close,tsmc,tsmc,en,Seeking Alpha,0.0,cea7d2d4de74
-2026-12-01 07:39,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,zh,FXStreet,0.0,cf3c03cdcbf4
+2026-12-01 07:39,2026-12-01 17:13,tw_close,fed_rates,fed_rates|oil_gold,zh,FXStreet,0.0,cf3c03cdcbf4
 2026-12-01 02:28,2026-12-01 13:36,us_open,fed_rates,fed_rates,en,Audacy,-1.0,cf618a236747
-2026-12-01 14:43,2026-12-01 14:52,tw_close,memory,memory,zh,富聯網,0.0,cf715e902933
+2026-12-01 14:43,2026-12-01 17:13,tw_close,memory,memory,zh,富聯網,0.0,cf715e902933
 2026-12-01 08:22,2026-12-01 10:19,tw_close,tsmc,tsmc,zh,UDN,0.0,cf7c64dace66
-2026-12-01 07:46,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,UDN,0.0,d0764a5bb771
-2026-12-01 09:54,2026-12-01 14:52,tw_close,asia_market,asia_market|tw_market,zh,Newtalk新聞,0.0,d0caed9ec27e
+2026-12-01 15:36,2026-12-01 17:13,tw_close,asia_market,asia_market,en,BigGo Finance,0.0,cfc43743b5e4
+2026-12-01 07:46,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,zh,UDN,0.0,d0764a5bb771
+2026-12-01 09:54,2026-12-01 17:13,tw_close,asia_market,asia_market|tw_market,zh,Newtalk新聞,0.0,d0caed9ec27e
 2026-12-01 04:43,2026-12-01 13:15,us_open,oil_gold,oil_gold,en,Odessa American,0.0,d14816aaae32
 2026-12-01 05:20,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,en,Axios,0.0,d185089adb5e
 2026-12-01 01:57,2026-12-01 08:42,asia_open,memory,memory,en,Yahoo Finance,1.0,d186399f416a
-2026-12-01 06:50,2026-12-01 14:52,tw_close,us_market,tsmc|us_market,zh,台視新聞網,1.0,d2a793d3c2bc
+2026-12-01 06:50,2026-12-01 17:13,tw_close,us_market,tsmc|us_market,zh,台視新聞網,1.0,d2a793d3c2bc
 2026-12-01 04:16,2026-12-01 10:19,tw_close,war_geo,war_geo,zh,大公文匯網,-1.0,d2cf94ff31ca
+2026-12-01 14:11,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,自由軍武頻道,0.0,d2f4b966bbbf
 2026-12-01 07:21,2026-12-01 14:52,tw_close,fed_rates,fed_rates|oil_gold,en,FXStreet,0.0,d31651b07c49
 2026-12-01 11:35,2026-12-01 13:15,us_open,war_geo,war_geo,zh,世界新聞網,0.0,d37eb9b338a2
-2026-12-01 06:31,2026-12-01 14:52,tw_close,memory,memory,zh,Investing.com 香港 - 股市報價& 財經新聞,0.0,d3b9ef46652f
+2026-12-01 15:06,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,BigGo 財經,1.0,d397b088e63b
+2026-12-01 06:31,2026-12-01 17:13,tw_close,memory,memory,zh,Investing.com 香港 - 股市報價& 財經新聞,0.0,d3b9ef46652f
 2026-12-01 01:33,2026-12-01 14:52,tw_close,us_market,us_market,en,Yahoo Finance,0.0,d3d19e70478a
 2026-12-01 10:06,2026-12-01 13:36,us_open,fed_rates,fed_rates,zh,FXStreet,0.333,d40aaf5fe858
+2026-12-01 16:28,2026-12-01 17:13,tw_close,memory,memory,en,"THE ELEC, Korea Electronics Industry Media",0.0,d42abea9f2da
 2026-12-01 11:53,2026-12-01 14:52,tw_close,trump,trump|tw_market,zh,鉅亨號,0.0,d43a2c7fe2df
+2026-12-01 16:49,2026-12-01 17:13,tw_close,memory,memory,zh,東森電視,0.0,d44a139d1423
 2026-12-01 07:56,2026-12-01 14:52,tw_close,tw_market,tw_market,zh,CMoney,0.0,d47cd675f47a
-2026-12-01 11:51,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,d4a211296a92
+2026-12-01 11:51,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,d4a211296a92
 2026-12-01 00:12,2026-12-01 10:19,tw_close,tw_market,tw_market,zh,經濟日報,0.0,d5401cabff79
-2026-12-01 11:40,2026-12-01 14:52,tw_close,trump,trump,zh,鉅亨號,0.0,d616b2079aa5
+2026-12-01 11:40,2026-12-01 17:13,tw_close,trump,trump,zh,鉅亨號,0.0,d616b2079aa5
 2026-12-01 07:57,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,Investing.com 香港 - 股市報價& 財經新聞,-1.0,d61925410e6a
-2026-12-01 05:00,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Rexwinkel Funeral Homes,0.0,d69b96c191c6
-2026-12-01 12:57,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,www.lakepowellwaterlevel.com,0.0,d69e27ea956a
-2026-12-01 07:04,2026-12-01 14:52,tw_close,memory,memory,en,Chosunbiz,0.0,d6acf7abf0eb
-2026-12-01 12:30,2026-12-01 14:52,tw_close,trump,trump,zh,Storm.mg,-1.0,d6b6b07ca94d
+2026-12-01 05:00,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Rexwinkel Funeral Homes,0.0,d69b96c191c6
+2026-12-01 12:57,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,www.lakepowellwaterlevel.com,0.0,d69e27ea956a
+2026-12-01 07:04,2026-12-01 17:13,tw_close,memory,memory,en,Chosunbiz,0.0,d6acf7abf0eb
+2026-12-01 12:30,2026-12-01 17:13,tw_close,trump,trump,zh,Storm.mg,-1.0,d6b6b07ca94d
 2026-12-01 08:05,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,自由財經,-1.0,d6cab563ef5f
-2026-12-01 07:03,2026-12-01 14:52,tw_close,memory,memory,zh,Moomoo,0.0,d77304163b23
-2026-12-01 10:44,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,www.hkcna.hk,0.0,d7c74929d373
+2026-12-01 07:03,2026-12-01 17:13,tw_close,memory,memory,zh,Moomoo,0.0,d77304163b23
+2026-12-01 10:44,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,www.hkcna.hk,0.0,d7c74929d373
 2026-12-01 03:12,2026-12-01 14:52,tw_close,trump,trump,en,LAmag,0.0,d828571887b8
-2026-12-01 09:28,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia|tsmc,zh,Yahoo股市,1.0,d834c306a077
+2026-12-01 09:28,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia|tsmc,zh,Yahoo股市,1.0,d834c306a077
 2026-12-01 05:24,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia|trump,en,The New Republic,0.0,d8a3645e83e0
 2026-12-01 05:16,2026-12-01 10:19,tw_close,fed_rates,fed_rates,en,Bloomberg.com,-1.0,d8c7b1d1d838
 2026-12-01 04:15,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo新聞,0.0,d8d32baccaa9
+2026-12-01 15:40,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,理財周刊,0.0,d8d9ed16a60b
 2026-12-01 01:33,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,Gainesville Sun,0.0,d8ede849d914
 2026-12-01 01:56,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,en,AP News,0.0,d94e6d8e884b
+2026-12-01 13:00,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Yahoo Finance,-1.0,d994d1dadb7b
+2026-12-01 16:52,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia|tw_market,zh,工商時報,0.0,d99e005665a5
 2026-12-01 02:15,2026-12-01 13:15,us_open,asia_market,asia_market,en,BigGo Finance,0.0,d9eda4611581
 2026-12-01 09:32,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,-1.0,da0ff9f24d4c
 2026-12-01 08:41,2026-12-01 10:19,tw_close,war_geo,oil_gold|war_geo,zh,蕃新聞,0.0,da113af83fb3
-2026-12-01 01:42,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,FXStreet,0.0,daae00d43191
+2026-12-01 01:42,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,FXStreet,0.0,daae00d43191
 2026-12-01 11:22,2026-12-01 14:52,tw_close,us_market,us_market,en,Investing.com,0.0,dab5c53c93ec
+2026-12-01 16:55,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Anadolu Ajansı,0.0,dadf0978cb44
 2026-12-01 11:21,2026-12-01 13:15,us_open,war_geo,trump|war_geo,zh,香港01,-1.0,daf1700d368b
+2026-12-01 15:46,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,鉅亨號,1.0,db1b8f805063
 2026-12-01 02:09,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,三立新聞,0.0,db7ec87fc2c5
-2026-12-01 00:52,2026-12-01 14:52,tw_close,us_market,us_market,zh,非凡新聞台,1.0,db94d502609a
-2026-12-01 09:08,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,CIO Taiwan,0.0,dcaf4a9111df
+2026-12-01 05:52,2026-12-01 17:13,tw_close,us_market,us_market,zh,非凡新聞台,1.0,db94d502609a
+2026-12-01 09:08,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,CIO Taiwan,0.0,dcaf4a9111df
 2026-12-01 08:10,2026-12-01 10:19,tw_close,fed_rates,fed_rates,zh,www.tmgm.com,0.0,dd032455b255
-2026-12-01 01:57,2026-12-01 14:52,tw_close,memory,memory,en,24/7 Wall St.,1.0,dd371b0a8450
+2026-12-01 01:57,2026-12-01 17:13,tw_close,memory,memory,en,24/7 Wall St.,1.0,dd371b0a8450
+2026-12-01 14:47,2026-12-01 17:13,tw_close,trump,trump,en,The New York Times,0.0,dd717efd6ab5
 2026-12-01 12:21,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,NOWnews今日新聞,0.0,dda1d4217932
 2026-12-01 08:23,2026-12-01 08:42,asia_open,war_geo,war_geo,zh,Yahoo新聞,-1.0,ddc9feb2adbf
+2026-12-01 00:11,2026-12-01 17:13,tw_close,memory,memory,zh,CMoney投資網誌,0.0,defd2b6a2b7f
+2026-12-01 17:12,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,TVBS新聞,0.0,df161e9c2ddb
 2026-12-01 07:58,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,zh,UDN,0.0,df677ca88100
 2026-12-01 09:02,2026-12-01 10:19,tw_close,tsmc,tsmc|tw_market,zh,Storm.mg,-0.333,df98f299e53d
-2026-12-01 12:38,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,FXStreet,0.0,dfd38b82dccd
+2026-12-01 15:22,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,Newtalk新聞,1.0,dfbb5b7f1a14
+2026-12-01 12:38,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,FXStreet,0.0,dfd38b82dccd
 2026-12-01 07:07,2026-12-01 13:36,us_open,us_market,tsmc|us_market,zh,聚財網,1.0,dfd8f9a5c744
-2026-12-01 05:36,2026-12-01 14:52,tw_close,trump,trump,en,Reason Magazine,0.0,dfeec124fdf5
-2026-12-01 10:15,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,知新聞,1.0,e05aea3026cf
-2026-12-01 06:35,2026-12-01 14:52,tw_close,memory,memory,en,BigGo Finance,0.0,e080ee4ae5be
+2026-12-01 05:36,2026-12-01 17:13,tw_close,trump,trump,en,Reason Magazine,0.0,dfeec124fdf5
+2026-12-01 10:15,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,知新聞,1.0,e05aea3026cf
+2026-12-01 06:35,2026-12-01 17:13,tw_close,memory,memory,en,BigGo Finance,0.0,e080ee4ae5be
 2026-12-01 09:16,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,自由財經,0.0,e099871e68fa
 2026-12-01 10:14,2026-12-01 13:36,us_open,trump,trump,zh,鏡週刊Mirror Media,0.0,e0fc84fd7488
 2026-12-01 10:47,2026-12-01 14:52,tw_close,memory,memory,zh,TVBS,1.0,e114cb398e0c
 2026-12-01 02:39,2026-12-01 08:42,asia_open,us_market,us_market,en,Yahoo Finance,1.0,e1417f8ac94b
 2026-12-01 06:10,2026-12-01 14:52,tw_close,trump,trump,zh,聚財網,0.0,e17a1f147cda
-2026-12-01 09:09,2026-12-01 14:52,tw_close,asia_market,asia_market|tw_market,zh,鏡週刊Mirror Media,1.0,e1997179b8e8
+2026-12-01 09:09,2026-12-01 17:13,tw_close,asia_market,asia_market|tw_market,zh,鏡週刊Mirror Media,1.0,e1997179b8e8
 2026-12-01 03:12,2026-12-01 05:43,tw_close,tsmc,tsmc,zh,CMoney,0.0,e1bb4176a4de
 2026-12-01 11:07,2026-12-01 14:52,tw_close,asia_market,asia_market,en,BigGo Finance,1.0,e1e2415523aa
 2026-12-01 10:05,2026-12-01 10:19,tw_close,us_market,us_market,zh,鉅亨網,1.0,e2238755b8b7
+2026-12-01 16:07,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,蕃新聞,1.0,e2a084889db5
 2026-12-01 01:19,2026-12-01 13:15,us_open,war_geo,trump|war_geo,en,US Muslims,0.0,e2b3fecb5d64
-2026-12-01 05:04,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,USA Today,-1.0,e32cd88f2f68
+2026-12-01 05:04,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,USA Today,-1.0,e32cd88f2f68
 2026-12-01 03:21,2026-12-01 14:52,tw_close,war_geo,trump|war_geo,en,Trita Parsi | Substack,-1.0,e34730e83d61
 2026-12-01 07:21,2026-12-01 08:42,asia_open,us_market,us_market,zh,鉅亨網,0.333,e40f1a702bd4
-2026-12-01 05:18,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,CFO Dive,0.0,e4196703aa8a
+2026-12-01 05:18,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,CFO Dive,0.0,e4196703aa8a
+2026-12-01 10:52,2026-12-01 17:13,tw_close,trump,trump,en,朝日新聞,0.0,e4d759a4198a
 2026-12-01 00:43,2026-12-01 05:43,tw_close,us_market,us_market|war_geo,en,Yahoo Finance,-1.0,e4d8cde50b25
+2026-12-01 15:26,2026-12-01 17:13,tw_close,asia_market,asia_market,en,BigGo Finance,1.0,e5212c59ca93
 2026-12-01 05:30,2026-12-01 10:13,asia_open,ai_nvidia,ai_nvidia,en,NVIDIA Newsroom,0.0,e5959a38bebd
 2026-12-01 04:55,2026-12-01 10:19,tw_close,trump,trump|war_geo,en,WLOS,-1.0,e5bccb4a3283
 2026-12-01 09:09,2026-12-01 14:52,tw_close,asia_market,asia_market|tsmc|tw_market,zh,NOWnews今日新聞,-1.0,e5edae7f17df
 2026-12-01 08:50,2026-12-01 14:52,tw_close,trump,trump,zh,鉅亨網,-1.0,e65876a5ece5
-2026-12-01 09:18,2026-12-01 13:36,us_open,asia_market,asia_market|tsmc|tw_market,zh,LINE TODAY,-1.0,e670754c5519
+2026-12-01 09:21,2026-12-01 17:13,tw_close,asia_market,asia_market|tsmc|tw_market,zh,LINE TODAY,-1.0,e670754c5519
 2026-12-01 04:07,2026-12-01 13:15,us_open,war_geo,war_geo,en,Al Jazeera,-1.0,e6a64f36052b
-2026-12-01 00:00,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,en,The New York Times,0.0,e6aaea56b1fd
+2026-12-01 00:00,2026-12-01 17:13,tw_close,trump,ai_nvidia|trump,en,The New York Times,0.0,e6aaea56b1fd
 2026-12-01 05:30,2026-12-01 05:43,tw_close,trump,ai_nvidia|trump,zh,自由時報,0.0,e6b0b18415b3
 2026-12-01 05:30,2026-12-01 14:52,tw_close,trump,trump,zh,自由財經,-1.0,e785c40fd26b
-2026-12-01 04:48,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,e79d6f65b293
+2026-12-01 04:48,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,e79d6f65b293
 2026-12-01 09:54,2026-12-01 10:19,tw_close,oil_gold,oil_gold,zh,富聯網,0.0,e7ea9b73058a
+2026-12-01 16:19,2026-12-01 17:13,tw_close,tw_market,tsmc|tw_market,zh,永豐金證券,0.0,e8168b688468
 2026-12-01 14:02,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,UDN,0.0,e878d50d78db
 2026-12-01 12:26,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,e956094e305d
 2026-12-01 00:08,2026-12-01 00:50,alerts,ai_nvidia,ai_nvidia,en,ABC7 New York,0.0,e9682745e3e3
-2026-12-01 11:53,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,CME Group,-1.0,e985762b57db
+2026-12-01 11:53,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,CME Group,-1.0,e985762b57db
 2026-12-01 13:22,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,Storm.mg,0.0,e995ab78e4e4
-2026-12-01 09:49,2026-12-01 14:52,tw_close,tw_market,tsmc|tw_market,zh,Yahoo股市,0.0,e996618dcc33
-2026-12-01 06:36,2026-12-01 14:52,tw_close,us_market,us_market,zh,經濟日報,1.0,e9a6c5996104
+2026-12-01 09:49,2026-12-01 17:13,tw_close,tw_market,tsmc|tw_market,zh,Yahoo股市,0.0,e996618dcc33
+2026-12-01 06:36,2026-12-01 17:13,tw_close,us_market,us_market,zh,經濟日報,1.0,e9a6c5996104
+2026-12-01 17:05,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,三立新聞,-1.0,e9ad1e7cc52f
 2026-12-01 11:10,2026-12-01 13:36,us_open,fed_rates,fed_rates,zh,鉅亨網,-1.0,e9c2f679a3aa
-2026-12-01 12:57,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,Yahoo,-1.0,ea0d5506d417
-2026-12-01 11:45,2026-12-01 14:52,tw_close,memory,memory,zh,Moomoo,0.0,ea39f5d01a1e
+2026-12-01 12:57,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,Yahoo,-1.0,ea0d5506d417
+2026-12-01 16:30,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Reuters,1.0,ea1e2b77b2ab
+2026-12-01 11:45,2026-12-01 17:13,tw_close,memory,memory,zh,Moomoo,0.0,ea39f5d01a1e
 2026-12-01 11:47,2026-12-01 14:52,tw_close,trump,trump,en,NBC News,-1.0,eabc07266192
-2026-12-01 06:56,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,EnergyNow.com,0.0,eb8497d4d082
+2026-12-01 15:40,2026-12-01 17:13,tw_close,us_market,us_market,zh,世界新聞網,0.0,eb1e3d51ac5d
+2026-12-01 06:56,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,EnergyNow.com,0.0,eb8497d4d082
 2026-12-01 14:26,2026-12-01 14:52,tw_close,asia_market,asia_market,en,BigGo Finance,1.0,ebbc0f5563f2
 2026-12-01 04:08,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,zh,BigGo 財經,0.0,ebbd2fe74191
 2026-12-01 10:21,2026-12-01 13:15,us_open,oil_gold,oil_gold,zh,BigGo 財經,1.0,ebd5afd33354
@@ -781,74 +952,88 @@
 2026-12-01 10:16,2026-12-01 14:52,tw_close,tsmc,tsmc|tw_market,zh,ETtoday財經雲,0.0,ee01b4c1853d
 2026-12-01 05:30,2026-12-01 08:42,asia_open,tw_market,tw_market,zh,自由時報,1.0,ee168cccf413
 2026-12-01 08:05,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,zh,自由時報,-1.0,ee455d8b4186
+2026-12-01 15:25,2026-12-01 17:13,tw_close,asia_market,asia_market,en,BigGo Finance,0.0,eeb08e1c1585
+2026-12-01 15:20,2026-12-01 17:13,tw_close,asia_market,asia_market,en,The Korea Times,0.0,eef832f45e52
 2026-12-01 08:19,2026-12-01 08:42,asia_open,us_market,us_market,zh,富聯網,1.0,ef267f8223d5
-2026-12-01 06:03,2026-12-01 14:52,tw_close,memory,memory,zh,工商時報,1.0,ef54fe6f763b
+2026-12-01 06:03,2026-12-01 17:13,tw_close,memory,memory,zh,工商時報,1.0,ef54fe6f763b
 2026-12-01 04:48,2026-12-01 05:27,tw_close,oil_gold,oil_gold,en,The Journal News | lohud.com,0.0,ef7fef323b5c
+2026-12-01 08:50,2026-12-01 17:13,tw_close,trump,trump,zh,鉅亨網,-1.0,ef91e9096c82
 2026-12-01 08:10,2026-12-01 10:13,asia_open,tw_market,tw_market,zh,世界新聞網,0.0,efd1ff7fb071
 2026-12-01 14:25,2026-12-01 14:52,tw_close,trump,ai_nvidia|trump,zh,世界新聞網,0.0,f03d69a10a59
-2026-12-01 06:01,2026-12-01 14:52,tw_close,trump,trump|war_geo,en,Cleveland.com,-1.0,f052a0872a75
-2026-12-01 09:27,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,太報 TaiSounds,0.0,f088c6eb4a45
+2026-12-01 06:01,2026-12-01 17:13,tw_close,trump,trump|war_geo,en,Cleveland.com,-1.0,f052a0872a75
+2026-12-01 09:27,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,太報 TaiSounds,0.0,f088c6eb4a45
 2026-12-01 00:59,2026-12-01 10:13,asia_open,memory,memory,zh,LINE TODAY,0.0,f090084bed4d
 2026-12-01 03:00,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,工商時報,-1.0,f0b5f63bd13c
 2026-12-01 08:59,2026-12-01 10:13,asia_open,war_geo,war_geo,zh,UDN,0.0,f0eb8f5e18d9
 2026-12-01 06:37,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,TNL The News Lens 關鍵評論網,-1.0,f103a0655cc7
+2026-12-01 09:55,2026-12-01 17:13,tw_close,memory,memory,zh,BigGo 財經,1.0,f1154bb48c74
 2026-12-01 01:34,2026-12-01 13:36,us_open,fed_rates,fed_rates,en,Charlotte Observer,0.0,f118e36daec6
 2026-12-01 03:15,2026-12-01 13:15,us_open,us_market,us_market,en,The Herald Journal,0.0,f11ef5194225
 2026-12-01 01:30,2026-12-01 13:36,us_open,trump,ai_nvidia|trump,zh,UDN,0.0,f11f27987051
-2026-12-01 12:50,2026-12-01 14:52,tw_close,trump,trump|tsmc,zh,理財周刊,0.0,f1322c644d23
+2026-12-01 12:50,2026-12-01 17:13,tw_close,trump,trump|tsmc,zh,理財周刊,0.0,f1322c644d23
 2026-12-01 01:32,2026-12-01 08:42,asia_open,oil_gold,oil_gold,zh,FXStreet,-1.0,f1c5a23c255f
 2026-12-01 12:35,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,民視新聞網,-1.0,f1e478eb3b48
 2026-12-01 05:37,2026-12-01 10:13,asia_open,trump,trump|tw_market,zh,中國時報- 翻爆,1.0,f2aff2f1ff41
 2026-12-01 14:23,2026-12-01 14:52,tw_close,memory,memory,zh,Investing.com 香港 - 股市報價& 財經新聞,1.0,f2cb924794b0
-2026-12-01 10:32,2026-12-01 14:52,tw_close,war_geo,fed_rates|war_geo,zh,TradingView,-1.0,f3281be2793e
+2026-12-01 10:32,2026-12-01 17:13,tw_close,war_geo,fed_rates|war_geo,zh,TradingView,-1.0,f3281be2793e
+2026-12-01 15:25,2026-12-01 17:13,tw_close,asia_market,asia_market,en,BigGo Finance,1.0,f35d3dad14c0
 2026-12-01 00:50,2026-12-01 08:42,asia_open,war_geo,war_geo,zh,台灣中評網,0.0,f36a91c53af1
 2026-12-01 05:02,2026-12-01 10:19,tw_close,us_market,us_market,en,LancasterOnline,1.0,f3a2cbb64de0
-2026-12-01 09:18,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,Now 新聞,-1.0,f3e09b814f54
-2026-12-01 11:12,2026-12-01 14:52,tw_close,asia_market,asia_market|us_market,en,marketscreener.com,1.0,f46163f09459
+2026-12-01 09:18,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,Now 新聞,-1.0,f3e09b814f54
+2026-12-01 11:12,2026-12-01 17:13,tw_close,asia_market,asia_market|us_market,en,marketscreener.com,1.0,f46163f09459
+2026-12-01 14:19,2026-12-01 17:13,tw_close,trump,trump,zh,世界新聞網,0.0,f4a1dc185e4e
 2026-12-01 02:59,2026-12-01 10:13,asia_open,oil_gold,oil_gold,en,Kitco,1.0,f56dd8f77e59
-2026-12-01 04:36,2026-12-01 14:52,tw_close,oil_gold,oil_gold,en,EnergyNow.com,1.0,f645b38c65cf
-2026-12-01 07:15,2026-12-01 14:52,tw_close,us_market,us_market,zh,聚財網,1.0,f6570749a498
+2026-12-01 14:09,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,WSJ,0.0,f63a11ca3623
+2026-12-01 04:36,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,EnergyNow.com,1.0,f645b38c65cf
+2026-12-01 16:27,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,自由時報,0.0,f654b835f985
+2026-12-01 07:15,2026-12-01 17:13,tw_close,us_market,us_market,zh,聚財網,1.0,f6570749a498
+2026-12-01 15:22,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,Yahoo新聞,0.0,f657a03482f7
 2026-12-01 00:56,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,中國評論新聞,0.0,f6e772360ecf
 2026-12-01 07:41,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,f7352b196762
 2026-12-01 04:10,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia,zh,經濟日報,0.0,f7381fe525d0
-2026-12-01 10:27,2026-12-01 14:52,tw_close,asia_market,asia_market,en,BeInCrypto,-1.0,f73dd5aad37f
+2026-12-01 10:27,2026-12-01 17:13,tw_close,asia_market,asia_market,en,BeInCrypto,-1.0,f73dd5aad37f
 2026-12-01 08:11,2026-12-01 14:52,tw_close,memory,memory,zh,富聯網,0.0,f74575575239
+2026-12-01 16:00,2026-12-01 17:13,tw_close,tsmc,tsmc,en,New Electronics,0.0,f7602f8f7dd1
 2026-12-01 14:30,2026-12-01 14:52,tw_close,trump,trump,zh,世界新聞網,0.0,f78d53edd050
 2026-12-01 00:17,2026-12-01 13:36,us_open,memory,memory,zh,Moomoo,0.0,f7a9bf2d3fdd
 2026-12-01 03:00,2026-12-01 10:19,tw_close,ai_nvidia,ai_nvidia,zh,工商時報,0.0,f7aec654ab64
 2026-12-01 03:15,2026-12-01 10:19,tw_close,asia_market,asia_market|us_market,en,LancasterOnline,0.0,f7d860792b2d
-2026-12-01 09:29,2026-12-01 14:52,tw_close,asia_market,asia_market,en,Businesskorea,0.0,f7da2d8d9af8
-2026-12-01 11:04,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,自由軍武頻道,0.0,f7f975889351
-2026-12-01 07:16,2026-12-01 14:52,tw_close,us_market,tsmc|us_market,zh,經濟日報,0.333,f81b7e0f6ce6
-2026-12-01 07:30,2026-12-01 13:36,us_open,memory,memory|tw_market,zh,CMoney,1.0,f853b03e32c4
-2026-12-01 06:15,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,MoneyDJ,-1.0,f898d6700e99
+2026-12-01 09:29,2026-12-01 17:13,tw_close,asia_market,asia_market,en,Businesskorea,0.0,f7da2d8d9af8
+2026-12-01 11:04,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,自由軍武頻道,0.0,f7f975889351
+2026-12-01 07:16,2026-12-01 17:13,tw_close,us_market,tsmc|us_market,zh,經濟日報,0.333,f81b7e0f6ce6
+2026-12-01 07:30,2026-12-01 17:13,tw_close,tw_market,memory|tw_market,zh,CMoney,1.0,f853b03e32c4
+2026-12-01 06:15,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,MoneyDJ,-1.0,f898d6700e99
 2026-12-01 02:44,2026-12-01 05:43,tw_close,oil_gold,oil_gold,zh,Investing.com 香港 - 股市報價& 財經新聞,0.0,f8ab47c84f37
 2026-12-01 12:30,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,Facebook,-1.0,f9045b2440cc
-2026-12-01 13:51,2026-12-01 14:52,tw_close,trump,trump,zh,Newtalk新聞,0.0,f987afb51da4
-2026-12-01 08:52,2026-12-01 14:52,tw_close,fed_rates,fed_rates,en,www.waynecojournalbanner.com,0.0,f9e9ed4cfcce
-2026-12-01 07:30,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,香港01,-1.0,f9f8f8db7a05
-2026-12-01 05:17,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,Reuters,0.0,fa23f2f48886
+2026-12-01 13:51,2026-12-01 17:13,tw_close,trump,trump,zh,Newtalk新聞,0.0,f987afb51da4
+2026-12-01 15:30,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,www.tmgm.com,-1.0,f9e8da9d6624
+2026-12-01 09:57,2026-12-01 17:13,tw_close,fed_rates,fed_rates,en,Wayne County Journal Banner,0.0,f9e9ed4cfcce
+2026-12-01 07:30,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,香港01,-1.0,f9f8f8db7a05
+2026-12-01 10:47,2026-12-01 17:13,tw_close,memory,memory,zh,TVBS新聞,1.0,fa1889df7962
+2026-12-01 05:17,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,Reuters,0.0,fa23f2f48886
 2026-12-01 13:30,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,鉅亨網,0.0,fa988ddeb73a
 2026-12-01 07:26,2026-12-01 13:36,us_open,ai_nvidia,ai_nvidia,zh,中央社 CNA,0.0,fac56b464886
 2026-12-01 04:36,2026-12-01 13:36,us_open,oil_gold,oil_gold,en,EnergyNow.com,0.0,fadec0ecadcc
+2026-12-01 15:50,2026-12-01 17:13,tw_close,oil_gold,oil_gold,en,Fana News -,0.0,fb1e4befb088
+2026-12-01 15:07,2026-12-01 17:13,tw_close,tw_market,tw_market,zh,Yahoo股市,1.0,fb3068805f4e
 2026-12-01 12:53,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia|war_geo,en,Variety,-1.0,fb42c74e8d62
-2026-12-01 04:18,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,en,CBS News,0.0,fb795cc17fe9
+2026-12-01 04:18,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,en,CBS News,0.0,fb795cc17fe9
 2026-12-01 00:05,2026-12-01 14:52,tw_close,us_market,ai_nvidia|us_market,en,Yahoo Finance,0.0,fbdac873f20f
-2026-12-01 09:24,2026-12-01 13:36,us_open,trump,trump,zh,好房網News,-1.0,fc275652bfff
+2026-12-01 09:24,2026-12-01 17:13,tw_close,trump,trump,zh,好房網News,-1.0,fc275652bfff
 2026-12-01 13:10,2026-12-01 13:36,us_open,tsmc,tsmc,zh,UDN,0.0,fc79dea2b77a
 2026-12-01 09:50,2026-12-01 13:36,us_open,trump,trump,zh,鉅亨號,1.0,fcdba314116b
-2026-12-01 11:08,2026-12-01 14:52,tw_close,memory,memory,zh,鉅亨號,0.0,fd43d551f0a2
-2026-12-01 14:36,2026-12-01 14:52,tw_close,tsmc,tsmc,zh,永豐金證券,0.0,fdf532678cf5
+2026-12-01 11:08,2026-12-01 17:13,tw_close,memory,memory,zh,鉅亨號,0.0,fd43d551f0a2
+2026-12-01 14:36,2026-12-01 17:13,tw_close,tsmc,tsmc,zh,永豐金證券,0.0,fdf532678cf5
 2026-12-01 09:33,2026-12-01 13:36,us_open,oil_gold,oil_gold,zh,富聯網,-1.0,fe4856597bdf
 2026-12-01 06:47,2026-12-01 08:42,asia_open,tsmc,ai_nvidia|tsmc,zh,CMoney,0.0,fe5c771559fd
-2026-12-01 06:00,2026-12-01 14:52,tw_close,war_geo,war_geo,zh,工商時報,0.0,fe66c355965c
+2026-12-01 06:00,2026-12-01 17:13,tw_close,war_geo,war_geo,zh,工商時報,0.0,fe66c355965c
 2026-12-01 00:04,2026-12-01 00:50,alerts,fed_rates,fed_rates,en,The Telegraph,0.0,fe7cf99a5859
 2026-12-01 01:19,2026-12-01 05:43,tw_close,fed_rates,fed_rates,zh,www.tmgm.com,0.0,fecaca380d99
 2026-12-01 04:45,2026-12-01 08:42,asia_open,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,ff307f9b6c4c
-2026-12-01 10:32,2026-12-01 14:52,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,ff400469370f
+2026-12-01 10:32,2026-12-01 17:13,tw_close,ai_nvidia,ai_nvidia,zh,Yahoo股市,0.0,ff400469370f
 2026-12-01 04:55,2026-12-01 05:43,tw_close,ai_nvidia,ai_nvidia|tsmc,zh,BigGo 財經,0.0,ff89cd4c6174
-2026-12-01 10:39,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,PChome Online 新聞,-1.0,ff8d366cd5e2
+2026-12-01 10:39,2026-12-01 17:13,tw_close,fed_rates,fed_rates,zh,PChome Online 新聞,-1.0,ff8d366cd5e2
 2026-12-01 10:09,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,民視財經網,-0.333,ffac38b035a1
-2026-12-01 00:55,2026-12-01 14:52,tw_close,war_geo,oil_gold|war_geo,zh,BigGo 財經,-1.0,ffb4e2ac5e94
+2026-12-01 00:55,2026-12-01 17:13,tw_close,war_geo,oil_gold|war_geo,zh,BigGo 財經,-1.0,ffb4e2ac5e94
 2026-12-01 14:40,2026-12-01 14:52,tw_close,fed_rates,fed_rates,zh,加密城市CryptoCity,-1.0,fff5fdd737bc
-2026-12-01 11:38,2026-12-01 14:52,tw_close,oil_gold,oil_gold,zh,Rti 中央廣播電臺,-1.0,fff72075343d
+2026-12-01 11:38,2026-12-01 17:13,tw_close,oil_gold,oil_gold,zh,Rti 中央廣播電臺,-1.0,fff72075343d
