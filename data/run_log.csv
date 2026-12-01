@@ -145,3 +145,4 @@ vault.NoKey: DATA_KEY is not set - private files are not written
     raise NoKey(""DATA_KEY is not set - private files are not written"")
 vault.NoKey: DATA_KEY is not set - private files are not written
 "
+2026-12-01 10:14:30,asia_open,72,"catch-up: nothing missed ; prices +8 new rows, snapshots +29 ; futures +0, gap days +0, TAIEX fixes 0, foreign-futures +0, put/call +0 ; news +594 new headlines ; ptt +54 new posts ; fear.py done ; forecast.py done ; calendar_events.py done ; bottom.py done ; like.py done ; alerts.py done ; daily signals 213 rows",
