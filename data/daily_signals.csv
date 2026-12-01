@@ -201,14 +201,19 @@
 2026-11-30,news,us_market,美股收盤原因,Why US market moved,1,157,59,9,0.307,0.307
 2026-11-30,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,206,24,99,-0.362,-0.723
 2026-11-30,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,44,8,10,0.0,0.0
-2026-12-01,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,260,26,23,0.012,0.023
-2026-12-01,news,asia_market,日韓股市,Japan / Korea market,1,94,43,11,0.34,0.34
-2026-12-01,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,129,8,60,-0.413,-0.827
-2026-12-01,news,memory,記憶體,Memory chips,2,122,48,8,0.328,0.656
-2026-12-01,news,oil_gold,油價 / 金價,Oil / Gold,1,166,28,54,-0.145,-0.145
-2026-12-01,news,trump,川普發言,Trump statements,3,187,23,65,-0.225,-0.674
-2026-12-01,news,tsmc,台積電,TSMC,2,101,23,10,0.105,0.21
-2026-12-01,news,tw_market,台股盤勢,Taiwan market,1,107,51,14,0.337,0.337
-2026-12-01,news,us_market,美股收盤原因,Why US market moved,1,113,60,11,0.401,0.401
-2026-12-01,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,162,12,76,-0.379,-0.757
-2026-12-01,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,42,12,4,0.0,0.0
+2026-12-01,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,332,46,29,0.049,0.098
+2026-12-01,news,asia_market,日韓股市,Japan / Korea market,1,116,53,12,0.353,0.353
+2026-12-01,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,174,13,80,-0.393,-0.785
+2026-12-01,news,memory,記憶體,Memory chips,2,153,57,12,0.303,0.606
+2026-12-01,news,oil_gold,油價 / 金價,Oil / Gold,1,198,35,65,-0.142,-0.142
+2026-12-01,news,trump,川普發言,Trump statements,3,250,36,83,-0.188,-0.564
+2026-12-01,news,tsmc,台積電,TSMC,2,123,25,12,0.086,0.172
+2026-12-01,news,tw_market,台股盤勢,Taiwan market,1,125,57,16,0.315,0.315
+2026-12-01,news,us_market,美股收盤原因,Why US market moved,1,159,78,21,0.34,0.34
+2026-12-01,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,197,15,96,-0.391,-0.782
+2026-12-01,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,62,17,8,0.032,0.032
+2026-12-02,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,2,1,0,0.5,1.0
+2026-12-02,news,memory,記憶體,Memory chips,2,1,0,0,0.0,0.0
+2026-12-02,news,trump,川普發言,Trump statements,3,2,1,0,0.5,1.5
+2026-12-02,news,tsmc,台積電,TSMC,2,1,0,0,0.0,0.0
+2026-12-02,news,tw_market,台股盤勢,Taiwan market,1,1,0,0,0.0,0.0
