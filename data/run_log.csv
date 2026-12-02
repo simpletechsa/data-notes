@@ -159,3 +159,13 @@ vault.NoKey: DATA_KEY is not set - private files are not written
 2026-12-02 02:28:50,alerts,52,catch-up: nothing missed ; news +582 new headlines ; fear.py done ; alerts.py done ; daily signals 223 rows,
 2026-12-02 06:23:02,alerts,46,catch-up: nothing missed ; news +577 new headlines ; fear.py done ; alerts.py done ; daily signals 223 rows,
 2026-12-02 07:46:37,alerts,49,catch-up: nothing missed ; news +582 new headlines ; fear.py done ; alerts.py done ; daily signals 223 rows,
+2026-12-02 08:42:37,asia_open,97,"catch-up: nothing missed ; prices +7 new rows, snapshots +29 ; futures +1, gap days +0, TAIEX fixes 0, foreign-futures +0, put/call +0 ; news +581 new headlines ; ptt +47 new posts ; fear.py done ; forecast.py done ; calendar_events.py done ; bottom.py done ; like.py done ; alerts.py FAILED ; daily signals 224 rows","alerts.py failed: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 41, in write
+    blob = enc(text.encode(""utf-8""))  # encrypt FIRST: with no key this raises before the old file is touched
+  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 31, in enc
+    return MAGIC + n + AESGCM(key()).encrypt(n, data, None)
+                              ~~~^^
+  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 25, in key
+    raise NoKey(""DATA_KEY is not set - private files are not written"")
+vault.NoKey: DATA_KEY is not set - private files are not written
+"
