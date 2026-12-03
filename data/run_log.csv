@@ -193,3 +193,4 @@ vault.NoKey: DATA_KEY is not set - private files are not written
 "
 2026-12-03 11:35:00,alerts,70,catch-up: nothing missed ; news +581 new headlines ; fear.py done ; alerts.py done ; daily signals 235 rows,
 2026-12-03 12:55:14,alerts,65,catch-up: nothing missed ; news +588 new headlines ; fear.py done ; alerts.py done ; daily signals 235 rows,
+2026-12-03 14:53:11,tw_close,191,"catch-up: nothing missed ; prices +12 new rows, snapshots +29 ; futures +1, gap days +1, TAIEX fixes 0, foreign-futures +1, put/call +1 ; money-flow +0, per-stock +0, margin +0, all-stock flow +0 ; revenue +0 ; news +585 new headlines ; ptt +56 new posts ; fear.py done ; market prices +1954 rows (1986 stocks) ; revenue(all) +0 ; analysis + report done ; forecast.py done ; alerts.py done ; bottom.py done ; calendar_events.py done ; fear.py done ; follow.py done ; like.py done ; daily signals 235 rows",
