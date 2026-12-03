@@ -192,3 +192,4 @@ vault.NoKey: DATA_KEY is not set - private files are not written
 vault.NoKey: DATA_KEY is not set - private files are not written
 "
 2026-12-03 11:35:00,alerts,70,catch-up: nothing missed ; news +581 new headlines ; fear.py done ; alerts.py done ; daily signals 235 rows,
+2026-12-03 12:55:14,alerts,65,catch-up: nothing missed ; news +588 new headlines ; fear.py done ; alerts.py done ; daily signals 235 rows,
