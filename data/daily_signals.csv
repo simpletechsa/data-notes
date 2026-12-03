@@ -206,31 +206,31 @@
 2026-12-01,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,190,15,86,-0.377,-0.754
 2026-12-01,news,memory,記憶體,Memory chips,2,181,65,19,0.262,0.523
 2026-12-01,news,oil_gold,油價 / 金價,Oil / Gold,1,200,34,66,-0.148,-0.148
-2026-12-01,news,trump,川普發言,Trump statements,3,292,39,95,-0.192,-0.575
+2026-12-01,news,trump,川普發言,Trump statements,3,291,39,95,-0.192,-0.577
 2026-12-01,news,tsmc,台積電,TSMC,2,126,25,13,0.076,0.152
 2026-12-01,news,tw_market,台股盤勢,Taiwan market,1,132,59,17,0.295,0.295
 2026-12-01,news,us_market,美股收盤原因,Why US market moved,1,173,85,21,0.353,0.353
-2026-12-01,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,225,18,104,-0.359,-0.718
+2026-12-01,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,224,18,103,-0.356,-0.713
 2026-12-01,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,62,17,8,0.032,0.032
-2026-12-02,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,382,55,32,0.063,0.127
+2026-12-02,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,383,55,33,0.06,0.121
 2026-12-02,news,asia_market,日韓股市,Japan / Korea market,1,136,64,9,0.4,0.4
 2026-12-02,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,174,14,65,-0.293,-0.586
-2026-12-02,news,memory,記憶體,Memory chips,2,177,39,17,0.126,0.252
+2026-12-02,news,memory,記憶體,Memory chips,2,178,39,17,0.125,0.251
 2026-12-02,news,oil_gold,油價 / 金價,Oil / Gold,1,197,39,39,-0.004,-0.004
-2026-12-02,news,trump,川普發言,Trump statements,3,291,34,70,-0.119,-0.357
+2026-12-02,news,trump,川普發言,Trump statements,3,292,34,73,-0.129,-0.387
 2026-12-02,news,tsmc,台積電,TSMC,2,121,26,16,0.083,0.165
 2026-12-02,news,tw_market,台股盤勢,Taiwan market,1,113,32,21,0.075,0.075
 2026-12-02,news,us_market,美股收盤原因,Why US market moved,1,145,59,28,0.213,0.213
-2026-12-02,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,202,16,108,-0.462,-0.924
+2026-12-02,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,206,16,110,-0.463,-0.926
 2026-12-02,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,60,12,8,-0.133,-0.133
-2026-12-03,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,259,25,34,-0.041,-0.081
-2026-12-03,news,asia_market,日韓股市,Japan / Korea market,1,63,27,8,0.312,0.312
-2026-12-03,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,91,8,31,-0.245,-0.491
-2026-12-03,news,memory,記憶體,Memory chips,2,68,21,6,0.201,0.402
-2026-12-03,news,oil_gold,油價 / 金價,Oil / Gold,1,117,26,20,0.04,0.04
-2026-12-03,news,trump,川普發言,Trump statements,3,131,9,33,-0.178,-0.534
-2026-12-03,news,tsmc,台積電,TSMC,2,84,15,10,0.073,0.147
-2026-12-03,news,tw_market,台股盤勢,Taiwan market,1,62,33,10,0.379,0.379
-2026-12-03,news,us_market,美股收盤原因,Why US market moved,1,101,22,43,-0.17,-0.17
-2026-12-03,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,104,5,68,-0.606,-1.212
-2026-12-03,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,24,4,1,0.0,0.0
+2026-12-03,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,291,28,35,-0.029,-0.058
+2026-12-03,news,asia_market,日韓股市,Japan / Korea market,1,78,32,8,0.316,0.316
+2026-12-03,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,107,9,40,-0.283,-0.567
+2026-12-03,news,memory,記憶體,Memory chips,2,103,32,8,0.214,0.427
+2026-12-03,news,oil_gold,油價 / 金價,Oil / Gold,1,133,30,23,0.048,0.048
+2026-12-03,news,trump,川普發言,Trump statements,3,152,16,33,-0.107,-0.322
+2026-12-03,news,tsmc,台積電,TSMC,2,95,18,10,0.096,0.193
+2026-12-03,news,tw_market,台股盤勢,Taiwan market,1,78,47,10,0.481,0.481
+2026-12-03,news,us_market,美股收盤原因,Why US market moved,1,106,25,44,-0.137,-0.137
+2026-12-03,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,122,5,81,-0.623,-1.246
+2026-12-03,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,35,8,4,-0.057,-0.057
