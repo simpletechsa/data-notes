@@ -204,33 +204,33 @@
 2026-12-01,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,349,54,27,0.075,0.151
 2026-12-01,news,asia_market,日韓股市,Japan / Korea market,1,135,60,12,0.356,0.356
 2026-12-01,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,190,15,86,-0.377,-0.754
-2026-12-01,news,memory,記憶體,Memory chips,2,182,65,19,0.26,0.52
-2026-12-01,news,oil_gold,油價 / 金價,Oil / Gold,1,202,34,66,-0.147,-0.147
+2026-12-01,news,memory,記憶體,Memory chips,2,181,65,19,0.262,0.523
+2026-12-01,news,oil_gold,油價 / 金價,Oil / Gold,1,200,34,66,-0.148,-0.148
 2026-12-01,news,trump,川普發言,Trump statements,3,292,39,95,-0.192,-0.575
 2026-12-01,news,tsmc,台積電,TSMC,2,126,25,13,0.076,0.152
-2026-12-01,news,tw_market,台股盤勢,Taiwan market,1,134,60,17,0.298,0.298
+2026-12-01,news,tw_market,台股盤勢,Taiwan market,1,133,60,17,0.3,0.3
 2026-12-01,news,us_market,美股收盤原因,Why US market moved,1,173,85,21,0.353,0.353
-2026-12-01,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,226,18,104,-0.358,-0.715
+2026-12-01,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,225,18,104,-0.359,-0.718
 2026-12-01,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,62,17,8,0.032,0.032
-2026-12-02,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,382,53,33,0.055,0.111
-2026-12-02,news,asia_market,日韓股市,Japan / Korea market,1,132,62,9,0.402,0.402
+2026-12-02,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,382,54,33,0.058,0.116
+2026-12-02,news,asia_market,日韓股市,Japan / Korea market,1,134,63,9,0.403,0.403
 2026-12-02,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,173,14,65,-0.295,-0.59
-2026-12-02,news,memory,記憶體,Memory chips,2,171,39,17,0.131,0.261
-2026-12-02,news,oil_gold,油價 / 金價,Oil / Gold,1,196,40,38,0.006,0.006
-2026-12-02,news,trump,川普發言,Trump statements,3,282,31,69,-0.13,-0.39
-2026-12-02,news,tsmc,台積電,TSMC,2,120,26,16,0.083,0.167
-2026-12-02,news,tw_market,台股盤勢,Taiwan market,1,109,32,19,0.096,0.096
-2026-12-02,news,us_market,美股收盤原因,Why US market moved,1,141,58,27,0.223,0.223
-2026-12-02,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,196,16,105,-0.461,-0.922
+2026-12-02,news,memory,記憶體,Memory chips,2,175,39,17,0.128,0.255
+2026-12-02,news,oil_gold,油價 / 金價,Oil / Gold,1,197,40,38,0.006,0.006
+2026-12-02,news,trump,川普發言,Trump statements,3,288,34,69,-0.119,-0.358
+2026-12-02,news,tsmc,台積電,TSMC,2,121,26,16,0.083,0.165
+2026-12-02,news,tw_market,台股盤勢,Taiwan market,1,110,32,19,0.095,0.095
+2026-12-02,news,us_market,美股收盤原因,Why US market moved,1,142,58,27,0.222,0.222
+2026-12-02,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,198,16,107,-0.466,-0.933
 2026-12-02,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,60,12,8,-0.133,-0.133
-2026-12-03,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,132,7,23,-0.122,-0.245
-2026-12-03,news,asia_market,日韓股市,Japan / Korea market,1,19,7,4,0.193,0.193
-2026-12-03,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,57,3,19,-0.269,-0.538
-2026-12-03,news,memory,記憶體,Memory chips,2,33,13,2,0.313,0.626
-2026-12-03,news,oil_gold,油價 / 金價,Oil / Gold,1,60,13,9,0.067,0.067
-2026-12-03,news,trump,川普發言,Trump statements,3,68,5,17,-0.167,-0.5
-2026-12-03,news,tsmc,台積電,TSMC,2,43,2,4,-0.035,-0.07
-2026-12-03,news,tw_market,台股盤勢,Taiwan market,1,9,2,2,-0.019,-0.019
-2026-12-03,news,us_market,美股收盤原因,Why US market moved,1,66,14,29,-0.169,-0.169
-2026-12-03,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,44,3,31,-0.621,-1.242
+2026-12-03,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,194,16,27,-0.061,-0.122
+2026-12-03,news,asia_market,日韓股市,Japan / Korea market,1,41,14,7,0.187,0.187
+2026-12-03,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,74,4,26,-0.288,-0.577
+2026-12-03,news,memory,記憶體,Memory chips,2,48,17,5,0.236,0.472
+2026-12-03,news,oil_gold,油價 / 金價,Oil / Gold,1,86,19,13,0.062,0.062
+2026-12-03,news,trump,川普發言,Trump statements,3,96,6,25,-0.191,-0.573
+2026-12-03,news,tsmc,台積電,TSMC,2,68,5,8,-0.027,-0.054
+2026-12-03,news,tw_market,台股盤勢,Taiwan market,1,34,13,7,0.191,0.191
+2026-12-03,news,us_market,美股收盤原因,Why US market moved,1,87,19,37,-0.155,-0.155
+2026-12-03,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,70,3,47,-0.619,-1.238
 2026-12-03,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,8,2,0,0.0,0.0
