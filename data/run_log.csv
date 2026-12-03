@@ -200,3 +200,4 @@ vault.NoKey: DATA_KEY is not set - private files are not written
 2026-12-04 00:58:26,us_open,91,"catch-up: nothing missed ; prices +9 new rows, snapshots +29 ; money-flow +0, per-stock +0, margin +3, all-stock flow +0 ; news +574 new headlines ; ptt +38 new posts ; fear.py done ; daily signals 245 rows",
 2026-12-04 01:07:45,us_open,116,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; money-flow +0, per-stock +0, margin +0, all-stock flow +0 ; news +590 new headlines ; ptt +38 new posts ; fear.py done ; daily signals 245 rows",
 2026-12-04 05:00:57,us_close,63,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; news +580 new headlines ; ptt +39 new posts ; fear.py done ; daily signals 246 rows",
+2026-12-04 05:12:04,us_close,65,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; news +584 new headlines ; ptt +39 new posts ; fear.py done ; daily signals 246 rows",
