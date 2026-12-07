@@ -19,7 +19,7 @@ on:
   workflow_dispatch:           # adds a "Run workflow" button 手動執行按鈕
     inputs:
       mode:
-        description: "asia_open / tw_close / us_open / us_close / alerts / all"
+        description: "asia_open / tw_close / us_open / us_close / alerts / live / all"
         default: "all"
 
 permissions:

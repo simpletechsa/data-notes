@@ -725,6 +725,8 @@ PLAN = {
     "us_open": ["prices", "twse", "news", "ptt", "fear"],
     # 05:40 Taipei - US closed: final prices + why it moved
     "us_close": ["prices", "news", "ptt", "fear"],
+    # quick price refresh during Taiwan trading hours (started by a Claude scheduled task): all-stock prices, Yageo tracker, like-list
+    "live": ["market", "follow", "like"],
     "health": ["health"],
     "all": ["prices", "twse", "revenue", "news", "ptt", "market", "revenue_all", "analyze"],
 }
