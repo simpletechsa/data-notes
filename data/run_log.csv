@@ -321,3 +321,4 @@ vault.NoKey: DATA_KEY is not set - private files are not written
 2026-12-10 09:29:32,live,41,catch-up: nothing missed ; market prices +1488 rows (1986 stocks) ; follow.py done ; like.py done ; daily signals 312 rows,
 2026-12-10 10:29:55,live,60,catch-up: nothing missed ; market prices +347 rows (1986 stocks) ; follow.py done ; like.py done ; daily signals 312 rows,
 2026-12-10 11:29:50,live,46,catch-up: nothing missed ; market prices +62 rows (1986 stocks) ; follow.py done ; like.py done ; daily signals 312 rows,
+2026-12-10 12:29:39,live,39,catch-up: nothing missed ; market prices +29 rows (1986 stocks) ; follow.py done ; like.py done ; daily signals 312 rows,
