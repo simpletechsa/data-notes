@@ -374,3 +374,12 @@ TypeError: float() argument must be a string or a real number, not 'Series'
 "
 2026-12-11 18:56:01,us_close,58,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; news +576 new headlines ; ptt +49 new posts ; fear.py done ; daily signals 323 rows",
 2026-12-11 19:10:18,us_close,64,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; news +580 new headlines ; ptt +52 new posts ; fear.py done ; daily signals 323 rows",
+2026-12-11 23:17:12,asia_open,84,"catch-up: nothing missed ; prices +9 new rows, snapshots +29 ; futures +0, gap days +0, TAIEX fixes 0, foreign-futures +0, put/call +0 ; news +583 new headlines ; ptt +44 new posts ; fear.py done ; forecast.py done ; calendar_events.py done ; bottom.py done ; like.py FAILED ; alerts.py done ; daily signals 323 rows","like.py failed: Traceback (most recent call last):
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 94, in <module>
+    main()
+    ~~~~^^
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 44, in main
+    ""rev_yoy"": float(rv.yoy_pct[c]) / 100, ""rev_mom"": float(rv.mom_pct[c]) / 100, ""rev_bn"": float(rv.revenue[c]) / 1e6,
+               ~~~~~^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'Series'
+"
