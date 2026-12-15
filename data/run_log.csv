@@ -516,3 +516,12 @@ TypeError: float() argument must be a string or a real number, not 'Series'
 2026-12-15 19:54:47,us_open,78,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; money-flow +0, per-stock +0, margin +0, all-stock flow +0 ; news +593 new headlines ; ptt +56 new posts ; fear.py done ; daily signals 366 rows",
 2026-12-15 23:26:42,us_close,70,"catch-up: nothing missed ; prices +9 new rows, snapshots +29 ; news +588 new headlines ; ptt +51 new posts ; fear.py done ; daily signals 366 rows",
 2026-12-15 23:43:33,us_close,63,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; news +589 new headlines ; ptt +51 new posts ; fear.py done ; daily signals 366 rows",
+2026-12-16 03:38:08,asia_open,86,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; futures +1, gap days +1, TAIEX fixes 0, foreign-futures +1, put/call +1 ; news +602 new headlines ; ptt +56 new posts ; fear.py done ; forecast.py done ; calendar_events.py done ; bottom.py done ; like.py FAILED ; alerts.py done ; daily signals 377 rows","like.py failed: Traceback (most recent call last):
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 94, in <module>
+    main()
+    ~~~~^^
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 44, in main
+    ""rev_yoy"": float(rv.yoy_pct[c]) / 100, ""rev_mom"": float(rv.mom_pct[c]) / 100, ""rev_bn"": float(rv.revenue[c]) / 1e6,
+               ~~~~~^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'Series'
+"
