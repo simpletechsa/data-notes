@@ -742,3 +742,4 @@ TypeError: float() argument must be a string or a real number, not 'Series'
 TypeError: float() argument must be a string or a real number, not 'Series'
 "
 2026-12-17 18:51:56,alerts,71,catch-up: nothing missed ; news +613 new headlines ; fear.py done ; alerts.py done ; daily signals 388 rows,
+2026-12-17 19:39:16,alerts,74,catch-up: nothing missed ; news +606 new headlines ; fear.py done ; alerts.py done ; daily signals 388 rows,
