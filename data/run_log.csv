@@ -801,3 +801,12 @@ TypeError: float() argument must be a string or a real number, not 'Series'
 vault.NoKey: DATA_KEY is not set - private files are not written
 "
 2026-12-18 09:00:33,us_close,61,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; news +557 new headlines ; ptt +44 new posts ; fear.py done ; daily signals 399 rows",
+2026-12-18 09:30:34,live,81,catch-up: nothing missed ; market prices +1550 rows (1987 stocks) ; follow.py done ; like.py FAILED ; daily signals 399 rows,"like.py failed: Traceback (most recent call last):
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 94, in <module>
+    main()
+    ~~~~^^
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 44, in main
+    ""rev_yoy"": float(rv.yoy_pct[c]) / 100, ""rev_mom"": float(rv.mom_pct[c]) / 100, ""rev_bn"": float(rv.revenue[c]) / 1e6,
+               ~~~~~^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'Series'
+"
