@@ -865,3 +865,12 @@ TypeError: float() argument must be a string or a real number, not 'Series'
 TypeError: float() argument must be a string or a real number, not 'Series'
 "
 2026-12-18 15:40:00,alerts,72,catch-up: nothing missed ; news +608 new headlines ; fear.py done ; alerts.py done ; daily signals 399 rows,
+2026-12-18 17:17:57,tw_close,286,"catch-up: nothing missed ; prices +1 new rows, snapshots +29 ; futures +0, gap days +0, TAIEX fixes 0, foreign-futures +0, put/call +0 ; money-flow +6, per-stock +6, margin +0, all-stock flow +1855 ; revenue +0 ; news +610 new headlines ; ptt +45 new posts ; fear.py done ; market prices +14 rows (1988 stocks) ; revenue(all) +0 ; analysis + report done ; forecast.py done ; alerts.py done ; bottom.py done ; calendar_events.py done ; fear.py done ; follow.py done ; like.py FAILED ; daily signals 399 rows","foreign futures/PC: HTTP Error 520: <none> | like.py failed: Traceback (most recent call last):
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 94, in <module>
+    main()
+    ~~~~^^
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 44, in main
+    ""rev_yoy"": float(rv.yoy_pct[c]) / 100, ""rev_mom"": float(rv.mom_pct[c]) / 100, ""rev_bn"": float(rv.revenue[c]) / 1e6,
+               ~~~~~^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'Series'
+"
