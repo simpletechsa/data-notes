@@ -800,3 +800,4 @@ TypeError: float() argument must be a string or a real number, not 'Series'
     raise NoKey(""DATA_KEY is not set - private files are not written"")
 vault.NoKey: DATA_KEY is not set - private files are not written
 "
+2026-12-18 09:00:33,us_close,61,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; news +557 new headlines ; ptt +44 new posts ; fear.py done ; daily signals 399 rows",
