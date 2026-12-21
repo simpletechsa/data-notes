@@ -916,7 +916,7 @@ TypeError: float() argument must be a string or a real number, not 'Series'
     raise NoKey(""DATA_KEY is not set - private files are not written"")
 vault.NoKey: DATA_KEY is not set - private files are not written
 "
-2026-12-21 09:38:38,live,38,catch-up: nothing missed ; market prices +1589 rows (1988 stocks) ; follow.py done ; like.py FAILED ; daily signals 431 rows,"like.py failed: Traceback (most recent call last):
+2026-12-21 10:14:40,live,48,catch-up: nothing missed ; market prices +1765 rows (1988 stocks) ; follow.py done ; like.py FAILED ; daily signals 431 rows,"like.py failed: Traceback (most recent call last):
   File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 94, in <module>
     main()
     ~~~~^^
