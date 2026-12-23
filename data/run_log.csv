@@ -1040,3 +1040,12 @@ TypeError: float() argument must be a string or a real number, not 'Series'
                ~~~~~^^^^^^^^^^^^^^^
 TypeError: float() argument must be a string or a real number, not 'Series'
 "
+2026-12-23 13:29:48,live,47,catch-up: nothing missed ; market prices +28 rows (1988 stocks) ; follow.py done ; like.py FAILED ; daily signals 454 rows,"like.py failed: Traceback (most recent call last):
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 94, in <module>
+    main()
+    ~~~~^^
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 44, in main
+    ""rev_yoy"": float(rv.yoy_pct[c]) / 100, ""rev_mom"": float(rv.mom_pct[c]) / 100, ""rev_bn"": float(rv.revenue[c]) / 1e6,
+               ~~~~~^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'Series'
+"
