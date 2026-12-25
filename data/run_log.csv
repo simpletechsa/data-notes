@@ -1233,39 +1233,12 @@ TypeError: float() argument must be a string or a real number, not 'Series'
 "
 2026-12-25 04:21:48,us_open,87,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; money-flow +0, per-stock +0, margin +0, all-stock flow +0 ; news +604 new headlines ; ptt +52 new posts ; fear.py done ; daily signals 476 rows",
 2026-12-25 04:31:26,us_open,99,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; money-flow +0, per-stock +0, margin +0, all-stock flow +0 ; news +604 new headlines ; ptt +52 new posts ; fear.py done ; daily signals 476 rows",
-2026-12-25 08:42:19,asia_open,81,"catch-up: nothing missed ; prices +4 new rows, snapshots +29 ; futures +0, gap days +0, TAIEX fixes 0, foreign-futures +0, put/call +0 ; news +611 new headlines ; ptt +57 new posts ; fear.py done ; forecast.py done ; calendar_events.py done ; bottom.py done ; like.py FAILED ; alerts.py FAILED ; daily signals 476 rows","futures: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | like.py failed: Traceback (most recent call last):
-  File ""/home/claude/tw-stock-lab/collector/like.py"", line 94, in <module>
+2026-12-25 08:45:11,asia_open,69,"catch-up: nothing missed ; prices +4 new rows, snapshots +29 ; futures +0, gap days +0, TAIEX fixes 0, foreign-futures +0, put/call +0 ; news +609 new headlines ; ptt +56 new posts ; fear.py done ; forecast.py done ; calendar_events.py done ; bottom.py done ; like.py FAILED ; alerts.py done ; daily signals 476 rows","futures: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | like.py failed: Traceback (most recent call last):
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 94, in <module>
     main()
     ~~~~^^
-  File ""/home/claude/tw-stock-lab/collector/like.py"", line 44, in main
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 44, in main
     ""rev_yoy"": float(rv.yoy_pct[c]) / 100, ""rev_mom"": float(rv.mom_pct[c]) / 100, ""rev_bn"": float(rv.revenue[c]) / 1e6,
                ~~~~~^^^^^^^^^^^^^^^
 TypeError: float() argument must be a string or a real number, not 'Series'
- | alerts.py failed: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 41, in write
-    blob = enc(text.encode(""utf-8""))  # encrypt FIRST: with no key this raises before the old file is touched
-  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 31, in enc
-    return MAGIC + n + AESGCM(key()).encrypt(n, data, None)
-                              ~~~^^
-  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 25, in key
-    raise NoKey(""DATA_KEY is not set - private files are not written"")
-vault.NoKey: DATA_KEY is not set - private files are not written
-"
-2026-12-25 08:43:35,asia_open,72,"catch-up: nothing missed ; prices +0 new rows, snapshots +29 ; futures +0, gap days +0, TAIEX fixes 0, foreign-futures +0, put/call +0 ; news +15 new headlines ; ptt +0 new posts ; fear.py done ; forecast.py done ; calendar_events.py done ; bottom.py done ; like.py FAILED ; alerts.py FAILED ; daily signals 476 rows","futures: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | foreign futures/PC: HTTP Error 403: Forbidden | like.py failed: Traceback (most recent call last):
-  File ""/home/claude/tw-stock-lab/collector/like.py"", line 94, in <module>
-    main()
-    ~~~~^^
-  File ""/home/claude/tw-stock-lab/collector/like.py"", line 44, in main
-    ""rev_yoy"": float(rv.yoy_pct[c]) / 100, ""rev_mom"": float(rv.mom_pct[c]) / 100, ""rev_bn"": float(rv.revenue[c]) / 1e6,
-               ~~~~~^^^^^^^^^^^^^^^
-TypeError: float() argument must be a string or a real number, not 'Series'
- | alerts.py failed: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 41, in write
-    blob = enc(text.encode(""utf-8""))  # encrypt FIRST: with no key this raises before the old file is touched
-  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 31, in enc
-    return MAGIC + n + AESGCM(key()).encrypt(n, data, None)
-                              ~~~^^
-  File ""/home/claude/tw-stock-lab/collector/vault.py"", line 25, in key
-    raise NoKey(""DATA_KEY is not set - private files are not written"")
-vault.NoKey: DATA_KEY is not set - private files are not written
 "
