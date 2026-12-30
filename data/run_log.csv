@@ -1613,3 +1613,12 @@ TypeError: float() argument must be a string or a real number, not 'Series'
 "
 2026-12-30 19:39:47,alerts,72,catch-up: nothing missed ; news +598 new headlines ; fear.py done ; alerts.py done ; daily signals 531 rows,
 2026-12-30 20:47:54,alerts,66,catch-up: nothing missed ; news +598 new headlines ; fear.py done ; alerts.py done ; daily signals 531 rows,
+2026-12-31 00:07:59,tw_close,268,"catch-up: nothing missed ; prices +9 new rows, snapshots +29 ; futures +0, gap days +0, TAIEX fixes 0, foreign-futures +0, put/call +0 ; money-flow +0, per-stock +0, margin +3, all-stock flow +0 ; revenue +0 ; news +605 new headlines ; ptt +53 new posts ; fear.py done ; market prices +0 rows (1988 stocks) ; revenue(all) +0 ; analysis + report done ; forecast.py done ; alerts.py done ; bottom.py done ; calendar_events.py done ; fear.py done ; follow.py done ; like.py FAILED ; daily signals 532 rows","T86 20261225: 很抱歉，沒有符合條件的資料! | like.py failed: Traceback (most recent call last):
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 94, in <module>
+    main()
+    ~~~~^^
+  File ""/home/runner/work/data-notes/data-notes/collector/like.py"", line 44, in main
+    ""rev_yoy"": float(rv.yoy_pct[c]) / 100, ""rev_mom"": float(rv.mom_pct[c]) / 100, ""rev_bn"": float(rv.revenue[c]) / 1e6,
+               ~~~~~^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'Series'
+"
