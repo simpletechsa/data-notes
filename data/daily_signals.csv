@@ -541,14 +541,21 @@
 2026-12-31,news,us_market,美股收盤原因,Why US market moved,1,145,24,56,-0.221,-0.221
 2026-12-31,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,229,35,115,-0.344,-0.687
 2026-12-31,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,89,13,10,-0.015,-0.015
-2027-01-01,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,159,33,25,0.046,0.092
-2027-01-01,news,asia_market,日韓股市,Japan / Korea market,1,53,9,16,-0.132,-0.132
-2027-01-01,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,115,18,48,-0.272,-0.545
-2027-01-01,news,memory,記憶體,Memory chips,2,106,21,14,0.066,0.132
-2027-01-01,news,oil_gold,油價 / 金價,Oil / Gold,1,142,40,41,-0.017,-0.017
-2027-01-01,news,trump,川普發言,Trump statements,3,286,26,98,-0.265,-0.795
-2027-01-01,news,tsmc,台積電,TSMC,2,78,9,11,-0.009,-0.017
-2027-01-01,news,tw_market,台股盤勢,Taiwan market,1,65,21,16,0.057,0.057
-2027-01-01,news,us_market,美股收盤原因,Why US market moved,1,101,17,48,-0.286,-0.286
-2027-01-01,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,154,30,62,-0.222,-0.443
-2027-01-01,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,26,3,1,-0.09,-0.09
+2027-01-01,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,180,34,28,0.03,0.059
+2027-01-01,news,asia_market,日韓股市,Japan / Korea market,1,59,9,17,-0.136,-0.136
+2027-01-01,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,130,20,53,-0.264,-0.528
+2027-01-01,news,memory,記憶體,Memory chips,2,119,27,15,0.095,0.19
+2027-01-01,news,oil_gold,油價 / 金價,Oil / Gold,1,159,43,44,-0.012,-0.012
+2027-01-01,news,trump,川普發言,Trump statements,3,311,27,108,-0.273,-0.818
+2027-01-01,news,tsmc,台積電,TSMC,2,86,11,13,-0.008,-0.015
+2027-01-01,news,tw_market,台股盤勢,Taiwan market,1,68,22,16,0.069,0.069
+2027-01-01,news,us_market,美股收盤原因,Why US market moved,1,111,19,51,-0.275,-0.275
+2027-01-01,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,181,33,75,-0.244,-0.488
+2027-01-01,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,39,3,2,-0.034,-0.034
+2027-01-02,news,ai_nvidia,AI / 輝達 / 黃仁勳,AI / Nvidia / Jensen Huang,2,3,0,0,0.0,0.0
+2027-01-02,news,fed_rates,聯準會 升息/降息,Fed rate hike/cut,2,3,1,1,0.0,0.0
+2027-01-02,news,memory,記憶體,Memory chips,2,1,0,0,0.0,0.0
+2027-01-02,news,trump,川普發言,Trump statements,3,6,0,1,-0.167,-0.5
+2027-01-02,news,us_market,美股收盤原因,Why US market moved,1,2,1,1,0.0,0.0
+2027-01-02,news,war_geo,戰爭 / 地緣政治,War / geopolitics,2,2,0,2,-1.0,-2.0
+2027-01-02,ptt,ptt_mood,PTT股票版情緒,PTT Stock board mood,1,2,0,0,0.0,0.0
